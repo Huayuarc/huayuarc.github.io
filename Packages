@@ -13972,6 +13972,38 @@ MD5sum: 5119c09be8caf2d25ab46ecbc8db4055
 SHA1: 
 SHA256: 311ed8963d198862091ed474d602da4820fe3325caa16ac30785c9e4d679074f
 
+Package: com.mowang.quicktimefestival
+Version: 0.2.1
+Architecture: iphoneos-arm64
+Name: 快捷时间 · 节日版
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Section: Tweaks
+Author: mowang
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/com.mowang.quicktimefestival-0.2.1-rootless.deb
+Size: 101540
+MD5sum: 7728f21927276385bbec899f1164dcbc
+SHA1: 2523e38c68528ce0d1422a2bf9a7558de5defd4e
+SHA256: 303ebd432bc59652eb66e17211d8c8d04ddd2164c05b19ffece110d4e14c6c9c
+
+Package: com.mowang.quicktimefestival
+Version: 0.2.1
+Architecture: iphoneos-arm64e
+Name: 快捷时间 · 节日版
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Section: Tweaks
+Author: mowang
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/com.mowang.quicktimefestival-0.2.1-roothide.deb
+Size: 72652
+MD5sum: f8fd157cc557331461df14e67bbb553d
+SHA1: 6eb528609dddc6711813a3be250db0fc93ca484b
+SHA256: 7721a322241c559658a3c96001fe48761a2e68fd5f09aafc98c331bc846299b1
+
 Package: com.mowang.rainbowkeyboard
 Name: 彩虹键盘光效（安全版）
 Description:修复渐变表情 bug
@@ -29907,6 +29939,38 @@ MD5sum: 8b7b45ca9b19a3701dc2803e2038aa7b
 SHA1: e9c0560e692ff2dc7f2107bf6c64b4043ea87808
 SHA256: 9f49381b4e2b2255f1ff31dc9cb22fe72106ac6f34a11bfc1488cfc162b5f169
 
+Package: hongguofn
+Name: 红果净化
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.2.12
+Installed-Size: 15776
+icon: https://huayuarc.github.io/icon/hongguo.png
+Filename: debs/hongguofn-2.2.12-rootless.deb
+Size: 8060664
+MD5sum: 62a37759a0a0d0eb517663c059e2d00a
+SHA1: ff541c243ea0d0433578f931f7586fefd0d82488
+SHA256: f624e34b2168d704179b8e84e835299153d1370da7da6cc10430c027349516cd
+
+Package: hongguofn
+Name: 红果净化
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.2.12
+Installed-Size: 15920
+icon: https://huayuarc.github.io/icon/hongguo.png
+Filename: debs/hongguofn-2.2.12-roothide.deb
+Size: 8109876
+MD5sum: 68d8bc4cafcc043cbb8e57634226fa2e
+SHA1: 007444d131081e82e231d35ca5146873687c7d66
+SHA256: e4f1e312ccc4d0027a60a30817d2fb4504326d3b0b988a53e9fd936da1b79a09
+
 Package: hypicfix
 Name: 醒图国际版修复工具
 Description: 修复醒图国际版 Hypic 越狱环境下的弹窗问题，不再提示非官方版，修复模板无法拉取的问题。
@@ -30236,6 +30300,63 @@ Size: 3054784
 MD5sum: b45d02bd613574b35df7f8dda8d4953e
 SHA1: d2786e572a9e07cea4d4d1352292e4127d0722e7
 SHA256: 6ed987411c1d2f06775146746d57f878c8207e1b74cd71f93b94832b881dd456
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 14.0), preferenceloader
+Architecture: iphoneos-arm
+Version: 9.0.1
+Installed-Size: 6888
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.1-rootful.deb
+Size: 3076204
+MD5sum: cf1dd6ff49b33d8734fede302a8ebdee
+SHA1: 67a9e0667041eda96ef0741fcc321876c6f9b378
+SHA256: 8394919f4621a7aaca84163e57dbd14a3223f24bc97b5903aee72f4efead5e28
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 9.0.1
+Installed-Size: 6888
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.1-rootless.deb
+Size: 3068248
+MD5sum: 5880131120e0f86544d79786b0a8461b
+SHA1: 2df050cace9f5225c03b52ab7c8fbe11acb2d59c
+SHA256: f24ef8187ae561d6855080df6e9cf100311ae8ad022b909e8724732010252205
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission (Roothide)
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 9.0.1
+Installed-Size: 6952
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.1-roothide.deb
+Size: 3091532
+MD5sum: 130463cbdbe26754b9f09412fc60b7ef
+SHA1: 4a29d120b53286c1f5947f99ed57d26c85281b3d
+SHA256: 5975c32e93a72cface8f06837a1623f801117880665d40bb4a3b8238ae7a4e18
 
 Package: im.mjh.icbcjailbreakbypass
 Name: 工商银行越狱检测屏蔽
