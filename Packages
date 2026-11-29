@@ -5720,6 +5720,40 @@ MD5sum: e1e0506b5ea8af2ce182d25ca671df8a
 SHA1: 5a4836b678b194f34f1c58eb0396a6e01d8094b6
 SHA256: 6ea7e3ee73b9751463053581f27f26f7c06a7ef82b12505d94ef2c3cf4090dca
 
+Package: com.crctdd.ios27animation
+Name: iOS27 Animation
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Architecture: iphoneos-arm64
+Version: 0.1.5
+Installed-Size: 204
+Filename: debs/com.crctdd.ios27animation-0.1.5-rootless.deb
+Size: 21616
+MD5sum: 4a9495088f22d079a6b74fb9103f028e
+SHA1: 0f4691ef94dfaa85022d499ab6c8446ee84a9acc
+SHA256: d00bf0317585c0f06df90a0ad07d954fe069e1751d5e3ab56e007e841a27f4a8
+
+Package: com.crctdd.ios27animation
+Name: iOS27 Animation
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Architecture: iphoneos-arm64e
+Version: 0.1.5
+Installed-Size: 204
+Filename: debs/com.crctdd.ios27animation-0.1.5-roothide.deb
+Size: 21440
+MD5sum: 23313127934101599b2b844cb8a36caf
+SHA1: 014baab03345b399278ab0002a2b375e8bfdf8da
+SHA256: 8bb8b232c1895976e29c9cdacf08a2448763b11fcb5a5775f79a7caa99a356a3
+
 Package: com.crctdd.memtrim
 Name: MemTrim
 Description: 优化并释放部分运行内存。(支持iOS 15-17)
@@ -13438,6 +13472,42 @@ Size: 772664
 MD5sum: 1bd6c2baede366f612bb604884fdc180
 SHA1: 
 SHA256: 7b688282f8e5cd8a87c05102eeeb4f18d5b3742c5e12d39402fd84b9053185ae
+
+Package: com.mlgm.clippa
+Name: Clippa
+Description: 截图与悬浮贴图工具。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Priority: optional
+Author: mlgm
+Maintainer: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Architecture: iphoneos-arm64
+Version: 1.2
+Installed-Size: 5388
+Filename: debs/com.mlgm.clippa-1.2-rootless.deb
+Size: 813088
+MD5sum: c6a6944fc9c150e964d9f479d02a15cb
+SHA1: 2a1667545308a3fc679ac90a135fa64eb975ae95
+SHA256: 6c905cd393568e7ff86304070628e15ff37dfa286dd0b22c0e01c91784854f9c
+
+Package: com.mlgm.clippa
+Name: Clippa
+Description: 截图与悬浮贴图工具。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Priority: optional
+Author: mlgm
+Maintainer: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Architecture: iphoneos-arm64e
+Version: 1.2
+Installed-Size: 5404
+Filename: debs/com.mlgm.clippa-1.2-roothide.deb
+Size: 816660
+MD5sum: a70866b716e15643167fc6e29d44c0f7
+SHA1: db6ca800c8bd371229503e0f9c15b354971495f1
+SHA256: 9a9771d2ed8930d69e9de21599c88dfe225010027b709d0baf6c1e1b3ec6b9c6
 
 Package: com.mlgm.clippa.shells
 Name: Clippa 图片资源包
@@ -22524,6 +22594,40 @@ Size: 234760
 MD5sum: 4e8a0eaf31aba7e40815f61a0cb53768
 SHA1: 832364ffa89ba8038e461d6f49fc702618310be6
 SHA256: 3ef112c231ffcf1ee663a08c8fe2a9c5746ea4593cc894c643cf00c6afc00e65
+
+Package: com.sini921.appstoretroller
+Name: AppStoreTroller
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Architecture: iphoneos-arm64
+Version: 0.1.2-11
+Installed-Size: 1600
+Filename: debs/com.sini921.appstoretroller-0.1.2-11-rootless.deb
+Size: 263360
+MD5sum: 35e5d3ac45be328a757e90edf58748bc
+SHA1: 04f236c9489baa24a4cd959fd0b24c87c25efebc
+SHA256: 21728a127945f76bf4e524bdf81e7fe229a58c778796cced34201f1af24f7aa4
+
+Package: com.sini921.appstoretroller
+Name: AppStoreTroller
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Architecture: iphoneos-arm64e
+Version: 0.1.2-11
+Installed-Size: 1580
+Filename: debs/com.sini921.appstoretroller-0.1.2-11-roothide.deb
+Size: 261488
+MD5sum: 24835080ba89edad22c787d26c776a76
+SHA1: cc7564eb3b5b9497d1f0004888cb9ea5d2204366
+SHA256: e632fc0e68ab4e4df4e85d1b966431942ac1edc6ecabebf78410a56500d6d122
 
 Author: ren7995 & SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/atria.png
