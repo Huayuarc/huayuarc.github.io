@@ -29002,6 +29002,40 @@ MD5sum: c014c9c8f397ce998782911efd1285f6
 SHA1: 73623a24c0446e4536eccea9ab570d698de84439
 SHA256: fed0c1c2c037f22a890d214337d729f31d75cf09322e79b3dd21e9140767aff5
 
+Package: com.zengniu.splitview
+Version: 5.4.8
+Architecture: iphoneos-arm64
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+Maintainer: ZengNiu
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 6766
+Filename: debs/com.zengniu.splitview-5.4.8-rootless.deb
+Size: 1500632
+MD5sum: e029a7cc613224c80542c216b191f878
+SHA1: 4a00cd225a216824cc03e1352c5736a1a4355680
+SHA256: 80223fed549dbd82181da67a83f08b56be599b1f97040796099244b611949f85
+
+Package: com.zengniu.splitview
+Version: 5.4.8
+Architecture: iphoneos-arm64e
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+Maintainer: ZengNiu
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 3437
+Filename: debs/com.zengniu.splitview-5.4.8-roothide.deb
+Size: 965024
+MD5sum: 203a14533bc13d3524ff63df4e180544
+SHA1: 2d1b7004ff4d88a5c6418ed52813dde1b47c7623
+SHA256: 8509ee15b45f44f8a1fcf1aa746ff2a76993506c12d5915c3e957852decdcb45
+
 Package: com.zengniu.splitview.compat
 Name: 曾牛分屏 iOS 15 专用版
 Conflicts: com.zengniu.splitview
@@ -29077,6 +29111,44 @@ Size: 1486752
 MD5sum: e77eb037306a2987277f02eb8ebf5503
 SHA1: 7ce93b09feb0c3330cdf4c2650082d6cd1c6f85d
 SHA256: ef935faac68409ae776e818a9be309fcffce59d106269fba5ac02b285317ec9e
+
+Package: com.zengniu.splitview.compat
+Name: 曾牛分屏 iOS 15 专用版
+Conflicts: com.zengniu.splitview
+Author: ZengNiu
+Maintainer: ZengNiu
+Section: Tweaks
+Description: Experimental live app windows with Home Screen icon gestures and basic docking.
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Depiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/index.html
+SileoDepiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/depiction.json
+Version: 5.4.8
+Architecture: iphoneos-arm64
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Filename: debs/com.zengniu.splitview.compat-5.4.8-rootless.deb
+Size: 1784352
+MD5sum: 3e193b67528826eba5fa4462723ab6eb
+SHA1: 790219349f4e2ca218cf8c74c04e14c0b0744cca
+SHA256: 1eab930066e87ff4edb3bf0beeaee51cead2f642be23f79293f84a15a18a54cc
+
+Package: com.zengniu.splitview.compat
+Name: 曾牛分屏 iOS 15 专用版
+Conflicts: com.zengniu.splitview
+Author: ZengNiu
+Maintainer: ZengNiu
+Section: Tweaks
+Description: Experimental live app windows with Home Screen icon gestures and basic docking.
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Depiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/index.html
+SileoDepiction: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/depiction.json
+Version: 5.4.8
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
+Filename: debs/com.zengniu.splitview.compat-5.4.8-roothide.deb
+Size: 1785028
+MD5sum: 201736cc62e38216ddf87b413376e0df
+SHA1: 39e2f8000addada5db57982a76365a88c211b0e1
+SHA256: 0e7f2f699b4f1c731fee1246fea189eaef6a7dc64fe96d13669c7436fb5e598c
 
 Package: com.zhuifeng.allowringinmute
 Name: 静音响铃
