@@ -5618,6 +5618,40 @@ MD5sum: 4777570a75baac87d5af0bba450bf749
 SHA1: 89236bd17f584a9d5992f659d3be873382d94b45
 SHA256: 5cbbd29b1cfc7257c84e8c238838732bcbcff9cfad7261c865cb551f1b153788
 
+Package: com.crctdd.ios27animation
+Name: iOS27 Animation
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Architecture: iphoneos-arm64
+Version: 0.0.9
+Installed-Size: 272
+Filename: debs/com.crctdd.ios27animation-0.0.9-rootless.deb
+Size: 39888
+MD5sum: f8ea88b2ee2f0493427707e3027a7b36
+SHA1: ddceb7454cc99ad192d310555c49dfe4032612a6
+SHA256: 71832e6e4f4b8f53e1fe848308f89148ec6472aebd7e71f0ab345203b98c421f
+
+Package: com.crctdd.ios27animation
+Name: iOS27 Animation
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Architecture: iphoneos-arm64e
+Version: 0.0.9
+Installed-Size: 272
+Filename: debs/com.crctdd.ios27animation-0.0.9-roothide.deb
+Size: 39532
+MD5sum: 8f236c8ee64cc3820c27c83fa15995bf
+SHA1: 3a618dd0caf65a2a4fe5f5811033bf53f843ea2c
+SHA256: 6fb1fb653ba4e96d02f6457c8a00536570776bc13ed9341751777d22b36a6646
+
 Package: com.crctdd.memtrim
 Name: MemTrim
 Description: 优化并释放部分运行内存。(支持iOS 15-17)
@@ -11682,6 +11716,37 @@ Size: 136656
 MD5sum: 068438e88457d9d13915f3285bb05794
 SHA1: 
 SHA256: 46516d3a484b0132655712c3d7330623b3bb70127f556a8a9b53d17f022b3194
+
+Package: com.jumping.applock
+Name: AppLock
+Version: 1.0.23
+Architecture: iphoneos-arm64
+Maintainer: Jumping <jumping@local>
+Depends: firmware (>= 15.0)
+Section: Tweaks
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Filename: debs/com.jumping.applock-1.0.23-rootless.deb
+Size: 33268
+MD5sum: 1495d87e0126cb302da347c786e14dd6
+SHA1: 77dcb6145dee2e574afb1cafa0df65671298579d
+SHA256: 6fd8aefed148a496a0595d178af7aa5c7057f5c81b41718517ec60f2c369b096
+
+Package: com.jumping.applock
+Name: AppLock
+Version: 1.0.23
+Architecture: iphoneos-arm64e
+Maintainer: Jumping <jumping@local>
+Depends: firmware (>= 15.0)
+Section: Tweaks
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.jumping.applock-1.0.23-roothide.deb
+Size: 33240
+MD5sum: abf9ab8a3e87a06920f5d3eccea06458
+SHA1: 198518bcde9ff6df8623c9ae3f1da4ba24c04be1
+SHA256: 2e9bb4c4cfcc610051e4f316445619249d8763ac465da80498b09ca118b1ff49
 
 Package: com.jumping.thermaldetect
 Name: 耗电发热排行榜
@@ -30111,6 +30176,87 @@ Size: 795408
 MD5sum: 4a25480fb3ca162d0e9431ec55bccdbd
 SHA1: 32ad09a4ffa64e755d9b7d628cc41d5ae8d961c4
 SHA256: 5d08a8fdf492f933043e26d0a3ad114d21d47e2981b100c6d238b1909ae2f406
+
+Package: im.mjh.appbuyer
+Name: AppBuyer
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：
+  iOS 16.3 roothide，iOS 26 roothide
+  再次重申
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  新增长按“获取”按钮快速选择模式。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.0.2
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+Filename: debs/im.mjh.appbuyer-1.0.2-rootful.deb
+Size: 890496
+MD5sum: ddba03a511c900d18f381d5094623b3b
+SHA1: 0ffc63f079ffdfe421dcda84a706975e0f2c126a
+SHA256: a5971dd794dacaebfc6d33031db09e0a9ff7794dc571c5d74be365877bfc8c0b
+
+Package: im.mjh.appbuyer
+Name: AppBuyer
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：
+  iOS 16.3 roothide，iOS 26 roothide
+  再次重申
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  新增长按“获取”按钮快速选择模式。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.2
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+Filename: debs/im.mjh.appbuyer-1.0.2-rootless.deb
+Size: 889136
+MD5sum: c47aff1355d073924cbc8aaf438222d3
+SHA1: a3a2ad7c3b50a157075a57abe01c99fd29491a2f
+SHA256: dd21471e7e2ed8f6522d885b1e46e85c3f220989cef1914dad2ba8f9b43f3a85
+
+Package: im.mjh.appbuyer
+Name: AppBuyer
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：
+  iOS 16.3 roothide，iOS 26 roothide
+  再次重申
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  新增长按“获取”按钮快速选择模式。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+Filename: debs/im.mjh.appbuyer-1.0.2-roothide.deb
+Size: 889620
+MD5sum: 7028ca671508ed99f2d346f579de0cd1
+SHA1: e73989e7d2f50910e35af5d34e3a429d3e70db03
+SHA256: 491934a97bdd2d86e5afbf5cdefd069641f43d1f0f9c63a24af80ef1050d7139
 
 Package: im.mjh.bodianadkiller
 Name: 波点音乐去广告
