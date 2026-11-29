@@ -34511,6 +34511,28 @@ SHA256: 5c66a1afdf80e59be731866b05d1c5fbbdfebe6a055349bfd1de0c7f4912b814
 Package: wiki.qaq.apelin
 Name: Apelin
 Version: 0.4.12
+Architecture: iphoneos-arm64
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Apelin is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Icon: https://owngoal-dev.github.io/Apelin/icon.png
+Depiction: https://owngoal-dev.github.io/Apelin/
+SileoDepiction: https://owngoal-dev.github.io/Apelin/depiction.json
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Section: Utilities
+Priority: optional
+Depends: firmware (>= 16.0), uikittools, launchctl, wiki.qaq.irisin (>= 4.7.3), wiki.qaq.fila, wiki.qaq.ighostvt (>= 1.6.19), com.icli.icli (>= 0.11.0)
+Recommends: wiki.qaq.apelin.dev.app, wiki.qaq.apelin.dev.tweak, wiki.qaq.apelin.dev.cli, wiki.qaq.apelin.dev.preferences
+Installed-Size: 100292
+Filename: debs/wiki.qaq.apelin-0.4.12-rootless.deb
+Size: 23604976
+MD5sum: 1d3e5927da2510b86859152a16f0bf6f
+SHA1: 5b3ce76c2a9d6a66beef8dfc43f65f614138599f
+SHA256: 353603f71d21aa9634829813ed0d0b5179ce7bffe6cc79585c218b21c0f1607c
+
+Package: wiki.qaq.apelin
+Name: Apelin
+Version: 0.4.12
 Architecture: iphoneos-arm64e
 Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
  Apelin is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
