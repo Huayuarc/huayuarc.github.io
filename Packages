@@ -14069,6 +14069,38 @@ MD5sum: f8fd157cc557331461df14e67bbb553d
 SHA1: 6eb528609dddc6711813a3be250db0fc93ca484b
 SHA256: 7721a322241c559658a3c96001fe48761a2e68fd5f09aafc98c331bc846299b1
 
+Package: com.mowang.quicktimefestival
+Version: 0.2.9
+Architecture: iphoneos-arm64
+Name: 快捷时间 · 节日版
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Section: Tweaks
+Author: mowang
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/com.mowang.quicktimefestival-0.2.9-rootless.deb
+Size: 108868
+MD5sum: b7ab90bf09d8fce61eb183499e29d573
+SHA1: 9b3b9150d98287ac695f60def43ec6a74ed408d2
+SHA256: e7a10d6916bffdffefc6cad347b30dab2f943783e9b961d1ae478c726e22ce8d
+
+Package: com.mowang.quicktimefestival
+Version: 0.2.9
+Architecture: iphoneos-arm64e
+Name: 快捷时间 · 节日版
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Section: Tweaks
+Author: mowang
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+Filename: debs/com.mowang.quicktimefestival-0.2.9-roothide.deb
+Size: 76668
+MD5sum: b4f40afa856cc449c3fb3d5802adba06
+SHA1: 8e5e4129900e93ce4c80f9e90303af3863e465c2
+SHA256: cf4dc2480bb5e2768dfad36b4435f60d7307fa6ae2acc055ba5f6e56c5088668
+
 Package: com.mowang.rainbowkeyboard
 Name: 彩虹键盘光效（安全版）
 Description:修复渐变表情 bug
