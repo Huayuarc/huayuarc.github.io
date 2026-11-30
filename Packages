@@ -8779,6 +8779,60 @@ MD5sum: 5bf85d19d934d44afd45d046064aa764
 SHA1: eb4c647c4623fa5ae63c6589583e37464c275200
 SHA256: 73dbfe1cba256b65827ee058fbde6ca6e6585f17e749c67cb5f299772f4ec569
 
+Package: com.hierarch.dykiller
+Name: DYKiller
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Maintainer: hierarch
+Author: hierarch
+Priority: optional
+Architecture: iphoneos-arm
+Version: 0.7.4
+Installed-Size: 4772
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.hierarch.dykiller-0.7.4-rootful.deb
+Size: 1168356
+MD5sum: 0800aa3dc2a136e6166a69447ac6b7c7
+SHA1: ffb19bb1061a24f669c135191ba44a3894f557a9
+SHA256: 265925aaeb75f6b9ff7e8cc3a4d12b828b72b82918d142fee7b8caa6a17d67a0
+
+Package: com.hierarch.dykiller
+Name: DYKiller
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Maintainer: hierarch
+Author: hierarch
+Priority: optional
+Architecture: iphoneos-arm64
+Version: 0.7.4
+Installed-Size: 4772
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.hierarch.dykiller-0.7.4-rootless.deb
+Size: 1168280
+MD5sum: 75cb493815051b6fe0f2dc2ea05f4e35
+SHA1: b986e28a3cc9636bccc3911ca2ede5b34921cd2a
+SHA256: 950788ef5b76ee80987b5cae987d2acebc264bcda1d8c2b8831bb2742781a4ba
+
+Package: com.hierarch.dykiller
+Name: DYKiller
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Maintainer: hierarch
+Author: hierarch
+Priority: optional
+Architecture: iphoneos-arm64e
+Version: 0.7.4
+Installed-Size: 4772
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.hierarch.dykiller-0.7.4-roothide.deb
+Size: 1167552
+MD5sum: 141f172c0bbf44c04322b8a23119696a
+SHA1: db773033e4758e2cc134ec4f645a2ef3af4220d7
+SHA256: e4cead480375662540f0a47659f428127b45d24ce0079bece8af1f90b84d07fc
+
 Package: com.hitori.misaki
 Section: Tweaks
 Installed-Size: 1049
@@ -30687,6 +30741,36 @@ MD5sum: 3fae41b4e62a77c84cd65646ef8e3400
 SHA1: 2fda083ca54bd6f44e3cd4bba48805bfa3583a29
 SHA256: 9c5a640c7e23ae23c81b58691e7c9e2b429c3de9b8d68574c5691d9fc9365461
 
+Package: im.mjh.ccbjailbreakshield
+Name: 建行越狱检测屏蔽
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 480
+Filename: debs/im.mjh.ccbjailbreakshield-1.0.0-rootless.deb
+Size: 191220
+MD5sum: 4bcdc9a763eebdd94aec51b1d445e3fe
+SHA1: 79d0a5692c7f0618012231780977da8733278be4
+SHA256: 5488b2fdc84447005fab017ff0c3d72b0d07a1bf04bc1fea321e678db1a4876b
+
+Package: im.mjh.ccbjailbreakshield.roothide
+Name: 建行越狱检测屏蔽 (Roothide)
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 464
+Filename: debs/im.mjh.ccbjailbreakshield.roothide-1.0.0-roothide.deb
+Size: 191188
+MD5sum: 1a55c296bcf55eaaee02463c7e024aab
+SHA1: f58e275cf2f36626058070f3794888fc25f3c200
+SHA256: 2329e086aef2cc37a6ed61209939f884f8da63ffe9f41bad63da1e27d4e9cae9
+
 Package: im.mjh.doleo
 Name: Doleo
 Description: Download and keep local DEB packages in Sileo.
@@ -31193,6 +31277,54 @@ Size: 862308
 MD5sum: 74e3933b20bbca6ff4ffce9070cf5853
 SHA1: 7f57b7db2349b524fc714bf51c848d97f66f41c3
 SHA256: 6c1cab62cb6ee267851fd2e81285cdbb997d4ddca458f3cc9d853245d2017806
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手 Rootful
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 3.2.7
+Installed-Size: 2584
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.7-rootful.deb
+Size: 861252
+MD5sum: cec38b6164f16e33abc75b6f4405d23f
+SHA1: 6be28f1ce7f4fb5ca73c7d733b11db43bd9d171c
+SHA256: dcf91550a6e6a10b3c5505b19d1a8459b43350deda066a367ae66478b205b445
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.2.7
+Installed-Size: 2584
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.7-rootless.deb
+Size: 864500
+MD5sum: 54cf51d1329833d56d6323f157fdcb8c
+SHA1: 73337a24727cd0d1f77696af21a6051f0439300a
+SHA256: 2943888cc2e9faf1e3fcfc2def6ba74bdc522c975f188dc1190f49af005cfa46
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.2.7
+Installed-Size: 2584
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.7-roothide.deb
+Size: 864500
+MD5sum: 66a968cef8f0a292261a4f7f960a3967
+SHA1: ca2a590904b647fcac986c4f74cdef53af0abd60
+SHA256: 136bc75792f74398b2b0dc07e3fb30275cbcdaafa96518653fd35ad211174cac
 
 Architecture: iphoneos-arm64
 Package: im.mjh.xianyuhelper
