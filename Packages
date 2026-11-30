@@ -24210,6 +24210,41 @@ MD5sum: 174b4984b666a585bdf8145b0598f7cf
 SHA1: 
 SHA256: 8408ab84022e7e1031ad00e5264df44559ac87855724049f8563b7a50246eff9
 
+Package: com.siwenjiajia.tweak
+Name: 抖音优化
+Description: 抖音优化插件
+Maintainer: siwenjiajia
+Author: siwenjiajia
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Architecture: iphoneos-arm64
+Version: 41.4.0
+Installed-Size: 19532
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.siwenjiajia.tweak-41.4.0-rootless.deb
+Size: 6729440
+MD5sum: 6362222d9311d4f03d9b390976ce0f68
+SHA1: 6003cfd9c8d4d1ae9da812b1a99c2701480aebd8
+SHA256: 61448542ea42666dfb7749a1fc9c71035a41c469982b27c5fdbf571f63db8809
+
+Package: com.siwenjiajia.tweak
+Name: 抖音优化
+Description: 抖音优化插件
+Maintainer: siwenjiajia
+Author: siwenjiajia
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Architecture: iphoneos-arm64e
+Version: 41.4.0
+Installed-Size: 19532
+Pre-Depends: rootless-compat(>= 0.9)
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.siwenjiajia.tweak-41.4.0-roothide.deb
+Size: 6730488
+MD5sum: a05835117116c160c8d9e62c9dd37933
+SHA1: 04da0bb2507748af811f3d225abb04c5925f8015
+SHA256: b4f5e25b1ecd29c7c8745509d817d626abc02cfcc89976a7ad5835bf270b0c20
+
 Package: com.siwenjiajia.tweak.comm
 Name: 抖音优化
 Version: 28.35
@@ -29765,6 +29800,36 @@ Size: 119576
 MD5sum: 481d26d5a5c2b60e21eed188b0a5ce82
 SHA1: 2ded9f5a46930058e8be94e0dd5c1314877a90d9
 SHA256: 8673a62e53237c320e980fc94ad55ab273364c6d607452967de31f3f4546768a
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Version: 1.3.20
+Architecture: iphoneos-arm64
+Description: 点击状态栏左上角时间弹出日期、星期、时分秒、天气与实时网速气泡，并显示节假日与调休。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.zhuifeng.dateinfo_1.3.20_iphoneos-arm64.deb
+Size: 133960
+MD5sum: 52eead0e17029c5e8b4094530e761374
+SHA1: 7f2bdff85029c300b1a50605b0ea993e18b6071d
+SHA256: 86d74e8980b971bd67dd9ecfb43f09a605cc69eb46f0096b2cc8b7c727121493
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Version: 1.3.20
+Architecture: iphoneos-arm64e
+Description: 点击状态栏左上角时间弹出日期、星期、时分秒、天气与实时网速气泡，并显示节假日与调休。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.zhuifeng.dateinfo_1.3.20_iphoneos-arm64e.deb
+Size: 133100
+MD5sum: 62ca08576611fabbd2fe93b1f9571ecc
+SHA1: cfadf569aaa1eaad89fa6daf91a9863dad933abb
+SHA256: 1d17b2254c1478821eb28f5d907851cf86abf080eed5f08cc02e05f89496ecbb
 
 Package: com.zhuifeng.dateinfo
 Name: 快捷时间胶囊
