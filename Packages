@@ -18949,6 +18949,44 @@ MD5sum: 39f57c237e955c8be2c8f25175b5aab1
 SHA1: 5e4eb418a31c2a3d6e764f89d5ec3205b1430ed4
 SHA256: 4db63ebf05a5eda179c3f1455eeaa7d82c3a3212fa5d7f91ce3927e59bb23277
 
+Package: com.sharehotspotvpn.tweak
+Name: VPN热点共享
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+Architecture: iphoneos-arm64
+Version: 1.4.7
+Installed-Size: 1200
+Filename: debs/com.sharehotspotvpn.tweak-1.4.7-rootless.deb
+Size: 119100
+MD5sum: eac34afdf9d031cad95210be90313cae
+SHA1: a69f4c6cc9ecb00cfe0fb6f16c75cfe1dba81378
+SHA256: cb816c47242ad4a53c290f4ca80d98a6d1376e05f542fbf4f70dab28237e989f
+
+Package: com.sharehotspotvpn.tweak
+Name: VPN热点共享
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+Architecture: iphoneos-arm64e
+Version: 1.4.7
+Installed-Size: 1200
+Filename: debs/com.sharehotspotvpn.tweak-1.4.7-roothide.deb
+Size: 119512
+MD5sum: 35c48266795bcbe4325b89efbf28a42b
+SHA1: f3c0477cb9df9f5eeeecc9a3c65c51dc973190ed
+SHA256: 572d31f210f6bab4fa50e690aec4d5ac2b50971903725c08d3289a56a4fa05f9
+
 Package: com.sileowallpaper.tweak
 Name: sileo 壁纸
 Version: 0.1.10
@@ -23434,6 +23472,42 @@ MD5sum: 76e3587b00f2fabeff6ecd23b93f5512
 SHA1: 
 SHA256: 45d9fed42b23bf883bc2ff900bedf64b69e05e3f36affdc6e1c577afa82e1971
 
+Package: com.sini921.kayokolite
+Name: KayokoLite
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+Architecture: iphoneos-arm64
+Version: 4.3.3-7
+Installed-Size: 3080
+Filename: debs/com.sini921.kayokolite-4.3.3-7-rootless.deb
+Size: 796780
+MD5sum: 91ef024a82b1dff69b17d68e1b3741e9
+SHA1: 47e851d6a5bfa5647bfde70d836f89e7b568a566
+SHA256: 7cd3fb416bd30fd149a626324b98137d48f4135f6699def8de6cbe98564abdb7
+
+Package: com.sini921.kayokolite
+Name: KayokoLite
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+Architecture: iphoneos-arm64e
+Version: 4.3.3-7
+Installed-Size: 3076
+Filename: debs/com.sini921.kayokolite-4.3.3-7-roothide.deb
+Size: 796180
+MD5sum: 3057f4c843eedffa1af30a45d899b3c2
+SHA1: 29f2ef7f77ddf9b3144e2b7f9ececb2f167f4491
+SHA256: 59a987c2c7da6bf954d58573eaaa3ed951cfa1ace8e811083e5d046ebc0b4e7c
+
 Package: com.sini921.liquidglassswitch
 Name: LiquidGlassSwitch
 Description: 液态玻璃开关
@@ -27466,6 +27540,44 @@ MD5sum: ac739bbe4318a78480a68b4c55d75af0
 SHA1: 
 SHA256: c40518b7009201e8002f1f75ef1c0f5d8d277f7ece955a70f44f31dc4b9328f9
 
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Installed-Size: 576
+Filename: debs/com.tsangbaby.pp-1.0.7-roothide.deb
+Size: 104328
+MD5sum: 9308f1ca9c0bc4ae6b360e0e859b49bd
+SHA1: cb23280e034159212bdc4fc97885fe47eaf364b0
+SHA256: 611944635402b69b8e7aa6104ccbedaf4a24cfa6ea0ba3cc5f6853b0729f6971
+
+Architecture: iphoneos-arm64
+Author: Tsangbaby
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
+Description: Beautiful battery but pp.
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Installed-Size: 515
+Maintainer: Tsangbaby
+Name: PP Battery
+Package: com.tsangbaby.pp
+Section: Tweaks
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Version: 1.0.7+h2l1
+Filename: debs/com.tsangbaby.pp-1.0.7+h2l1-rootless.deb
+Size: 104004
+MD5sum: 4d2920dce4ad0cb238df4ea999e0e6f1
+SHA1: cefb26e9f30e9de1fe8c699c7bc1bb9778ec98bc
+SHA256: 1cd8c81213620a400a19b8e88bd6626d257e49c96dc38cabab1b9d749b427efd
+
 Package: com.tsangbaby.pulloverx
 Name: PullOver X
 Version: 2.4.1
@@ -29612,6 +29724,44 @@ MD5sum: 481d26d5a5c2b60e21eed188b0a5ce82
 SHA1: 2ded9f5a46930058e8be94e0dd5c1314877a90d9
 SHA256: 8673a62e53237c320e980fc94ad55ab273364c6d607452967de31f3f4546768a
 
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64
+Version: 1.4.0
+Installed-Size: 904
+Filename: debs/com.zhuifeng.dateinfo-1.4.0-rootless.deb
+Size: 138940
+MD5sum: 6c87c02d24d5a342796d1ab8ecd88060
+SHA1: 9038ae81fc4e4db68fe01780395ad5af93142c6d
+SHA256: 5d1ef50874d4d47c7c3bce9b9065b087bddd7c2fbf580ccf5346197eba7aef35
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.4.0
+Installed-Size: 888
+Filename: debs/com.zhuifeng.dateinfo-1.4.0-roothide.deb
+Size: 138636
+MD5sum: 2782a3d6572b7b862e6db0af839387a9
+SHA1: 5516f5c58979fdddbc2bdce187a89329fcac1db1
+SHA256: 4f79ded66cff1b3d983c92546abadf6facd179f6746682b24c8bef224b093ae1
+
 Package: com.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
 Description: 禁止指定 App 在后台读取相册
@@ -30755,6 +30905,36 @@ Size: 191220
 MD5sum: 4bcdc9a763eebdd94aec51b1d445e3fe
 SHA1: 79d0a5692c7f0618012231780977da8733278be4
 SHA256: 5488b2fdc84447005fab017ff0c3d72b0d07a1bf04bc1fea321e678db1a4876b
+
+Package: im.mjh.ccbjailbreakshield
+Name: 建行越狱检测屏蔽
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Installed-Size: 496
+Filename: debs/im.mjh.ccbjailbreakshield-1.0.4-rootless.deb
+Size: 207052
+MD5sum: 4d54cbd595532d1de5e3adc2a4f3bdd8
+SHA1: 7e995b878b512bfb1efa8d4009df6faef2875946
+SHA256: 890e42b4a7cd2e77e51ba0be1eeb8ececfb5874aecb640719f20c6eff5782b38
+
+Package: im.mjh.ccbjailbreakshield
+Name: 建行越狱检测屏蔽
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Installed-Size: 512
+Filename: debs/im.mjh.ccbjailbreakshield-1.0.4-roothide.deb
+Size: 217720
+MD5sum: 2f32553574adb936435174a183eaf18b
+SHA1: 547b317369d11c67aed34dc91e717814a82a9981
+SHA256: 118a2af062bd357dcd1350234ce49d9a1107e35499b532d269dd6099c9c95b26
 
 Package: im.mjh.ccbjailbreakshield.roothide
 Name: 建行越狱检测屏蔽 (Roothide)
