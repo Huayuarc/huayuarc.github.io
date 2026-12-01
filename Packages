@@ -11735,6 +11735,40 @@ MD5sum: ed5f917dd2236a2b642661d633992d8d
 SHA1: 
 SHA256: b3367ba4a0ed7677057429487a9d3bec9c6167fe12e13b9412b7d3187818bc5a
 
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Tweaks
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Installed-Size: 2260
+Filename: debs/com.jkclub.app-1.0.5-rootless.deb
+Size: 1167116
+MD5sum: 79a6362dadadd5877e9e1ccdcbbf647d
+SHA1: 2fe0260564f48121b14eabdd65ad240b5a6b834d
+SHA256: 738e7b33417535031646851d79c51bdd544bdbefdf852cfff281a93268347291
+
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Tweaks
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Installed-Size: 2260
+Filename: debs/com.jkclub.app-1.0.5-roothide.deb
+Size: 1165528
+MD5sum: 402803041000a4fb302de78a323bdaf6
+SHA1: b0701600031690ee90a65c512939c0400e890dcf
+SHA256: ff06202a6e3e5dde8594ce926d62bfd298488857b94f9622508edc800bb89f93
+
 Package: com.johndie.anywhere
 Name: Anywhere
 Description: 将应用程序和小组件放置在主屏幕上的任意位置，中间有空白，就像iOS 18一样。对于iOS 15到17。没什么需要设置的：安装并拖动。Place apps and widgets anywhere on the Home Screen, with empty spaces in between, like iOS 18. For iOS 15 to 17. Nothing to set up: install it and drag.
@@ -30153,44 +30187,6 @@ Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
 SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 Architecture: iphoneos-arm64
-Version: 1.3.9
-Installed-Size: 792
-Filename: debs/com.zhuifeng.dateinfo-1.3.9-rootless.deb
-Size: 117936
-MD5sum: 04ec053dff7ef21827a5eaf0bdd23e8f
-SHA1: 31b7d378e9673edb14338f341100ee385e1b9187
-SHA256: 71cee2f569eabf21e232dfb621eed3cb8d94aa466db132b7c27e262be2cb3f2f
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64e
-Version: 1.3.9
-Installed-Size: 792
-Filename: debs/com.zhuifeng.dateinfo-1.3.9-roothide.deb
-Size: 117756
-MD5sum: 0d55191de0738dccda8cfb4a3c3b6429
-SHA1: f309673cdda0b227a01026ae2c4bd391e75f5738
-SHA256: 81e277ee406ebf6fc783c63f583b1d1778b1d176f2495cc14b07ee054cf21e31
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64
 Version: 1.3.10
 Installed-Size: 792
 Filename: debs/com.zhuifeng.dateinfo-1.3.10-rootless.deb
@@ -30323,6 +30319,44 @@ Size: 200788
 MD5sum: 9900fc0728de4e7dd012934379ed3d29
 SHA1: 3b13a13c7525ffd8302e2246e2816f8ac7073d00
 SHA256: db2b4da0b13119e463564b57244d1472e01a79c4901adff29b69ef1bba3b63b8
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64
+Version: 1.4.5
+Installed-Size: 1176
+Filename: debs/com.zhuifeng.dateinfo-1.4.5-rootless.deb
+Size: 208052
+MD5sum: 52c12ceef9e1b22753c8009b55eae45b
+SHA1: 4b4908637f5601ff4dacf90b5bb1f45de9285e69
+SHA256: a3436a8d6be73c3cea3d2e9efaca5ebfd1e2254c1d9d73f4f90c53a20d68a536
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.4.5
+Installed-Size: 1176
+Filename: debs/com.zhuifeng.dateinfo-1.4.5-roothide.deb
+Size: 208636
+MD5sum: 7e7d5ccd8cc1ca4657a0ac170cc9508c
+SHA1: 3d14096cf49b1557c8d35e727f666ba7b3f2c9a1
+SHA256: 1abcd05af0c076bdc3082a88c1a9a1646b98a9f06b92cfa92f652dca2fe068b2
 
 Package: com.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
@@ -32869,6 +32903,42 @@ Size: 181144
 MD5sum: f13286c12c7e07b408c8cbde7f11cab0
 SHA1: b49a654664bea05b5190e1ba5809cb1e2f28ee26
 SHA256: 15c8fffba2c1c3b580eb19e5b63d0aec080fd27a54ed7bf0d149546f22392681
+
+Package: iya.banana.liquidglass27
+Name: LiquidGlass27
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64
+Version: 1.0.9-2
+Installed-Size: 1163
+icon: https://huayuarc.github.io/icon/liquidglass27.png
+Filename: debs/iya.banana.liquidglass27-1.0.9-2-rootless.deb
+Size: 194256
+MD5sum: 428de955b9b1a8190db50facc915875b
+SHA1: 0ead78a782743fb8c2b74770db1ae59e1a504907
+SHA256: 1640daa978faebcc8713366bc28e24adc463e0ed1060596bdbf1f0805a3492c9
+
+Package: iya.banana.liquidglass27
+Name: LiquidGlass27
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64e
+Version: 1.0.9-2
+Installed-Size: 1163
+icon: https://huayuarc.github.io/icon/liquidglass27.png
+Filename: debs/iya.banana.liquidglass27-1.0.9-2-roothide.deb
+Size: 195144
+MD5sum: 6b126d1df93d58ff65575c59653ce66a
+SHA1: 2f9edd2c08a6e940839eb3dabeeaa2dc2f61467f
+SHA256: 31bdbd793743567914f01248c49d2deb9caf11bc3aaf1c101e9b50d07fe932f2
 
 Package: iya.banana.multitask
 Name: 一芽分屏 (Iya Split)
