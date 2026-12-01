@@ -11571,6 +11571,58 @@ MD5sum: 6b79a3a2d5b5e98009226c1bac42a141
 SHA1: 
 SHA256: 9e3c62c2d80ad1d6fb43c66e1e07fa30c2b137b854f1ba01c6ce7c22d7757d9f
 
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒（按设置填写天气城市查询）。
+  节假日倒计时、自定义纪念日倒计时、卡片最底部「机型 · iOS 版本」一行。
+  交互：轻点卡片收起、点空白处收起、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64
+Version: 2.3.3
+Installed-Size: 832
+Filename: debs/com.jiboteng.weatherclock-2.3.3-rootless.deb
+Size: 107160
+MD5sum: 0740a19e825df6bf975e20d3493d2854
+SHA1: defa27c4ce69c2c545c0c84875508189230f6134
+SHA256: 3d126b30c812fa5928b1712b00f05342675252499f8665c4470c74a91387a333
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒（按设置填写天气城市查询）。
+  节假日倒计时、自定义纪念日倒计时、卡片最底部「机型 · iOS 版本」一行。
+  交互：轻点卡片收起、点空白处收起、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64e
+Version: 2.3.3
+Installed-Size: 832
+Filename: debs/com.jiboteng.weatherclock-2.3.3-roothide.deb
+Size: 107460
+MD5sum: e1378f18283186b158da9d8e24a61335
+SHA1: 38a8cc4056638d82fcfc6770d4131e2c7dcb9ef0
+SHA256: 0e5f7cd3c93cc68bb1479a9e9220bee3fb83fb246c61ca6abd8ed317f35a00a1
+
 Package: com.jiuyue.lightisle
 Name: 灵动岛手电筒
 Description: 为iOS16添加灵岛手电筒控制
