@@ -15825,6 +15825,46 @@ MD5sum: 1a72872f58f14e2828e7c1949281965e
 SHA1: 
 SHA256: f9c255322d35acd60da7dd95fb94b37a5fc5d541bfbe11782b01e103952f07ae
 
+Architecture: iphoneos-arm64
+Author: NetSkao
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Installed-Size: 345
+Maintainer: Huayuarc
+Name: 电池周期-屏幕使用情况统计
+Package: com.netskao.batterycycletime
+Section: Tweaks
+Version: 0.2.2-4
+Filename: debs/com.netskao.batterycycletime-0.2.2-4-rootless.deb
+Size: 32564
+MD5sum: 6c49921a2f9f63c6fe5c4184442d7803
+SHA1: f7e8c90ea3e83671d0ec168aaa76634a3b707e53
+SHA256: 6e2d895eef2ba63fd424ae1ff152946b62fa2f8a8cde907a5e02ddb50200d07a
+
+Package: com.netskao.batterycycletime
+Name: 电池周期-屏幕使用情况统计
+Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
+ 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
+ 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
+ 插电即冻结本轮数值，拔线后重新开始统计。
+Maintainer: Huayuarc
+Author: NetSkao
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64e
+Version: 0.2.2-4
+Installed-Size: 368
+Filename: debs/com.netskao.batterycycletime-0.2.2-4-roothide.deb
+Size: 32272
+MD5sum: a98d3caf18e54a2db5cb02b6d77700d5
+SHA1: d1c6b5500d316337c97b11b6c2601e13c0e50d59
+SHA256: b4c9992139db32a37eee29cbd6e7bfb59c41f21db2b41661016248ed027063ab
+
 Package: com.netskao.ccbadgeclear
 Name: CCBadgeClear 清理角标
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
@@ -23656,6 +23696,42 @@ MD5sum: 3057f4c843eedffa1af30a45d899b3c2
 SHA1: 29f2ef7f77ddf9b3144e2b7f9ececb2f167f4491
 SHA256: 59a987c2c7da6bf954d58573eaaa3ed951cfa1ace8e811083e5d046ebc0b4e7c
 
+Package: com.sini921.kayokolite
+Name: KayokoLite
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+Architecture: iphoneos-arm64
+Version: 4.3.3-9
+Installed-Size: 3112
+Filename: debs/com.sini921.kayokolite-4.3.3-9-rootless.deb
+Size: 801068
+MD5sum: 4c72d8206b844a32064cb0bdc9793c7f
+SHA1: 3a8a6dc1bbb62bdcf752c75e6910b987f7ef339c
+SHA256: bd6ec414f9cf78816f6ec5bc1d898188809725d1565e18852c3da7ea15f38c43
+
+Package: com.sini921.kayokolite
+Name: KayokoLite
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+Architecture: iphoneos-arm64e
+Version: 4.3.3-9
+Installed-Size: 3112
+Filename: debs/com.sini921.kayokolite-4.3.3-9-roothide.deb
+Size: 798312
+MD5sum: a29a96949cc46da603a89fbaf8d9ed93
+SHA1: 889efbb9586bc0041010befcf91f42c1b4ecbda5
+SHA256: b3498ca01d11cfe071fca86bbaaf40b75389e1c3dcd8930640948b200247d516
+
 Package: com.sini921.liquidglassswitch
 Name: LiquidGlassSwitch
 Description: 液态玻璃开关
@@ -23763,6 +23839,42 @@ Size: 88136
 MD5sum: 04400261deb0cebe5dd491ec70ad3416
 SHA1: 
 SHA256: 3233ec1079f8b730b00fb6edcb1a0653cfe6c87e778ff678973fd04107b1a2cc
+
+Package: com.sini921.lockscreenhelper
+Name: LockScreenHelper
+Description: 锁屏界面相关的简单优化
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
+Architecture: iphoneos-arm64
+Version: 0.0.1-21
+Installed-Size: 732
+Filename: debs/com.sini921.lockscreenhelper-0.0.1-21-rootless.deb
+Size: 91340
+MD5sum: 38283531980d3995ca3522a1b390b7d7
+SHA1: 6520df1fdcd4a9ed7fe173824e9330132512b009
+SHA256: 618412154a61f2530787c3661af4edf6b093b459fec285f3da8f080257c98450
+
+Package: com.sini921.lockscreenhelper
+Name: LockScreenHelper
+Description: 锁屏界面相关的简单优化
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-21
+Installed-Size: 732
+Filename: debs/com.sini921.lockscreenhelper-0.0.1-21-roothide.deb
+Size: 90888
+MD5sum: 88eb596b87cedcaae815fdb9e65dfa2f
+SHA1: 0d0b7b15feacf92d37a876e0d08e4d72009bdfbe
+SHA256: 4aaaa4f6c3ebd9c606bb242e99c566cc8273a4add89430e9d3e4ffb0e3e44d57
 
 Package: com.sini921.lstimeseconds
 Name: LSTimeSeconds
@@ -31432,6 +31544,63 @@ Size: 3091532
 MD5sum: 130463cbdbe26754b9f09412fc60b7ef
 SHA1: 4a29d120b53286c1f5947f99ed57d26c85281b3d
 SHA256: 5975c32e93a72cface8f06837a1623f801117880665d40bb4a3b8238ae7a4e18
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 14.0), preferenceloader
+Architecture: iphoneos-arm
+Version: 9.0.2
+Installed-Size: 7564
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.2-rootful.deb
+Size: 3391932
+MD5sum: 7d38d72c231c35bf473b213fd6b33843
+SHA1: 9995dcf06cd99344bacddadc13b97e4e02a366ab
+SHA256: 8238cd52c6142aff7c54d7f3cde29b6914233a67beec2b2d41326f3848dac43c
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 9.0.2
+Installed-Size: 7628
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.2-rootless.deb
+Size: 3416884
+MD5sum: 6f65e820f5a6b05e94329ea899baa130
+SHA1: 44b6878a524f4dd14c3c09e138a9db2dc58c8205
+SHA256: eb1f73d5f4b8db2ece9ce6fa81c6a0e430abec5d67ca786896c134258f76e652
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 9.0.2
+Installed-Size: 7516
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.2-roothide.deb
+Size: 3374568
+MD5sum: e2a13c166ef34e042d14446e4a5780b3
+SHA1: 8fc867fdcc654356cee1be9101db41798891264d
+SHA256: 805a2a236e28cf1b50b34f94bdca6031f809e29eec54ebc9ba56da78a745184b
 
 Package: im.mjh.icbcjailbreakbypass
 Name: 工商银行越狱检测屏蔽
