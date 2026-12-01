@@ -27636,6 +27636,44 @@ MD5sum: 9308f1ca9c0bc4ae6b360e0e859b49bd
 SHA1: cb23280e034159212bdc4fc97885fe47eaf364b0
 SHA256: 611944635402b69b8e7aa6104ccbedaf4a24cfa6ea0ba3cc5f6853b0729f6971
 
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 552
+Filename: debs/com.tsangbaby.pp-1.1.1-rootless.deb
+Size: 101616
+MD5sum: 0fe47dd184568041ed49e4047050a54e
+SHA1: 209398b5ac509b94fc837733f0f725399d756ace
+SHA256: a07bf508892c7bb8a9fbd2d1eac4887d02c7c7b12ac4e95adf30468aa72c2787
+
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Installed-Size: 552
+Filename: debs/com.tsangbaby.pp-1.1.1-roothide.deb
+Size: 100060
+MD5sum: 2b6733a56d67c343fe1c8fc636fd0f78
+SHA1: c8f53af0043b77df8af0a95640098003fb2d789e
+SHA256: c843f6b135a34864c21f7b16c89c88a61bdf52332d0df3c84016e879a0fa1f69
+
 Package: com.tsangbaby.pulloverx
 Name: PullOver X
 Version: 2.4.1
