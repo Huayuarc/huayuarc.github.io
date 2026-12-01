@@ -17796,6 +17796,60 @@ MD5sum: f53b7dfedfd47decc72acfff99b3f985
 SHA1: 
 SHA256: bbd94f5b61058b4e1846c68f5669a9047d588b9d22969df98e73dc485bb6c569
 
+Package: com.qingye.prism
+Name: Prism
+Description: Prism — 动画加速、界面精简与音频增强工具箱
+ 以运行时 Hook 实现，不覆写系统文件。主菜单按 6 个类别组织，注销按钮直接放在工具分组。
+ .
+ 动画与速度：应用/应用内/文件夹/屏幕动画的速度与弹跳独立调节，支持 1–7 档与微调。
+ 程序坞：浮动 Dock、透明背景、隐藏分隔线、内容与数量、禁用场景。
+ 锁屏与通知：通知不亮屏、双击锁屏、移除解锁延迟、来电拒接、锁屏相机/手电开关、朝下锁屏、自动面容 ID。
+ 桌面与外观：隐藏 Home Bar、通知横幅背景/阴影、控制中心角落手势、图标飞入/抖动、切换器缩放、即时文件夹、录屏倒计时、应用打开方向。
+ 系统工具：禁用 App 资源库、清理僵尸进程、禁快门声、彻关 Wi-Fi/蓝牙、隐藏键盘图标、绕过充电器检测、禁用 OTA/企业签名验证、通话录音静音、Watch 配对兼容。
+ 音频增强：杜比解码、空间音频、10 段 EQ、6 种预设、全局增益/Q 值、主增益、声道平衡、测试音与一键重置。
+Maintainer: Huayuarc
+Author: 清野
+Section: Tweaks
+Replaces: com.huayuarc.speedster
+Conflicts: com.huayuarc.speedster
+Depends: firmware (>=15.0), preferenceloader, mobilesubstrate
+icon: https://huayuarc.github.io/icon/Speedster.png
+Architecture: iphoneos-arm64
+Version: 4.9.1.1
+Installed-Size: 580
+Filename: debs/com.qingye.prism-4.9.1.1-rootless.deb
+Size: 67084
+MD5sum: 88c800180be6a4ed758c7f272df19b8f
+SHA1: 4b27b893e0cf29240ff215559a856314583eed9b
+SHA256: 7916c31ca57961b2136e69a27446ab16cf1662ea6de442c74cd788ed2af34eb0
+
+Package: com.qingye.prism
+Name: Prism
+Description: Prism — 动画加速、界面精简与音频增强工具箱
+ 以运行时 Hook 实现，不覆写系统文件。主菜单按 6 个类别组织，注销按钮直接放在工具分组。
+ .
+ 动画与速度：应用/应用内/文件夹/屏幕动画的速度与弹跳独立调节，支持 1–7 档与微调。
+ 程序坞：浮动 Dock、透明背景、隐藏分隔线、内容与数量、禁用场景。
+ 锁屏与通知：通知不亮屏、双击锁屏、移除解锁延迟、来电拒接、锁屏相机/手电开关、朝下锁屏、自动面容 ID。
+ 桌面与外观：隐藏 Home Bar、通知横幅背景/阴影、控制中心角落手势、图标飞入/抖动、切换器缩放、即时文件夹、录屏倒计时、应用打开方向。
+ 系统工具：禁用 App 资源库、清理僵尸进程、禁快门声、彻关 Wi-Fi/蓝牙、隐藏键盘图标、绕过充电器检测、禁用 OTA/企业签名验证、通话录音静音、Watch 配对兼容。
+ 音频增强：杜比解码、空间音频、10 段 EQ、6 种预设、全局增益/Q 值、主增益、声道平衡、测试音与一键重置。
+Maintainer: Huayuarc
+Author: 清野
+Section: Tweaks
+Replaces: com.huayuarc.speedster
+Conflicts: com.huayuarc.speedster
+Depends: firmware (>=15.0), preferenceloader, mobilesubstrate
+icon: https://huayuarc.github.io/icon/Speedster.png
+Architecture: iphoneos-arm64e
+Version: 4.9.1.1
+Installed-Size: 572
+Filename: debs/com.qingye.prism-4.9.1.1-roothide.deb
+Size: 67040
+MD5sum: 35e56871bf3f860c1d76ecfef57e4785
+SHA1: c396e8d14d1720e9352b3ce289b6d2b919b34881
+SHA256: 08435c03935360153a111ba1f36895b20ac8c6aa963d8fc28debd9defa77aa65
+
 Package: com.qingye.screenshot
 Name: Screenshot
 Description: 一款集截图、冻结、长截图、标注、OCR、翻译与 AI 于一体的越狱截图插件。
@@ -29803,44 +29857,6 @@ Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
 SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 Architecture: iphoneos-arm64
-Version: 1.3.8
-Installed-Size: 792
-Filename: debs/com.zhuifeng.dateinfo-1.3.8-rootless.deb
-Size: 111968
-MD5sum: b74d5de2ff0e2d2d45e8511643ebc2bc
-SHA1: 0b2f32b5fd2c01a60b28bc9879693cfca165a64e
-SHA256: 2ad2f97974def3cfcb7e2f72982322477e8820085a016f0199feedf99b633d74
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64e
-Version: 1.3.8
-Installed-Size: 792
-Filename: debs/com.zhuifeng.dateinfo-1.3.8-roothide.deb
-Size: 112352
-MD5sum: df852a1e8837ece41dc6a97f21f780eb
-SHA1: cfe8f4a4490b64fa4eba907b671c50ad536e2bed
-SHA256: 38d69f66ae1b1c916e582679af668bf0c83d09ff844dd2317fe23c6d2fbf7b1a
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64
 Version: 1.3.9
 Installed-Size: 792
 Filename: debs/com.zhuifeng.dateinfo-1.3.9-rootless.deb
@@ -29973,6 +29989,44 @@ Size: 138636
 MD5sum: 2782a3d6572b7b862e6db0af839387a9
 SHA1: 5516f5c58979fdddbc2bdce187a89329fcac1db1
 SHA256: 4f79ded66cff1b3d983c92546abadf6facd179f6746682b24c8bef224b093ae1
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64
+Version: 1.4.2
+Installed-Size: 1112
+Filename: debs/com.zhuifeng.dateinfo-1.4.2-rootless.deb
+Size: 201284
+MD5sum: 94225e44c4ef209628b2752e6b931435
+SHA1: 889b82d50335834b97fd265dfd3515d8e788f76c
+SHA256: f22836edea220c9f2ac9b485250e9a972c76b7215c17e8723bc5ce7f7e0dd823
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.4.2
+Installed-Size: 1112
+Filename: debs/com.zhuifeng.dateinfo-1.4.2-roothide.deb
+Size: 200788
+MD5sum: 9900fc0728de4e7dd012934379ed3d29
+SHA1: 3b13a13c7525ffd8302e2246e2816f8ac7073d00
+SHA256: db2b4da0b13119e463564b57244d1472e01a79c4901adff29b69ef1bba3b63b8
 
 Package: com.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
@@ -35061,6 +35115,38 @@ Size: 6572
 MD5sum: ed5bf497ce629c4d73ab7144973b8d4a
 SHA1: 
 SHA256: a40470c81fb59d6177e0c7de06fdc1b262796383931313a4f22c327b020b5cc7
+
+Package: uuhelper
+Name: uu 远控增强
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Installed-Size: 460
+icon: https://huayuarc.github.io/icon/uuhelper.jpg
+Filename: debs/uuhelper-1.0.5-rootless.deb
+Size: 82468
+MD5sum: 05cf404cf00dcdaa1304768f1fdd8bca
+SHA1: 05ae1ab140d862be0a3b3bc516499cfe883b2684
+SHA256: f60eb5f6235ec863c540e1fcf27b34eb5095b05d426369cc63ea489de648a7f4
+
+Package: uuhelper
+Name: uu 远控增强
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Installed-Size: 460
+icon: https://huayuarc.github.io/icon/uuhelper.jpg
+Filename: debs/uuhelper-1.0.5-roothide.deb
+Size: 82184
+MD5sum: 58a83eb89ef534460d72869ec8889d5c
+SHA1: 1d94b2e31bdc7ed0ac226cded873764bd6b87a0d
+SHA256: 7192cd6d26a2c7056570472bfb361228e90502750da83bf96b6d8815c23d7d79
 
 Package: uuhelper
 Name: uu 远控增强
