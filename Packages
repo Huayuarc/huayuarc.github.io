@@ -29613,6 +29613,39 @@ MD5sum: 42fdb760758dc79fc4bf49c3bb99cba4
 SHA1: 
 SHA256: 4af36fc83a6ec8ed87b9ba7dd9b8b906a6b7f9b452712882a798fd1ae9af97e2
 
+Package: com.yzdmm.sbtoggle
+Name: 状态栏秒数 (SBToggle)
+Description: 在 iOS 状态栏时间后面显示秒数，可在设置面板中开关。
+Maintainer: yzdmm <yzdmm@localhost>
+Author: yzdmm <yzdmm@localhost>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.1.0-2
+Installed-Size: 360
+Filename: debs/com.yzdmm.sbtoggle-1.1.0-2-rootless.deb
+Size: 18464
+MD5sum: 926dbfb5ff0a6c9e31e6fb63c7217009
+SHA1: e2453e74e1b1df609b6290a92b6b50c9db385ea6
+SHA256: e0065e8f3452242933b7f9f94b7df3205a6c776dba123323baf3a0a4cc3d74f6
+
+Package: com.yzdmm.sbtoggle
+Name: 状态栏秒数 (SBToggle)
+Description: 在 iOS 状态栏时间后面显示秒数，可在设置面板中开关。
+Maintainer: yzdmm <yzdmm@localhost>
+Author: yzdmm <yzdmm@localhost>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.1.0-2
+Installed-Size: 360
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.yzdmm.sbtoggle-1.1.0-2-roothide.deb
+Size: 18592
+MD5sum: fedc49f0af12443fa4a5c65123e001b1
+SHA1: 3096a8a73381c2972010fff75a36e68e04d84874
+SHA256: b0f2b641f7a08787543e00fc1aaa4c92656c475a0b2dde4d32ca428e86126727
+
 Package: com.zege.liquidglaze
 Name: 液态琉璃 Liquid Glaze
 Version: 2.0.0-190
