@@ -6274,6 +6274,56 @@ MD5sum: 05abee030818d2d10de99184adcff1a7
 SHA1: 
 SHA256: 33bd9888508799abfa04c7e526a78949405d9edbcb5afbfba83d27e8e8e1ae78
 
+Package: com.dafeiyu.homebackring
+Name: HomeBackRing
+Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
+ .
+ 适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
+ 不适用：机械式 Home 键设备（iPad 全系、iPhone 6s 及更早）没有电容覆盖检测，
+ 碰环手势物理上无法识别，装上也不会有反应；其它全面屏机型无 Home 键同样不适用。
+ .
+ 支持系统：iOS 15.0 及以上（开发与实测环境为 iPhone SE3 / iOS 16.1；iOS 15 为理论支持，未实机验证）
+ 行为：碰环松手→返回上一级（键盘弹出时先收键盘）；按压回主页、双击多任务、长按等保持系统原生。
+ 架构：dylib 双架构 arm64 + arm64e。
+ 日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 3.19
+Installed-Size: 408
+Filename: debs/com.dafeiyu.homebackring-3.19-rootless.deb
+Size: 21464
+MD5sum: bc5c00a160ddfed9512ff4128a16da19
+SHA1: 65b16b695212e0c4e16f3c5c6279f8ad67f99b8e
+SHA256: 1bdf0c8a0cb592a9c7809216b4b267b4b8893786cbe65cfb87a7ca94c8adaa3c
+
+Package: com.dafeiyu.homebackring
+Name: HomeBackRing
+Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
+ .
+ 适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
+ 不适用：机械式 Home 键设备（iPad 全系、iPhone 6s 及更早）没有电容覆盖检测，
+ 碰环手势物理上无法识别，装上也不会有反应；其它全面屏机型无 Home 键同样不适用。
+ .
+ 支持系统：iOS 15.0 及以上（开发与实测环境为 iPhone SE3 / iOS 16.1；iOS 15 为理论支持，未实机验证）
+ 行为：碰环松手→返回上一级（键盘弹出时先收键盘）；按压回主页、双击多任务、长按等保持系统原生。
+ 架构：dylib 双架构 arm64 + arm64e。
+ 日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 3.19
+Installed-Size: 408
+Filename: debs/com.dafeiyu.homebackring-3.19-roothide.deb
+Size: 21436
+MD5sum: 7b988b8840299f9f736f1b2aae9b5f2e
+SHA1: 8a58544e69e669ebcaec1a85aa5c0705f5b4b013
+SHA256: 561637658041e52e3cc18bb8f8d83b559520cb54f2ed14fbfcfd9c16108d4cb5
+
 Package: com.dangkhoa.hotspotpro
 Name: HotspotPro
 Description: See how much data your Personal Hotspot has shared, who is using it, and cap them. 查看个人热点已共享的数据用量、接入设备，并可为设备设置流量上限。
@@ -6877,6 +6927,23 @@ MD5sum: 0431ca679678ff7ee76fa36668a59e96
 SHA1: 
 SHA256: 2cc80a70e655b4c51cbefc5fa993013dfa56cceb088aad60bb68c0ecd47ca417
 
+Package: com.doimty.urlschemeguard
+Name: URL Scheme Guard Core
+Description: Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery.
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Tag: purpose::uikit, compatible::ios14
+Architecture: iphoneos-arm64e
+Version: 0.6.2
+Installed-Size: 1216
+Filename: debs/com.doimty.urlschemeguard-0.6.2-roothide.deb
+Size: 195032
+MD5sum: 383e396ad17b25cbf2c1d75166051dfc
+SHA1: f4081cf96bbedba258d089e0008675f8ba321bc6
+SHA256: eb34700f66b926fe5e9d256536a79490f7ce1af121bca371d43d089f54472e0e
+
 Package: com.doimty.vedette
 Name: Vedette
 Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
@@ -6916,6 +6983,46 @@ Size: 277308
 MD5sum: 51546e3a80c952b627a6cb30083234fb
 SHA1: 
 SHA256: 6dcae961821369cb99b4826077fe37199506d2dedc05c085724bed6073f53716
+
+Package: com.doimty.vedette
+Name: Vedette
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Maintainer: doimty
+Author: udevs
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Architecture: iphoneos-arm64
+Version: 1.1.15-1
+Installed-Size: 1688
+Filename: debs/com.doimty.vedette-1.1.15-1-rootless.deb
+Size: 324592
+MD5sum: cb8f49ac5e03221fb51caac188f6ad3f
+SHA1: 6036067aaa68bb095e6958ae38ae6b752b96b0b9
+SHA256: bd58e4c3ad1b5431c1b5b8f4ef33506db2ae28bf140acc5cb8a7e3c29d5afe13
+
+Package: com.doimty.vedette
+Name: Vedette
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Maintainer: doimty
+Author: udevs
+Section: Tweaks
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Architecture: iphoneos-arm64e
+Version: 1.1.15-1
+Installed-Size: 1688
+Filename: debs/com.doimty.vedette-1.1.15-1-roothide.deb
+Size: 321916
+MD5sum: ff3a6f8d5e027966fc02c266c8d0bae6
+SHA1: efde499db6e45eaab246357790e0a76d2a29d955
+SHA256: 202161213b1fc31fc73ed1be3c27ff145a69c2d89a36f8eff7faed610466dc43
 
 Package: com.Doki.wxkeyboarduihook
 Name: 微信输入法自定义
@@ -11735,6 +11842,60 @@ Size: 107460
 MD5sum: e1378f18283186b158da9d8e24a61335
 SHA1: 38a8cc4056638d82fcfc6770d4131e2c7dcb9ef0
 SHA256: 0e5f7cd3c93cc68bb1479a9e9220bee3fb83fb246c61ca6abd8ed317f35a00a1
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64
+Version: 2.3.4
+Installed-Size: 1020
+Filename: debs/com.jiboteng.weatherclock-2.3.4-rootless.deb
+Size: 212660
+MD5sum: e1af611565be8fc4e74fa52ae59648e5
+SHA1: 50c07dc7979bc9112d17ab0ca0172dd5b05a47a9
+SHA256: dcda0fee737c189aba729f8a23eb53e427fa21c0c79dfbbb6971c4ef7eb0fb7b
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64e
+Version: 2.3.4
+Installed-Size: 1020
+Filename: debs/com.jiboteng.weatherclock-2.3.4-roothide.deb
+Size: 212616
+MD5sum: 5e05abe72c42a8fd8a6fda9b81abf97f
+SHA1: b55f80e92974a288ee8c0b183724b8d180967d37
+SHA256: a847ae3993307a0eb7fbf17c27ce6ab848cb555bc7c30b5d21e7d0b646076f19
 
 Package: com.jiuyue.lightisle
 Name: 灵动岛手电筒
@@ -31801,6 +31962,63 @@ Size: 3374568
 MD5sum: e2a13c166ef34e042d14446e4a5780b3
 SHA1: 8fc867fdcc654356cee1be9101db41798891264d
 SHA256: 805a2a236e28cf1b50b34f94bdca6031f809e29eec54ebc9ba56da78a745184b
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 14.0), preferenceloader
+Architecture: iphoneos-arm
+Version: 9.0.3
+Installed-Size: 7564
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.3-rootful.deb
+Size: 3406792
+MD5sum: 42cf56a6011d54db9865abdb777192f5
+SHA1: 129de6c804d18f91f86a75cd9db6eab212adb298
+SHA256: c98eb57fa5461b611e73c6f14c3c897b7095df2dde6560ccd68ef5ee3bf8737c
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 9.0.3
+Installed-Size: 7596
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.3-rootless.deb
+Size: 3419656
+MD5sum: d6f2210530f783d2faedfc3c4fce8a28
+SHA1: 8aaa8402a03de234ce983760cec7790bc0bde8f4
+SHA256: a07d82409570b073ed0e1a673c92d6d9f0a6dc78fe6411f194a4374bcb02440c
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 9.0.3
+Installed-Size: 7580
+icon: https://huayuarc.github.io/icon/fakeperm.png
+Filename: debs/im.mjh.fakeperm-9.0.3-roothide.deb
+Size: 3413700
+MD5sum: 1a41e9cfe2b21ef4ecc01922082c8d8f
+SHA1: 5cc498d0ecd3961442a3abdb44afbcbade36fa0b
+SHA256: fdc05ec2e8dd01773d4576efa377953beb3da1b11e21d04dace13fd62ec6e18a
 
 Package: im.mjh.icbcjailbreakbypass
 Name: 工商银行越狱检测屏蔽
