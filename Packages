@@ -9938,6 +9938,42 @@ MD5sum: 7b46a52abd172e588a262fba8d818887
 SHA1: 
 SHA256: 36687b2c425770dd652c0b4095e3037486f905c5a9877970e05c1ccf7afd2e06
 
+Package: com.huayuarc.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、性能优先（CLPC 配置档 + 不限频预算），以及 Battman 硬件信息页。
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 2164
+icon: https://huayuarc.github.io/icon/Insulation.png
+Filename: debs/com.huayuarc.insulation-1.2.0-rootless.deb
+Size: 169916
+MD5sum: 0e65910ff8d89aa64f14070ac360c988
+SHA1: 47b62b20517cba7776d975553c367af2869a0926
+SHA256: 52c85040e842c50994e2c08efc4cf7874f0b081645131cb3a8b63bbda9573c83
+
+Package: com.huayuarc.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、性能优先（CLPC 配置档 + 不限频预算），以及 Battman 硬件信息页。
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Installed-Size: 2116
+icon: https://huayuarc.github.io/icon/Insulation.png
+Filename: debs/com.huayuarc.insulation-1.2.0-roothide.deb
+Size: 167164
+MD5sum: d363922bb8fc7561ac3d454b46d28d87
+SHA1: 4592ff4befa9bb2d4c0d2f25b7b2a660098bb93c
+SHA256: 568b73cde7dc3c7eca7c0d4527ca82e1172549f36186cbe9e959e63e54505c01
+
 Package: com.huayuarc.lt-zj-noads
 Name: 联通智家 NoAds
 Author: Huayuarc <xuanhua880@gmail.com>
