@@ -13664,6 +13664,40 @@ MD5sum: 72047c32e6c59f0b6d5fb0604eaff0e0
 SHA1: e2ecc5573b1e39ef63e8c1a22a13d892654fd83b
 SHA256: 55e39b74a8425b1f1eb8a8d00f9a8ac23734d63baac89ff2a95d3a576f45dae7
 
+Package: com.minis.cclighttime
+Name: 自动锁定cc模块
+Description: 自定义多少时间锁屏控制中心模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: Control Center (Modules)
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.19
+Installed-Size: 244
+Filename: debs/com.minis.cclighttime-0.1.19-rootless.deb
+Size: 33240
+MD5sum: 512ec91856728e5013997c631eb691fd
+SHA1: 7a62c8262a0f6ee003d33eef29dda9f5f5f9b173
+SHA256: 241d975f8a15a9f58ac0a325f09ed8958a57dbdc15f13d89c161c4df4425ffc8
+
+Package: com.minis.cclighttime
+Name: 自动锁定cc模块
+Description: 自定义多少时间锁屏控制中心模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/cclighttime-rootHide-fix/CCLightTime/art/package-icon-512.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: Control Center (Modules)
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.19
+Installed-Size: 244
+Filename: debs/com.minis.cclighttime-0.1.19-roothide.deb
+Size: 33112
+MD5sum: a3402c73e5063f4d504302f99876a51c
+SHA1: 071fad2e3e4f9aa3e8cdf28f0986486bd8848b75
+SHA256: a1fb2d7a165c60690fa7fe958a36e1dc0e2bc654dee90ef2f9e9855fec3664a3
+
 Package: com.minis.fxxxksvideotool
 Name: FxxxKSVideotool 快手工具
 Version: 3.62
@@ -16901,6 +16935,42 @@ Size: 268196
 MD5sum: 067e4714ca1c75bfef7b02e3c37bba2e
 SHA1: 6ed8dc68095a1e14277bdb01dd6c714921862802
 SHA256: 9047bf6b711889afb5d56cc1d0e61d671be13ab00166f738251049d5eceebca5
+
+Package: com.netskao.perfectgrabber
+Name: Ntonia-游戏便捷信息卡片
+Description: 在游戏横屏状态下即可呼出
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 1032
+Filename: debs/com.netskao.perfectgrabber-2.0-rootless.deb
+Size: 228416
+MD5sum: 3272ba1e2fbab7394a9dafe3f4e87751
+SHA1: f27c5b446e593ea69fdeeba7318930e3371464de
+SHA256: a18aa97686d917d6464891595fafa7f9b120961e311a20c7cbe74103dea17677
+
+Package: com.netskao.perfectgrabber
+Name: Ntonia-游戏便捷信息卡片
+Description: 在游戏横屏状态下即可呼出
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 2.0
+Installed-Size: 1032
+Filename: debs/com.netskao.perfectgrabber-2.0-roothide.deb
+Size: 228312
+MD5sum: dd26d06e4b60f0adc64749ca320008f4
+SHA1: 0d7bd6942d411fbffcb44e15436bc591f78bbe13
+SHA256: 73ead7e33c11167c552482e39ed98a8bfcb117bce73a360bf591756bbaa79075
 
 SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.qqnotiavatar
 Package: com.netskao.qqnotiavatar
