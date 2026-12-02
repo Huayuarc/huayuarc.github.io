@@ -27982,6 +27982,40 @@ MD5sum: c5a56dafb06d0df74c1ae98ee462c6b6
 SHA1: 
 SHA256: 953dfe3f1a9073ee2ab5325e5df1ba9580e4c20575a2328e5c138e8b9323a86f
 
+Architecture: iphoneos-arm64
+Author: Apelin User
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Description: 统计所有应用的使用时长，支持日/周/月/累计查看
+icon: https://huayuarc.github.io/icon/appusagestats.png
+Installed-Size: 196
+Maintainer: Apelin User
+Name: 应用使用统计
+Package: com.test.appusagestats
+Section: Tweaks
+Version: 0.0.1
+Filename: debs/com.test.appusagestats-0.0.1-rootless.deb
+Size: 27304
+MD5sum: 17ee2df03a4f914733edba57fbf7de08
+SHA1: e1d50e0854fe28c73995628cf767c1d791f6696e
+SHA256: 3139943abdc2fa9b2546a0c16a2bc361aa1f4f59205518c061c4adab7288ec2b
+
+Package: com.test.appusagestats
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Description: 统计所有应用的使用时长，支持日/周/月/累计查看
+Name: 应用使用统计
+icon: https://huayuarc.github.io/icon/appusagestats.png
+Author: Apelin User
+Maintainer: Apelin User
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 207
+Filename: debs/com.test.appusagestats-0.0.1-roothide.deb
+Size: 26980
+MD5sum: 43b9e82f25417ae8cf4573b117b0eb84
+SHA1: 401c70609130498a20d1fb67a690bc7ac1d1b136
+SHA256: 29fb41ccb009b726b41454c18e878a23aa3a1594da1aef2373e4eda53190036b
+
 Package: com.thefool.ccaudioplay
 Name: CCAudioPlay 控制中心播放器美化
 Description: 播放器美化 不支IOS15
