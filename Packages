@@ -11966,6 +11966,40 @@ MD5sum: 402803041000a4fb302de78a323bdaf6
 SHA1: b0701600031690ee90a65c512939c0400e890dcf
 SHA256: ff06202a6e3e5dde8594ce926d62bfd298488857b94f9622508edc800bb89f93
 
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Utilities
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.6
+Installed-Size: 2356
+Filename: debs/com.jkclub.app-1.0.6-rootless.deb
+Size: 1169592
+MD5sum: 29bd8575b6512c711b5a6cfcf3a34f54
+SHA1: 241426e6642e1090393c54e1eb687ec4a9931874
+SHA256: c9ace90f90557b86c4532d902b056584d3f1facceb8f0476e1e5c6359a39d720
+
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Utilities
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.6
+Installed-Size: 2356
+Filename: debs/com.jkclub.app-1.0.6-roothide.deb
+Size: 1175468
+MD5sum: bd5b1ccc2e92b55ff46280b1a6663d02
+SHA1: d5509409c7b45b8e5a57dec818d35bfbb851df0a
+SHA256: 326d3d180c672d85a9fa3e76b27f3ccff1af8a0c03d0d9b33bf615ddf59fb4e9
+
 Package: com.johndie.anywhere
 Name: Anywhere
 Description: 将应用程序和小组件放置在主屏幕上的任意位置，中间有空白，就像iOS 18一样。对于iOS 15到17。没什么需要设置的：安装并拖动。Place apps and widgets anywhere on the Home Screen, with empty spaces in between, like iOS 18. For iOS 15 to 17. Nothing to set up: install it and drag.
@@ -24096,6 +24130,42 @@ MD5sum: 1d8ebeeedb616c6a2bd530cc22db3d4b
 SHA1: c3b43a69f9322c61b7219c232e1d174cf58adb88
 SHA256: 0b14456c55dc75d763e9e823974258b1a6c96829d2e29afbdd6dfe480d8f1aa2
 
+Package: com.sini921.kayokolite
+Name: KayokoLite
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+Architecture: iphoneos-arm64
+Version: 4.3.3-14
+Installed-Size: 3128
+Filename: debs/com.sini921.kayokolite-4.3.3-14-rootless.deb
+Size: 806636
+MD5sum: 22438ff506f533018634bd3c864039db
+SHA1: 0a7352e14e657fa407abfb5d90731564adf05ad3
+SHA256: 67a328c00d89e5511995df8dddeb612af8c0ca10b26104244f3f0d338e10f2de
+
+Package: com.sini921.kayokolite
+Name: KayokoLite
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+Architecture: iphoneos-arm64e
+Version: 4.3.3-14
+Installed-Size: 3112
+Filename: debs/com.sini921.kayokolite-4.3.3-14-roothide.deb
+Size: 803844
+MD5sum: 300d5f2d6e09b14c38fa0502658641a1
+SHA1: 572d3b4e5f304b6b18e72740c72b03fa35ba03b2
+SHA256: 12d7fc728a1f717088b7de27aef30ae69c14ce78759abd218ab39964be45ae66
+
 Package: com.sini921.liquidglassswitch
 Name: LiquidGlassSwitch
 Description: 液态玻璃开关
@@ -32919,6 +32989,38 @@ Size: 1243672
 MD5sum: 44094185d97111307d9f26707671abf3
 SHA1: 49e2cf13201e1598bd6856dfd4834abc1598b07c
 SHA256: 252992e1d7a679ceb8c79db94a2d65a78c055b183c6bed933e4aa2e2cbcb2582
+
+Package: iya.banana.ios27animation
+Name: iOS27 Animation
+Description: iOS27-inspired system animations for iOS15-18. Purchase and device activation required.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0.15
+Installed-Size: 4148
+Filename: debs/iya.banana.ios27animation-1.0.15-rootless.deb
+Size: 1274264
+MD5sum: 3c9747674c6f1e9afb8a05cb2d640435
+SHA1: 871aaf96f08b43f62e9f23e871fcf2d970818075
+SHA256: 8c4c602d10c50f7f8e0dfa560b8d98cbb7ecc5804662c189e0a745d45ccc8a55
+
+Package: iya.banana.ios27animation
+Name: iOS27 Animation
+Description: iOS27-inspired system animations for iOS15-18. Purchase and device activation required.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.15
+Installed-Size: 4144
+Filename: debs/iya.banana.ios27animation-1.0.15-roothide.deb
+Size: 1274436
+MD5sum: 732cfe1b1bf6e42bf7cd2301e9d2ad53
+SHA1: ded6d28fbbeb109aa436c20591cbb1f1084cfd5f
+SHA256: 94b81091e380808c6d584dba4c060fc621f493579394e3fa824044f4a24d6cc9
 
 Package: iya.banana.ios27wallpaper
 Name: StockWallpapers
