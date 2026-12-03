@@ -7313,6 +7313,41 @@ MD5sum: d76569ce572a5f42695e9ca3c0fbf7f5
 SHA1: 845010176bc515bf346f547ee89f75dae71d4823
 SHA256: ac070aee2b3603d12d0818de3df324075f9e9fd29d63c52554cec3294a1b8b93
 
+Package: com.dy778.douyin
+Name: DY778
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Maintainer: DY778
+Author: DY778
+Section: Tweaks
+Depends: firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 1.1-4
+Installed-Size: 5932
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.dy778.douyin-1.1-4-rootless.deb
+Size: 1888632
+MD5sum: f0ecf6da3e587dc04ae0dd391a3d416f
+SHA1: d52cf537e1de954c654b69de6d69b4c58e41a20d
+SHA256: 038ec9f1bd3e9a6bd0238c1abd74e4fd2af89c867568ef3e6eba02dcc2f9937d
+
+Package: com.dy778.douyin
+Name: DY778
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Maintainer: DY778
+Author: DY778
+Section: Tweaks
+Depends: firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Version: 1.1-4
+Installed-Size: 5932
+Pre-Depends: rootless-compat(>= 0.9)
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.dy778.douyin-1.1-4-roothide.deb
+Size: 1889692
+MD5sum: 3138d8312b5615b2dd6fe0d60d725df1
+SHA1: 8cbf3c565abc414f197c26603adebfd315b8211e
+SHA256: 38c41c28736a41919abb444d7d9d16f1f8e084e88eb6995283bd4fbfc1582ba2
+
 Package: com.dynamicx.tweak
 Name: DynamicX
 Description: 万物皆上岛
