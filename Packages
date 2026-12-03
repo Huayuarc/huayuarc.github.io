@@ -28714,6 +28714,40 @@ MD5sum: fb7b05fefc566f44461cd6cd47d75f08
 SHA1: 685591385e9cf71c7fcb735313bb34b123bd6a38
 SHA256: 18f66ca382dee8069ebd97fd12e288ba2fd7bb723bbd8c3b657ddbf2e9f461b4
 
+Package: com.user.autovpncontrol
+Version: 0.0.4
+Architecture: iphoneos-arm64
+Description: 根据应用规则自动连接或断开 Shadowrocket。需要安装 VPNCC 控制开关。
+Name: Auto VPN Control
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Author: Apelin User
+Maintainer: Apelin User
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, com.huayuarc.vpncc
+Installed-Size: 419
+Filename: debs/com.user.autovpncontrol-0.0.4-rootless.deb
+Size: 34536
+MD5sum: f3721f5e1c4b30fde811abcc926dcf97
+SHA1: c07d30fec80f8069370a8bb7f27bbd42681ae35d
+SHA256: 1f96df963e51bf0fb88622cce0f813643f58f1a56b4580bc57b336cb1ff1455e
+
+Package: com.user.autovpncontrol
+Version: 0.0.4
+Architecture: iphoneos-arm64e
+Description: 根据应用规则自动连接或断开 Shadowrocket。需要安装 VPNCC 控制开关。
+Name: Auto VPN Control
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Author: Apelin User
+Maintainer: Apelin User
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, com.huayuarc.vpncc
+Installed-Size: 193
+Filename: debs/com.user.autovpncontrol-0.0.4-roothide.deb
+Size: 29696
+MD5sum: 332986e4794b2ab359d4b5803d3640d7
+SHA1: 9ff383febb815bed766eb25bb32214968e45db33
+SHA256: 101de11c3fedddde07c588d9f2bf632d4486db2e4cacfec6cdedf72e1e00b56b
+
 Package: com.vanson.modifier
 Name: VansonModifier
 Description: Vanson U Know?
