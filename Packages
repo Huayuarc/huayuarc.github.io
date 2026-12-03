@@ -11854,6 +11854,60 @@ MD5sum: 5e05abe72c42a8fd8a6fda9b81abf97f
 SHA1: b55f80e92974a288ee8c0b183724b8d180967d37
 SHA256: a847ae3993307a0eb7fbf17c27ce6ab848cb555bc7c30b5d21e7d0b646076f19
 
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64
+Version: 2.3.5
+Installed-Size: 1152
+Filename: debs/com.jiboteng.weatherclock-2.3.5-rootless.deb
+Size: 237180
+MD5sum: e08f958d9a6e17a17b735c45e204ffa7
+SHA1: e6b1e0fe9e631cca9f70e0f720130fdf42d905f1
+SHA256: a617c041a16f5971a16e54377559b9274976f891fa909242bb47d6eeebfd9358
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64e
+Version: 2.3.5
+Installed-Size: 1152
+Filename: debs/com.jiboteng.weatherclock-2.3.5-roothide.deb
+Size: 236908
+MD5sum: 0a31bf5f3a1feaf0c0f3bdc28434f416
+SHA1: cdb4d3fe0cc69d2930ac9d4db31833f85a440f52
+SHA256: a2ab386d02d8226223b2558818c11f9d5ed6436028b05f93de11645a9bd349e8
+
 Package: com.jiuyue.lightisle
 Name: 灵动岛手电筒
 Description: 为iOS16添加灵岛手电筒控制
@@ -11956,6 +12010,40 @@ Size: 1175468
 MD5sum: bd5b1ccc2e92b55ff46280b1a6663d02
 SHA1: d5509409c7b45b8e5a57dec818d35bfbb851df0a
 SHA256: 326d3d180c672d85a9fa3e76b27f3ccff1af8a0c03d0d9b33bf615ddf59fb4e9
+
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Utilities
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Installed-Size: 2372
+Filename: debs/com.jkclub.app-1.0.7-rootless.deb
+Size: 1176872
+MD5sum: a917082a2c33d6e410461060a9687f17
+SHA1: fd0d0d02b8829d3e0448b9472adaecf2e1a53676
+SHA256: 0fbbd28b8e6f01889c5ef675e7a0eac8deab3522f353fb97fd280ab8081e0746
+
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Utilities
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Installed-Size: 2372
+Filename: debs/com.jkclub.app-1.0.7-roothide.deb
+Size: 1181468
+MD5sum: f1f0bcfa3aa60d46d3511bc49b0f2e78
+SHA1: b5c8158dee25a6838dde97fcf16467e6cd6190e3
+SHA256: 56122e123ed557e071a7a3a30c1066b5e71e81bfda5bd92f8cea1240c6875148
 
 Package: com.johndie.anywhere
 Name: Anywhere
@@ -33540,6 +33628,38 @@ Size: 151276
 MD5sum: 4a598e0007674a08c7e84ab8a29ada52
 SHA1: 
 SHA256: 6d8ff79994e533393c5771523482d3dc8529143cdf4f44f4dceb4ab9117d63b5
+
+Package: iya.banana.pickerwheeldock
+Name: KineticDock
+Description: A magnifying and scrolling Dock for iOS 15-17, with experimental iOS 18 and 26 support.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 19.0) | firmware (>= 26.0), firmware (<< 27.0)
+Architecture: iphoneos-arm64
+Version: 0.1.8
+Installed-Size: 984
+Filename: debs/iya.banana.pickerwheeldock-0.1.8-rootless.deb
+Size: 178892
+MD5sum: ef4e6be01ec9d419f6b7e9473bba2b88
+SHA1: 580f1b09a072331e098771dbdd866164bfe10cdf
+SHA256: 74ac5c2564fdc11c22a910cf1ad45aba2ca1a2cefef2314f49b3c083ddfc3a72
+
+Package: iya.banana.pickerwheeldock
+Name: KineticDock
+Description: A magnifying and scrolling Dock for iOS 15-17, with experimental iOS 18 and 26 support.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 19.0) | firmware (>= 26.0), firmware (<< 27.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.8
+Installed-Size: 984
+Filename: debs/iya.banana.pickerwheeldock-0.1.8-roothide.deb
+Size: 179524
+MD5sum: 94f433f669d66e7c78af3e0133108901
+SHA1: 2e40d4931e6af3cb061584069b527bda0e0b7e08
+SHA256: 5aa3f34da646f250e049233a44d01574176af018bea2016218035c689060c9b5
 
 Package: iya.banana.spatialscene
 Name: SpatialScene
