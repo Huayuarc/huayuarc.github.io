@@ -31580,6 +31580,45 @@ MD5sum: d3670b25bd8f1fd1c0883e639aae4f3c
 SHA1: 5ee9b336d6f55e5a6317fbc0d381e420ddbe7c10
 SHA256: 56d342f0ac0628619eb36b9684819a00c1191b0783f247ee162d0ce6ab4476b0
 
+Package: com.zooah.swipedeck
+Name: SwipeDeck - 快捷助手
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Maintainer: zooah212
+Author: zooah212
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 0.6.8-10
+Installed-Size: 8400
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+Filename: debs/com.zooah.swipedeck-0.6.8-10-rootless.deb
+Size: 2683480
+MD5sum: ec10690d06c12bf4addc5a8bba792a9f
+SHA1: 35cee012bd8f8c0eeffbd33fca591d9c8ba027b3
+SHA256: 5a02d7b6427a5b75f65a82859bb948d512edfbb63afd007e14f010ea38f06fe0
+
+Package: com.zooah.swipedeck
+Name: SwipeDeck - 快捷助手
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Maintainer: zooah212
+Author: zooah212
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 0.6.8-10
+Installed-Size: 8400
+Pre-Depends: rootless-compat(>= 0.9)
+SileoDepiction: https://huayuarc.github.io/sileodepiction/swipedeck/swipedeck.json
+icon: https://huayuarc.github.io/icon/swipedeck.png
+Filename: debs/com.zooah.swipedeck-0.6.8-10-roothide.deb
+Size: 2648564
+MD5sum: 7b0e120c94ecc67d2143b047d05fe6a2
+SHA1: 6865fcd32690663c5a978d1436e606afe12c9fd6
+SHA256: 17b8fbe052b96423847c3b3c5ec345ca0fc97cb8c3563ba7fb6d7b3a3b0ced10
+
 Package: com.zqbb.savephotos
 Name: Hello Snapper3
 Description: 全屏截图按钮增加(保存至相册)功能,超过7个按钮时UI补全至7个,强迫症福音~!!!
