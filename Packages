@@ -6128,6 +6128,45 @@ MD5sum: 96ab8bf96058e41aa7647099132b0325
 SHA1: 
 SHA256: ffa5f4f97dac88e0223dadbe751b44292c6cc9dffb34b04b82f7388106cef4ec
 
+Architecture: iphoneos-arm64
+Author: donk
+Description: 联通首页整页重构，粉红新版面只留话费、流量、语音和常用入口，清爽直达。
+ - 话费流量：点卡直达余量与账单详情
+ - 常用入口：搜索、服务大厅、充话费一键直达
+ - 在线客服：通通助手秒开，图标指纹自学认人
+ - 开屏广告：冷启动与切回前台一并屏蔽
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Installed-Size: 716
+Maintainer: donk
+Name: 联通优化
+Package: com.custom.mobilebusiness.donk
+Section: Tweaks
+Version: 1.0
+Filename: debs/com.custom.mobilebusiness.donk-1.0-rootless.deb
+Size: 214456
+MD5sum: 99b785149815757367ef3a5201bf394e
+SHA1: 189ceba3b7e62a1e0b3a64a6d6cee0ec87ba7d37
+SHA256: c38287407ecf937519422943f2511a436de7698eaee7880f70e60c6560aca017
+
+Package: com.custom.mobilebusiness.donk
+Name: 联通优化
+Version: 1.0
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Author: donk
+Description: 联通首页整页重构，粉红新版面只留话费、流量、语音和常用入口，清爽直达。
+ - 话费流量：点卡直达余量与账单详情
+ - 常用入口：搜索、服务大厅、充话费一键直达
+ - 在线客服：通通助手秒开，图标指纹自学认人
+ - 开屏广告：冷启动与切回前台一并屏蔽
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Filename: debs/com.custom.mobilebusiness.donk-1.0-roothide.deb
+Size: 214640
+MD5sum: a426b583350ed77aad7ae2dcdea7fc6c
+SHA1: ff7472cfee940dc172df7ae80f0f5348a94f5c56
+SHA256: 73bb5713f5220706ca58c445619ebf7b5d1c5ac60acdbceca7625ee211200363
+
 Name: HapticSleep
 Package: com.cydiageek.hapticsleep
 Priority: optional
