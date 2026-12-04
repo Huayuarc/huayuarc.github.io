@@ -13987,6 +13987,68 @@ MD5sum: ce18808deeff7c18dc7919d24a763729
 SHA1: a0a1c553decafe2443598da04d4a004f8f352648
 SHA256: d8084306d9fa52634f5482714d9e7d5dee82279f5ed9540bcb98ab57b389fdcd
 
+Package: com.mg.pavo
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4285
+Filename: debs/com.mg.pavo-1.0.6-rootless.deb
+Size: 1673616
+MD5sum: 8a95c2270477957e68bba8fbf34e1e06
+SHA1: 282446ea48c9f840cfc35cd4936c18bf160878c4
+SHA256: 1df7af4fb9423aed3f37239a9cdbff844c1b5da04b4803bfaa319bac664cd147
+
+Package: com.mg.pavo
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4301
+Filename: debs/com.mg.pavo-1.0.6-roothide.deb
+Size: 1672876
+MD5sum: 6d528dd6266539570d8413db8e60b8e1
+SHA1: 67efce46e3d7068617211173dc6cab698c7c7359
+SHA256: 2c5714047e2a23c2f818197e36abd4674f1a6670d80873f2a62ef1d64a023495
+
 Package: com.miguelaka95.bettercc
 Name: BetterCC
 Version: 0.0.51
@@ -35307,6 +35369,62 @@ Size: 160624
 MD5sum: 344030cb3a8f2de49ea0cadcd02a624f
 SHA1: 4b86ea2186ae5fdfd3812f8448366c0a6f808f9b
 SHA256: 43910a0c1272dedcaf99954fecab054b209b19b57e5863b91d8b10d2bca5cdad
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 1.0.14
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Architecture: iphoneos-arm64
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.14-rootless.deb
+Size: 161092
+MD5sum: 62063153b130ed2797bc0e9f1bdd4f5b
+SHA1: 03617d76f925e8ef69412bf188c73895c8099b54
+SHA256: a1a368adf03dd4cf1065c050701633b312b2b43efec3e3160f83814e02dc3717
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 1.0.14
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Architecture: iphoneos-arm64e
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.14-roothide.deb
+Size: 161172
+MD5sum: ae00592436effbc130fcb7ccbcca664b
+SHA1: 2728cc52189f3ef2e862b269d296ad6017f96ceb
+SHA256: fd5cfaab0b06276fc1ed3dcf16d0a53eae20b82ec3cd78ad08db011df7413026
 
 Package: me.ikghd.pmp
 Section: Tweaks
