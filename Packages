@@ -12644,6 +12644,39 @@ MD5sum: 034e20abd89a78458d68999fb9af32f9
 SHA1: 
 SHA256: a636560d589feaf15eb3e0526773e44bf2ffe40762659895b6d4c9e3e001624a
 
+Package: com.jumping.wxcallmute
+Name: 微信通话助手
+Version: 1.0.47
+Architecture: iphoneos-arm64
+Description: 拨打时和接通后都静音麦克风，避免小孩误触通话，或者不知何时接通，这边讲话被对方误听到的尴尬场景！仅自用学习研究！24小时内请卸载
+Maintainer: jumping
+Author: jumping
+Section: Tweaks
+Depends: firmware (>= 14.0)
+icon: https://huayuarc.github.io/icon/WeChat.jpg
+Filename: debs/com.jumping.wxcallmute-1.0.47-rootless.deb
+Size: 66288
+MD5sum: 3552e94320fd376ff85a4c94d0c16405
+SHA1: ceccd822724bb910334de5c03fbc94e599910a80
+SHA256: ccc19e8eb2e5184ddd2f83ac3c2e10cd4f32a4e57eb90734c94374743828d162
+
+Package: com.jumping.wxcallmute
+Name: 微信通话助手
+Version: 1.0.47
+Architecture: iphoneos-arm64e
+Description: 拨打时和接通后都静音麦克风，避免小孩误触通话，或者不知何时接通，这边讲话被对方误听到的尴尬场景！仅自用学习研究！24小时内请卸载
+Maintainer: jumping
+Author: jumping
+Section: Tweaks
+Depends: firmware (>= 14.0)
+Pre-Depends: rootless-compat(>= 0.9)
+icon: https://huayuarc.github.io/icon/WeChat.jpg
+Filename: debs/com.jumping.wxcallmute-1.0.47-roothide.deb
+Size: 66380
+MD5sum: 76205518cd02e39264890d20086f598a
+SHA1: 199b57f94623f6fd9dee08e717d41b04a79b4c99
+SHA256: cc425118bd327e15756e85833a70304d748a2cc5ad1282ab5f7cacc352b4cfac
+
 Package: com.jzksnsjswkw.feemcrack
 Name: Feemcrack
 Description: An awesome MobileSubstrate tweak!
@@ -14152,6 +14185,40 @@ Size: 33112
 MD5sum: a3402c73e5063f4d504302f99876a51c
 SHA1: 071fad2e3e4f9aa3e8cdf28f0986486bd8848b75
 SHA256: a1fb2d7a165c60690fa7fe958a36e1dc0e2bc654dee90ef2f9e9855fec3664a3
+
+Package: com.minis.cclighttime
+Name: 自动锁定cc模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: Control Center (Modules)
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.27
+Installed-Size: 252
+Filename: debs/com.minis.cclighttime-0.1.27-rootless.deb
+Size: 48504
+MD5sum: d272b91625686589303cfb6143499521
+SHA1: d214338a1b4f3c441fb987faf657d5f868bd61e8
+SHA256: 064de561bf17108d71bbae29827743965298b37c45e110862f2e5343e58a294d
+
+Package: com.minis.cclighttime
+Name: 自动锁定cc模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: Control Center (Modules)
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.27+roothide.1
+Installed-Size: 252
+Filename: debs/com.minis.cclighttime-0.1.27+roothide.1-roothide.deb
+Size: 41152
+MD5sum: 7c4beb379e8679e62f44c1f881b35e23
+SHA1: 55758813f9e116d9331336ecb85647da04c3812d
+SHA256: c4976a02c8f69329f9ed4d8929eada954c6c883761a1e1b0e80dde11ec2d3b10
 
 Package: com.minis.dafeiyupet
 Name: 大肥鱼桌宠
@@ -16804,6 +16871,52 @@ MD5sum: 60ff83e52d1c794d55a9bdab71271208
 SHA1: a83ca8da2ca766e949b3d68d4da4f087018a062b
 SHA256: de272c9c90bc2f14d7fcd19de15992e751e26377e116e403be95ce47aceec0fa
 
+Package: com.netskao.batterycycletime
+Name: 电池周期
+Description: 它只干一件事：记下你拔掉充电器以后，手机亮屏多久、息屏多久，哪个应用跑了多久、耗了多少电。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Maintainer: Huayuarc
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64
+Version: 2.1-2
+Installed-Size: 604
+Filename: debs/com.netskao.batterycycletime-2.1-2-rootless.deb
+Size: 100120
+MD5sum: d14d8d06e680e1c084ff0f3de814ccfb
+SHA1: b248fea950a6a371324abc2fd9f627e24ab89a24
+SHA256: 759ed613ab35ed8f6a7cb198e90ec20ce410426f5ec3e991af796dabcdddc8e7
+
+Package: com.netskao.batterycycletime
+Name: 电池周期
+Description: 它只干一件事：记下你拔掉充电器以后，手机亮屏多久、息屏多久，哪个应用跑了多久、耗了多少电。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Maintainer: Huayuarc
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64e
+Version: 2.1-2+roothide
+Installed-Size: 604
+Filename: debs/com.netskao.batterycycletime-2.1-2+roothide-roothide.deb
+Size: 100020
+MD5sum: 111bfca2a4c480e1ef42870a7b9884cf
+SHA1: 6757a1fa00d09e93396c0e5c06700a0ca4841a17
+SHA256: 9f818c5403d99e5405c49d5cd7b743632cc73cd0dcd4dfb978f14a9e1c50c926
+
 Package: com.netskao.ccbadgeclear
 Name: CCBadgeClear 清理角标
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
@@ -17498,6 +17611,42 @@ Size: 228312
 MD5sum: dd26d06e4b60f0adc64749ca320008f4
 SHA1: 0d7bd6942d411fbffcb44e15436bc591f78bbe13
 SHA256: 73ead7e33c11167c552482e39ed98a8bfcb117bce73a360bf591756bbaa79075
+
+Package: com.netskao.perfectgrabber
+Name: 游戏便捷卡片
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 3.0
+Installed-Size: 1032
+Filename: debs/com.netskao.perfectgrabber-3.0-rootless.deb
+Size: 228500
+MD5sum: 8ee6c1229543a25f002542a0cf728fdc
+SHA1: d5c70f850863ce3650518bface86eca3d6997520
+SHA256: 9446153964ce6671a110580c27bd3372fba02671b72d568ca0081ff8931316b7
+
+Package: com.netskao.perfectgrabber
+Name: 游戏便捷卡片
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 3.0+roothide
+Installed-Size: 1032
+Filename: debs/com.netskao.perfectgrabber-3.0+roothide-roothide.deb
+Size: 228544
+MD5sum: 1211371bbefeb8c0a799ad0fc11ae349
+SHA1: 34a709fa53cec3e1052cef597628d20268969f64
+SHA256: f03c3a1fd4dd39308dc076341313a6837dc53bc49692b289f5006220aea5b279
 
 SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.qqnotiavatar
 Package: com.netskao.qqnotiavatar
