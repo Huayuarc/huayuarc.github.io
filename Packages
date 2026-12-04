@@ -28971,6 +28971,42 @@ MD5sum: d4121116a2a7e1fee9f65e25bb050250
 SHA1: 3f9b17fcd98b7d6d6451e0b8c6851d9fe26ea6e4
 SHA256: 6bb9fa270b675b93f407cbba784c06102500058d45388fc54cfaac9b41f96011
 
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64
+Version: 0.9.6
+Installed-Size: 3260
+Filename: debs/com.tsangbaby.galaxy-0.9.6-rootless.deb
+Size: 721000
+MD5sum: 95636ceda2dbc68842700ed59426ffb9
+SHA1: 23eec205262e2a427b5cfbbfb9cbb3229fceb516
+SHA256: a191fbb630a27fac9fa0ebc4df8d0e12ce5bb5e46877f0ec72a57a883556d28f
+
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64e
+Version: 0.9.6
+Installed-Size: 3260
+Filename: debs/com.tsangbaby.galaxy-0.9.6-roothide.deb
+Size: 720300
+MD5sum: 944942aa2dc674d273ab4a9d485dd003
+SHA1: d825af59008b431a87003f87a4a83c7f552bf316
+SHA256: a29acbc3811f51c992cd19d8bd17182898b9f0eb9a2e1277f1c194fba8b6f1cd
+
 Package: com.tsangbaby.kayoko
 Name: Kayoko
 Description: Kayoko 剪切板，Tsangbaby 基于 mlgm 版进行二次修改
@@ -35215,6 +35251,62 @@ Size: 159452
 MD5sum: 51d625edfa9e1e842700bbf1e8aadcdf
 SHA1: ab3543286c91a0e9eb6356d7b43d2d29085e3717
 SHA256: 75814ebdcd9daeec9d3a039d215500f8f62f078190d8098bafa7b6e050f5b874
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 1.0.13
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Architecture: iphoneos-arm64
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.13-rootless.deb
+Size: 160648
+MD5sum: 25a277406dcde13aac9b1e9a74c60d0f
+SHA1: e00178fd3868083f45e9305ff1aace2f0d78606a
+SHA256: 6107ff0a9993b5f977aae944297cb376318a20db2fbe17a113cdc0d05efb4503
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 1.0.13
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Architecture: iphoneos-arm64e
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.13-roothide.deb
+Size: 160624
+MD5sum: 344030cb3a8f2de49ea0cadcd02a624f
+SHA1: 4b86ea2186ae5fdfd3812f8448366c0a6f808f9b
+SHA256: 43910a0c1272dedcaf99954fecab054b209b19b57e5863b91d8b10d2bca5cdad
 
 Package: me.ikghd.pmp
 Section: Tweaks
