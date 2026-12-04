@@ -13511,6 +13511,42 @@ MD5sum: 43489b68d60c49c866b35b36b6714ef7
 SHA1: 
 SHA256: 103f1eab5a41e6b9ffae2aa0136175f8d69626c7b63e2ce33e8c2d6cb6d475a3
 
+Package: com.mallin.wifistrongest
+Name: WiFi 自动优选
+Description: WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！
+Maintainer: Mallin
+Author: Mallin
+Section: Tweaks
+Depends: firmware (>= 16.0), preferenceloader
+Tag: role::enduser
+icon: https://huayuarc.github.io/icon/WiFiStrongest@3x.png
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 1060
+Filename: debs/com.mallin.wifistrongest-1.0.0-rootless.deb
+Size: 134816
+MD5sum: 0d6f3411d374888d0f5eec59dcd80b25
+SHA1: 489a436af9419e9f70610c6b3fe4aabfb7626936
+SHA256: d8523c630f63925fad9813836106b77344fa546620f9f00baeaad9aef1344405
+
+Package: com.mallin.wifistrongest
+Name: WiFi 自动优选
+Description: WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！
+Maintainer: Mallin
+Author: Mallin
+Section: Tweaks
+Depends: firmware (>= 16.0), preferenceloader
+Tag: role::enduser
+icon: https://huayuarc.github.io/icon/WiFiStrongest@3x.png
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 1060
+Filename: debs/com.mallin.wifistrongest-1.0.0-roothide.deb
+Size: 134780
+MD5sum: 47ab859d366a2585cf30ab8110cf98fd
+SHA1: c082f646c968ae4ab38c07b55713dfa163d8f0b8
+SHA256: 9f0007b5ae5f26ef0336e2b53e5a82d700171b3619f1e075d7d88f0b4bcdec83
+
 Package: com.mg.adskips
 Name: AdSkip 跳过启动广告
 Description: 快速跳过开屏广告
@@ -32822,6 +32858,54 @@ MD5sum: 66a968cef8f0a292261a4f7f960a3967
 SHA1: ca2a590904b647fcac986c4f74cdef53af0abd60
 SHA256: 136bc75792f74398b2b0dc07e3fb30275cbcdaafa96518653fd35ad211174cac
 
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 3.2.8
+Installed-Size: 2632
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.8-rootful.deb
+Size: 885880
+MD5sum: be011a6f2a0be6012ebd3ce0e4b24701
+SHA1: b9ae18de4ef9661604d0421beaed822cd1f98b02
+SHA256: b3ea47890eb590a7865d86b908a9f39b8b0e076a18582f267a1031ce70dec699
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.2.8
+Installed-Size: 2648
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.8-rootless.deb
+Size: 887744
+MD5sum: d4e492ebdfcf689c75bdc88ddb8cf5b3
+SHA1: c92a5059c8a08598fa94026b32c03365ef7db740
+SHA256: 6d6af97ae7949e3cbedf6afbe936653dca8de5f1d4c3b1539e8f9258201827e7
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.2.8
+Installed-Size: 2648
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.8-roothide.deb
+Size: 884524
+MD5sum: e7a70cac05d24c5077c1b4db5a475d7d
+SHA1: 0257d541ff76bf86e79383038f15f7b22d2c3cb6
+SHA256: caabf140c575d045dfd5953f6715fddd6a458e0fce9417f010f4b92c0c621b4a
+
 Architecture: iphoneos-arm64
 Package: im.mjh.xianyuhelper
 Name: 咸鱼助手
@@ -34445,6 +34529,38 @@ Size: 18704
 MD5sum: fd46e15e78f58bb6ed29e49cc3b98312
 SHA1: 
 SHA256: 2596d1a0ffe44ac235346dd3c85af89e29d2001f7285ec3f945337b047863dfc
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 0.4.5
+Description: Adaptive outline and green fill status bar battery. Resource-only settings page. iOS 16 test build.
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-0.4.5-rootless.deb
+Size: 157256
+MD5sum: 35c92aba4ab5f4b86604f5ed9b8ed0b6
+SHA1: c0c2f69cd8e16c808197a4a86bf360de41c5e3c8
+SHA256: 3e0001fd1bb5330fbe9d811bc7c8ef379800fd06e87cbbaa9a99789629cc4da2
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 0.4.5
+Description: Adaptive outline and green fill status bar battery. Resource-only settings page. iOS 16 test build.
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-0.4.5-roothide.deb
+Size: 157228
+MD5sum: af979ac3f2c05d8767c5f9d10ed72f45
+SHA1: 210ccbbd37145a146aa7113eb76943a7ed8a69dc
+SHA256: bfc6e864f5a3b6a5882f520e7ff7b9145993a9786f67b918a24bf8352364f0e0
 
 Package: me.ikghd.pmp
 Section: Tweaks
