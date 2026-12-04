@@ -31689,42 +31689,6 @@ Maintainer: Junhong
 Author: Junhong
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate
-Homepage: https://hongguo.goforit.si
-Architecture: iphoneos-arm64
-Version: 2.2.6
-Installed-Size: 8164
-icon: https://huayuarc.github.io/icon/hongguo.png
-Filename: debs/hongguofn-2.2.6-rootless.deb
-Size: 3515948
-MD5sum: 41172f4cf643f5165fbc36488d5bea80
-SHA1: 
-SHA256: f13acc98cfdf60abf5d3373cf3a4bb8a0b562bdf9e41912f6d74e5e7f0892471
-
-Package: hongguofn
-Name: 红果净化
-Maintainer: Junhong
-Author: Junhong
-Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate
-Homepage: https://hongguo.goforit.si
-Architecture: iphoneos-arm64e
-Version: 2.2.6
-Installed-Size: 8180
-icon: https://huayuarc.github.io/icon/hongguo.png
-Filename: debs/hongguofn-2.2.6-roothide.deb
-Size: 3530640
-MD5sum: 4e691f108ccf2a6cdd474c0007fb1acf
-SHA1: 
-SHA256: 75cdf1fb8257093c0849ce7195ffb4f519e19c0d2ec404b00347f29566feab57
-
-Package: hongguofn
-Name: 红果净化
-Maintainer: Junhong
-Author: Junhong
-Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
-Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 2.2.7
 Installed-Size: 14536
@@ -31846,6 +31810,38 @@ Size: 8109876
 MD5sum: 68d8bc4cafcc043cbb8e57634226fa2e
 SHA1: 007444d131081e82e231d35ca5146873687c7d66
 SHA256: e4f1e312ccc4d0027a60a30817d2fb4504326d3b0b988a53e9fd936da1b79a09
+
+Package: hongguofn
+Name: 红果净化
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.2.13
+Installed-Size: 16112
+icon: https://huayuarc.github.io/icon/hongguo.png
+Filename: debs/hongguofn-2.2.13-rootless.deb
+Size: 8237088
+MD5sum: d48a53cedc26c8b0ea421651fc825b2f
+SHA1: b12fe4f079cd38d10aa332afea59d793a2c82e25
+SHA256: 161d68b2ddc29425d44439cec6112bb6aaec07b688da9961b2fbaaabf73fd6bb
+
+Package: hongguofn
+Name: 红果净化
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.2.13
+Installed-Size: 16016
+icon: https://huayuarc.github.io/icon/hongguo.png
+Filename: debs/hongguofn-2.2.13-roothide.deb
+Size: 8202836
+MD5sum: a18d9cac3859cdeb9976acf6ccbde37a
+SHA1: a79563551570e86401741357931d14b4fe7201e3
+SHA256: 6bf83b5b72a8cc2d0e72527614f808f2c6ec4410bc6460dbbf5b33508577f147
 
 Package: hypicfix
 Name: 醒图国际版修复工具
