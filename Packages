@@ -3375,6 +3375,40 @@ MD5sum: 696280e4a3fd52a30353b078a81ed559
 SHA1: 
 SHA256: abbeae81c75923464207f9924a18d2eb0cfe51096d50e06bd4ed8388bab3af80
 
+Package: com.banana.ipadkeyboard
+Name: FlickBar
+Description: 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Add an editing toolbar and number/symbol key flicks, including Simplified Chinese Pinyin 9-key digits, while keeping the native iPhone keyboard layout on iOS 15-17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 0.1.2
+Installed-Size: 460
+icon: https://huayuarc.github.io/icon/ipadkeyboard.png
+Filename: debs/com.banana.ipadkeyboard-0.1.2-rootless.deb
+Size: 47432
+MD5sum: 5ed48adf58fac24be998c6b94b569117
+SHA1: e3a396318b4f235d53f71fffac9e25075f13202f
+SHA256: 1f106673b168ec8c07bf8443b9cc795e9dc9f3aaf3651473940e31d01de84010
+
+Package: com.banana.ipadkeyboard
+Name: FlickBar
+Description: 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Add an editing toolbar and number/symbol key flicks, including Simplified Chinese Pinyin 9-key digits, while keeping the native iPhone keyboard layout on iOS 15-17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Installed-Size: 460
+icon: https://huayuarc.github.io/icon/ipadkeyboard.png
+Filename: debs/com.banana.ipadkeyboard-0.1.2-roothide.deb
+Size: 47408
+MD5sum: 397baca44087c59765a2c68032b03cfd
+SHA1: a1c7b514a8c2916e57f3bc1c5dba9c1a2bdff1c3
+SHA256: c6522c50fd6059dc01666bdd54a440e937c4b8c0d625cff3a38dcae14b16eb19
+
 Package: com.banana.trollpadex
 Name: TrollPadEx
 Description: 为 iPhone 带来更灵活的多任务、窗口与外接显示体验。Enhanced iPhone multitasking and Stage Manager controls based on TrollPad.
@@ -6930,6 +6964,38 @@ MD5sum: 2a4b32f222a1de655b7a69ddc78d4d8b
 SHA1: 
 SHA256: bbf2e0a737a761266f63cc89124977505c51374f505ef0e30d1c8778f26ec94f
 
+Package: com.doimty.nrmanager
+Name: NR Manager
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Maintainer: doimty
+Author: doimty
+Section: Control Center (Modules)
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 1136
+Filename: debs/com.doimty.nrmanager-2.0.6-rootless.deb
+Size: 177048
+MD5sum: e1fb5d34e02f6527dc9f65e1d90cdaee
+SHA1: 866ca88f6bf4e584ea397c6d76214aeb05bf5a6b
+SHA256: dec3ab426563b0168be0dd48a3b387fb621b98d3297b690fa5074152af1331cf
+
+Package: com.doimty.nrmanager
+Name: NR Manager
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Maintainer: doimty
+Author: doimty
+Section: Control Center (Modules)
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Installed-Size: 1152
+Filename: debs/com.doimty.nrmanager-2.0.6-roothide.deb
+Size: 181324
+MD5sum: 00336016706d2179f98e2f21f8294b2a
+SHA1: 5b007bb47de98f96c355eb81b2f1f163dce96bfc
+SHA256: 40071a481c6e89037690637e8d36f2cc2860905a00b0a83ffad976803854c9d3
+
 Package: com.doimty.promotion
 Name: ProMotion 120Hz
 Author: doimty
@@ -6965,6 +7031,43 @@ Size: 17036
 MD5sum: 0431ca679678ff7ee76fa36668a59e96
 SHA1: 
 SHA256: 2cc80a70e655b4c51cbefc5fa993013dfa56cceb088aad60bb68c0ecd47ca417
+
+Package: com.doimty.promotion
+Name: ProMotion 120Hz
+Author: doimty
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Maintainer: doimty
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.15-1
+Installed-Size: 240
+icon: https://huayuarc.github.io/icon/120hz.jpg
+Filename: debs/com.doimty.promotion-1.0.15-1-rootless.deb
+Size: 32436
+MD5sum: fedb7e29aac0c95a762031c9902e147b
+SHA1: d9455a8a76544e7d8916bc856d6a4c9865745032
+SHA256: 8bfc053a947855d3381c13e55f60e18c60c1fcd60a476054dd62cfebc2664505
+
+Package: com.doimty.promotion
+Name: ProMotion 120Hz
+Author: doimty
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Maintainer: doimty
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.15-1
+Installed-Size: 112
+Tag: supports::roothide
+icon: https://huayuarc.github.io/icon/120hz.jpg
+Filename: debs/com.doimty.promotion-1.0.15-1-roothide.deb
+Size: 22712
+MD5sum: faa0912a4ffc524229521418b00a4736
+SHA1: f0e697e3f2213a97af12012cbd40767e0101993e
+SHA256: 403227e487b1aede77ef15481b3c9937f54a822dc424ada98564029c62f9a54e
 
 Package: com.doimty.urlschemeguard
 Name: URL Scheme Guard Core
@@ -13233,6 +13336,40 @@ MD5sum: 5848025f204b94287d22115d2742584b
 SHA1: 
 SHA256: 5a8a2eb848e028778df5f357266c683aee5bd8e3df1c6f804b8dae77507170fd
 
+Package: com.local.wechatvideostay
+Name: WeChatVideoStay 视频号防误触回顶
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 大家可能遇到这种情况：看微信“视频号”的某个视频正起劲时，一不小心手指误触导致视频号回顶了，即使下滑也找不到之前那个视频了，该插件正是解决这个问题。
+ 安装后无设置，默认生效！
+Maintainer: Mallin
+Author: Mallin
+Icon: https://mallinrepo.pages.dev/depictions/wechatvideostay/icon.png
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.local.wechatvideostay-1.0.0-rootless.deb
+Size: 6376
+MD5sum: c7f38a79241f007e96505e5fb9095d1d
+SHA1: 73747963b7353a228f967462ff01c1d2de1b7131
+SHA256: ef01edaeda66b1c402e17faef8d190d5bbf13c7c305c9a89e73808ac49b03189
+
+Package: com.local.wechatvideostay
+Name: WeChatVideoStay 视频号防误触回顶
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 大家可能遇到这种情况：看微信“视频号”的某个视频正起劲时，一不小心手指误触导致视频号回顶了，即使下滑也找不到之前那个视频了，该插件正是解决这个问题。
+ 安装后无设置，默认生效！
+Maintainer: Mallin
+Author: Mallin
+Icon: https://mallinrepo.pages.dev/depictions/wechatvideostay/icon.png
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.local.wechatvideostay-1.0.0-roothide.deb
+Size: 4896
+MD5sum: c0bc560fb96f61ec480eac0a5b03a29f
+SHA1: b89efa1f6d3e128f993a337884d482f498acd062
+SHA256: 1151f79947670e8843e2b31fc02d54849e99a94d8d07740beddf32f0fdad5f25
+
 Package: com.lumid
 Name: FakePass
 Description: 适用于 iOS 14 及以上版本、安全隔区失效的 usbliter8/降级越狱环境，提供虚拟密码。Fake passcode for usbliter8/downgraded jailbreaks on iOS 14+ where the Secure Enclave doesn't work
@@ -13586,6 +13723,42 @@ MD5sum: 47ab859d366a2585cf30ab8110cf98fd
 SHA1: c082f646c968ae4ab38c07b55713dfa163d8f0b8
 SHA256: 9f0007b5ae5f26ef0336e2b53e5a82d700171b3619f1e075d7d88f0b4bcdec83
 
+Package: com.mallin.wifistrongest
+Name: WiFi 自动优选
+Description: WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！
+Maintainer: Mallin
+Author: Mallin
+Section: Tweaks
+Depends: firmware (>= 16.0), preferenceloader
+Tag: role::enduser
+Icon: https://mallinrepo.pages.dev/depictions/WiFiStrongest/icon.png
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 1060
+Filename: debs/com.mallin.wifistrongest-1.1.0-rootless.deb
+Size: 135028
+MD5sum: 9e29c82a31ca51c3f3dfea0fa587a070
+SHA1: 6ce9332261327f56ca2aa50cf3e03d5ed8a32b1b
+SHA256: 8d9b11d545799efbdcad82674c02d649572a8693543be66e5cb52748ad578008
+
+Package: com.mallin.wifistrongest
+Name: WiFi 自动优选
+Description: WiFi自动优选：在已保存连接过的WiFi里面自动选择最强信号的的WiFi连接，当前只有一个WiFi且信号或者无网络时则自动切换到蜂窝网络！
+Maintainer: Mallin
+Author: Mallin
+Section: Tweaks
+Depends: firmware (>= 16.0), preferenceloader
+Tag: role::enduser
+Icon: https://mallinrepo.pages.dev/depictions/WiFiStrongest/icon.png
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 1060
+Filename: debs/com.mallin.wifistrongest-1.1.0-roothide.deb
+Size: 135156
+MD5sum: 9206404c30daee3ffe7b32e1a4344904
+SHA1: 0c26521a1c68c2e34c7989559534233a1062aa4e
+SHA256: 65c9cee6ba4e668f464c565bf98b77e18ccc6f34b8b17bd27e30c23318c574bd
+
 Package: com.mg.adskips
 Name: AdSkip 跳过启动广告
 Description: 快速跳过开屏广告
@@ -13718,6 +13891,68 @@ Size: 1653220
 MD5sum: 594a48d0e11100147169981c104a47c4
 SHA1: bd6d002069340236cf10fcc0ea587134c446187c
 SHA256: 567ae7107657e54b0b02ae867603b845d2bf8f5dd0a2697dfbdf7cfa297072b6
+
+Package: com.mg.pavo
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4235
+Filename: debs/com.mg.pavo-1.0.5-rootless.deb
+Size: 1657600
+MD5sum: 5f0a4350c500f715ba438e6e1c38983e
+SHA1: 03dcfbb91b2415e483b4ee0d75d9494a057dac86
+SHA256: 3fc08db824463c6e62625c3da6076eeefecbd29055b2a7028be5d4c43836644e
+
+Package: com.mg.pavo
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4250
+Filename: debs/com.mg.pavo-1.0.5-roothide.deb
+Size: 1663172
+MD5sum: ce18808deeff7c18dc7919d24a763729
+SHA1: a0a1c553decafe2443598da04d4a004f8f352648
+SHA256: d8084306d9fa52634f5482714d9e7d5dee82279f5ed9540bcb98ab57b389fdcd
 
 Package: com.miguelaka95.bettercc
 Name: BetterCC
@@ -13917,6 +14152,42 @@ Size: 33112
 MD5sum: a3402c73e5063f4d504302f99876a51c
 SHA1: 071fad2e3e4f9aa3e8cdf28f0986486bd8848b75
 SHA256: a1fb2d7a165c60690fa7fe958a36e1dc0e2bc654dee90ef2f9e9855fec3664a3
+
+Package: com.minis.dafeiyupet
+Name: 大肥鱼桌宠
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 16.0), preferenceloader
+Recommends: mobilesubstrate | ellekit | libhooker
+Description: Dafeiyu Pet - 常驻主屏幕与 App 之上的蓝发鲸尾女仆桌宠。单击摸头、双击语音、长按对话，兼容任意 OpenAI 接口。
+Maintainer: Minis
+Author: Minis
+Architecture: iphoneos-arm64
+Version: 1.7.2
+Installed-Size: 2956
+Filename: debs/com.minis.dafeiyupet-1.7.2-rootless.deb
+Size: 706000
+MD5sum: 256f83984214c6679b46bc4e3e54cea9
+SHA1: 5d4f569ee3db809771c43ed76a820fa285d73492
+SHA256: 91dd238c66b881b19d730b640a2ea7edd6839851c85e9166635b039dac1ee820
+
+Package: com.minis.dafeiyupet
+Name: 大肥鱼桌宠
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 16.0), preferenceloader
+Recommends: mobilesubstrate | ellekit | libhooker
+Description: Dafeiyu Pet - 常驻主屏幕与 App 之上的蓝发鲸尾女仆桌宠。单击摸头、双击语音、长按对话，兼容任意 OpenAI 接口。
+Maintainer: Minis
+Author: Minis
+Architecture: iphoneos-arm64e
+Version: 1.7.2
+Installed-Size: 2940
+Filename: debs/com.minis.dafeiyupet-1.7.2-roothide.deb
+Size: 706640
+MD5sum: f9974727ec726afbeba440e2babebecf
+SHA1: 132962495720ca3dffbe2a32dc5be8fa9eeab75e
+SHA256: b3cef8f83326a33dc7e012e78e9f7279e1583e192bb2e991c5caddcf05e4cea2
 
 Package: com.minis.fxxxksvideotool
 Name: FxxxKSVideotool 快手工具
@@ -28304,6 +28575,40 @@ MD5sum: 43b9e82f25417ae8cf4573b117b0eb84
 SHA1: 401c70609130498a20d1fb67a690bc7ac1d1b136
 SHA256: 29fb41ccb009b726b41454c18e878a23aa3a1594da1aef2373e4eda53190036b
 
+Architecture: iphoneos-arm64
+Author: Liv
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Description: 统计所有应用的使用时长，支持日/周/月/累计查看
+Icon: https://raw.githubusercontent.com/livyu919/app-usage-icons/main/icon.png
+Installed-Size: 238
+Maintainer: Liv
+Name: 应用使用统计
+Package: com.test.appusagestats
+Section: Tweaks
+Version: 1.1.19
+Filename: debs/com.test.appusagestats-1.1.19-rootless.deb
+Size: 41864
+MD5sum: 431771bdfa49089431698310cd2b2feb
+SHA1: 8133a83d6b1200edbedc6594e1dac0254fbee212
+SHA256: 577b0a3644d549200f26bbac39aee136383400c41ead723fed377af2353f83a4
+
+Package: com.test.appusagestats
+Version: 1.1.19
+Architecture: iphoneos-arm64e
+Description: 统计所有应用的使用时长，支持日/周/月/累计查看
+Name: 应用使用统计
+Icon: https://raw.githubusercontent.com/livyu919/app-usage-icons/main/icon.png
+Author: Liv
+Maintainer: Liv
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 248
+Filename: debs/com.test.appusagestats-1.1.19-roothide.deb
+Size: 41480
+MD5sum: d1e7193d160f1c282a722a4f3b5549a4
+SHA1: 4b133a9901a75107be2c881ab593fb7dac6c261d
+SHA256: f2f601487817d6be7d0f8f5124547d3b3fcb886b7748fe053c05c45cba604a67
+
 Package: com.thefool.ccaudioplay
 Name: CCAudioPlay 控制中心播放器美化
 Description: 播放器美化 不支IOS15
@@ -28884,6 +29189,40 @@ Size: 29696
 MD5sum: 332986e4794b2ab359d4b5803d3640d7
 SHA1: 9ff383febb815bed766eb25bb32214968e45db33
 SHA256: 101de11c3fedddde07c588d9f2bf632d4486db2e4cacfec6cdedf72e1e00b56b
+
+Architecture: iphoneos-arm64
+Author: Liv
+Depends: firmware (>= 16.0), mobilesubstrate, com.huayuarc.vpncc
+Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Installed-Size: 182
+Maintainer: Liv
+Name: Auto VPN Control
+Package: com.user.autovpncontrol
+Section: Tweaks
+Version: 0.0.7
+Filename: debs/com.user.autovpncontrol-0.0.7-rootless.deb
+Size: 28704
+MD5sum: db8c370e59aef6c9874dba76713e098b
+SHA1: 0965071a4da8c03cd3b2bc92a5ac0b8e4cd04c8c
+SHA256: 2443a99e1c99fbcfeb6674106eeb743113f7b1ffa1d0a575939d21294fb01535
+
+Package: com.user.autovpncontrol
+Version: 0.0.7
+Architecture: iphoneos-arm64e
+Description: 根据应用规则自动连接或断开系统 VPN 设置中选中的配置。
+Name: Auto VPN Control
+Icon: https://raw.githubusercontent.com/livyu919/auto-vpn-icons/main/icon.png
+Author: Liv
+Maintainer: Liv
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, com.huayuarc.vpncc
+Installed-Size: 193
+Filename: debs/com.user.autovpncontrol-0.0.7-roothide.deb
+Size: 28396
+MD5sum: 9266455ece4796166ee2c5ed49b03334
+SHA1: 9553172b683bd8234e8b36a073dbab666fb12dd0
+SHA256: 9a16a34d357be57d1e5b1caecd2fabfadf6cc5633839fb786c3c175ff5dad281
 
 Package: com.vanson.modifier
 Name: VansonModifier
@@ -33214,6 +33553,42 @@ MD5sum: 73f3b51067888eda664881a9f2bbb164
 SHA1: 
 SHA256: 8f022ca8d667ae5062e347df05333a7590d1cdaca8dd96e8187315df1d14f418
 
+Package: iya.banana.duoicon
+Name: Lunora DuoIcon
+Description: Lunora 的精简版本，仅包含右侧星环功能。Right-side Orbit and Capsule status icons with native reveal animations.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Architecture: iphoneos-arm64
+Version: 0.1.7
+Installed-Size: 1816
+icon: https://huayuarc.github.io/icon/iPhoneDuoIcon.png
+Filename: debs/iya.banana.duoicon-0.1.7-rootless.deb
+Size: 312112
+MD5sum: 3078d54ae3d69d90ddc5758890c4aa68
+SHA1: 6f24c1893dcb7d593982aef50cc7317178f003aa
+SHA256: da1d14c46e4500bb43d496468d45bc59b7f280fdedfda62bfa406b8a85b2be1d
+
+Package: iya.banana.duoicon
+Name: Lunora DuoIcon
+Description: Lunora 的精简版本，仅包含右侧星环功能。Right-side Orbit and Capsule status icons with native reveal animations.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Architecture: iphoneos-arm64e
+Version: 0.1.7
+Installed-Size: 1800
+icon: https://huayuarc.github.io/icon/iPhoneDuoIcon.png
+Filename: debs/iya.banana.duoicon-0.1.7-roothide.deb
+Size: 313404
+MD5sum: 08f68e31f3eef4d37d9a245c9879d79d
+SHA1: 3e4b5b785499e416774efb1369d2b2f5c0a5aa67
+SHA256: a47ca97e0b0ccfafd504bcc5b3c59897f448f8d5b8d33684181f4149dee89af1
+
 Package: iya.banana.dynamicmusicbg
 Name: DynamicMusicBG
 Description: Album-art-driven animated color fields for Lock Screen Now Playing on iOS 15 through iOS 18.根据当前音乐封面，在锁屏正在播放控件后方生成流动的动态色彩背景。
@@ -34596,6 +34971,62 @@ Size: 157228
 MD5sum: af979ac3f2c05d8767c5f9d10ed72f45
 SHA1: 210ccbbd37145a146aa7113eb76943a7ed8a69dc
 SHA256: bfc6e864f5a3b6a5882f520e7ff7b9145993a9786f67b918a24bf8352364f0e0
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 1.0.11
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关注入、开关诊断横幅，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Architecture: iphoneos-arm64
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.11-rootless.deb
+Size: 159464
+MD5sum: a355ce661090507c0e54419d6ccdf927
+SHA1: e1499aec9cd599800334b1cc937a8e78c0063622
+SHA256: a2c6fbd6601edd6e32330c1e0fbaf0f4c7a4e37613a0e47b2356f679bd255aaa
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 1.0.11
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
+ · 设置页可开关注入、开关诊断横幅，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Architecture: iphoneos-arm64e
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.11-roothide.deb
+Size: 159452
+MD5sum: 51d625edfa9e1e842700bbf1e8aadcdf
+SHA1: ab3543286c91a0e9eb6356d7b43d2d29085e3717
+SHA256: 75814ebdcd9daeec9d3a039d215500f8f62f078190d8098bafa7b6e050f5b874
 
 Package: me.ikghd.pmp
 Section: Tweaks
