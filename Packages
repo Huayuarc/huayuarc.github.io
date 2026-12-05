@@ -3063,6 +3063,43 @@ MD5sum: 22e9d9994fae4e78c87301b1c5670334
 SHA1: 
 SHA256: 5d9489ce473dedaaccf9695f8dc6ea3e2fe648d6d419ebf806967b2de12c46c6
 
+Package: com.Axs.keyboardcat
+Name: KeyboardCat
+Architecture: iphoneos-arm64
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Description: cool
+Installed-Size: 898
+Author: A
+Maintainer: A
+Section: Tweaks
+Version: 5.2.0-2
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+Filename: debs/com.Axs.keyboardcat-5.2.0-2-rootless.deb
+Size: 169748
+MD5sum: 4f286991316e24bc7953eee558ba1a02
+SHA1: 70283ebffa9c5805ac55a5fbc342a22a8b029ad6
+SHA256: 1957333d000ec09656053a5c34a62a7fdf71242043714500a20efc1ab826b439
+
+Package: com.Axs.keyboardcat
+Name: KeyboardCat
+Architecture: iphoneos-arm64e
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Description: cool
+Installed-Size: 898
+Author: A
+Maintainer: A
+Section: Tweaks
+Version: 5.2.0-2
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.Axs.keyboardcat-5.2.0-2-roothide.deb
+Size: 169828
+MD5sum: 3a421369208e3f6374cc033297a2b8a7
+SHA1: f8a44b68b2273b87edb246031d273d565cea34b1
+SHA256: 16879410d222a92cdb690a7534d20dd39d9d18a4dda091c4b2b795af9fb7882d
+
 Package: com.axs.screenlocktime
 Name: ScreenLock Time
 Description: 为原生锁屏时间添加五色渐变，沿用系统字体。
@@ -17294,6 +17331,56 @@ Size: 100020
 MD5sum: 111bfca2a4c480e1ef42870a7b9884cf
 SHA1: 6757a1fa00d09e93396c0e5c06700a0ca4841a17
 SHA256: 9f818c5403d99e5405c49d5cd7b743632cc73cd0dcd4dfb978f14a9e1c50c926
+
+Package: com.netskao.batterycycletime
+Name: 电池周期
+Description: 记下你拔掉充电器以后亮屏多久、息屏多久、哪个应用跑了多久耗了多少电；插上充电器时按每秒一个点记录电量与温度曲线。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 充电记录：插电自动开始，每秒采一次电量 / 温度 / 功率，拔线保存成一条记录，最多 100 条；曲线可切换电量 / 功率 / 温度，页面上的数字每秒刷新。
+ 充电功率：从 HID 电源传感器读充电器口上的电压电流（VQ0u×IQ0u）和进电芯的功率（VQ0l/VP0u×IQ0B），相减就是线材与充电 IC 的损耗，同时显示充电器型号与协商档位。温度取全机 0xff00 温度页，按区域分成电池 / 充电 IC / SoC，名字是 Unknown 的占位传感器与 ≤1°C 的读数一律丢弃。读不到这些传感器的机型会自动隐藏对应卡片。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Maintainer: Huayuarc
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64
+Version: 3.3
+Installed-Size: 1032
+Filename: debs/com.netskao.batterycycletime-3.3-rootless.deb
+Size: 189164
+MD5sum: 8498e8444b43c2b9443a4998dd00b573
+SHA1: cd3ace8401405932094a9fb19f89b58232fc2a13
+SHA256: 0f12d495f9a01b778874a671190d92dc9bf2d483a73cdbf5f6bf7995f57b0d8a
+
+Package: com.netskao.batterycycletime
+Name: 电池周期
+Description: 记下你拔掉充电器以后亮屏多久、息屏多久、哪个应用跑了多久耗了多少电；插上充电器时按每秒一个点记录电量与温度曲线。
+ 什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
+ 亮屏 / 息屏怎么算：每 5 秒实测一次背光与锁屏状态，页面每秒刷新并把最近几秒补上，所以数字像秒表一样连续跳。
+ 应用时间怎么算：按「进程是否存活」累计，不看前台后台，锁屏听歌、后台下载、分屏都算；这段独立于屏幕时间，不从亮屏里扣。
+ 耗电怎么算：拔线时的电量百分比减去当前百分比，再乘电池容量。百分比和容量都是系统给的实数，不做估算。
+ 每个应用多少电：优先用系统 PowerLog 里本轮的能耗记录；读不到时按应用累计 CPU 时间占全部进程 CPU 时间的比例分摊本轮总耗电。
+ 充电记录：插电自动开始，每秒采一次电量 / 温度 / 功率，拔线保存成一条记录，最多 100 条；曲线可切换电量 / 功率 / 温度，页面上的数字每秒刷新。
+ 充电功率：从 HID 电源传感器读充电器口上的电压电流（VQ0u×IQ0u）和进电芯的功率（VQ0l/VP0u×IQ0B），相减就是线材与充电 IC 的损耗，同时显示充电器型号与协商档位。温度取全机 0xff00 温度页，按区域分成电池 / 充电 IC / SoC，名字是 Unknown 的占位传感器与 ≤1°C 的读数一律丢弃。读不到这些传感器的机型会自动隐藏对应卡片。
+ 怎么看：横柱条下面是本轮状态；点任意应用行可在「使用时间」和「耗电 % / mAh」之间切换；列表第一行切换按时间 / 按耗电；点「其他进程」看每个进程的时长与耗电排行；点「说明」看统计规则。
+Maintainer: Huayuarc
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64e
+Version: 3.3
+Installed-Size: 1032
+Filename: debs/com.netskao.batterycycletime-3.3-roothide.deb
+Size: 189296
+MD5sum: bc9d1937ede7a90a9b58d8a668dbea79
+SHA1: c6076ad7688f4b7080cf0c5acd41cb0ae75c0221
+SHA256: 2e241fcb73fd4e7c82ae5682f8c031ae142a7db3b23b40023c2486b491413cf0
 
 Package: com.netskao.ccbadgeclear
 Name: CCBadgeClear 清理角标
