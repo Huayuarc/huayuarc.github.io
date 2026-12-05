@@ -14267,6 +14267,70 @@ MD5sum: d1870f3d2a455e7f73d612b7f519b057
 SHA1: c84fdb7d336d1bc35e69cdc4c7212228d476e03e
 SHA256: 8e77a42401ff2ea1b53209576fa8262ec6e341a07582285bd27ce848fc27a29c
 
+Package: com.mg.pavo
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4336
+Filename: debs/com.mg.pavo-1.1.0-rootless.deb
+Size: 1682408
+MD5sum: 95c4fa405ad86a7a40b99f478c7155c4
+SHA1: 0e80b7ceb9bd11e4a0719f9bd42dfb7d6a2eccc6
+SHA256: 1200b7e1e6c0f5d8f09f3f5b0de68776846c34cd5afccd4871b5c82271d70eda
+
+Package: com.mg.pavo
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4335
+Filename: debs/com.mg.pavo-1.1.0-roothide.deb
+Size: 1684536
+MD5sum: 7b08e0a92bf450fc7db53fa6ef65e72b
+SHA1: 40a29fa85280b5c6d6264269a6b02974acc38922
+SHA256: 4a73a4e47d12bcd30a4b8ff21b7976acf13076eccbd64de885add2349a2e9c5f
+
 Package: com.miguelaka95.bettercc
 Name: BetterCC
 Version: 0.0.51
@@ -31339,6 +31403,49 @@ Size: 5399176
 MD5sum: 208305781904b3eadf01284fa360d4ab
 SHA1: 
 SHA256: a45137c0eb5323b95bd137b3054d73e88c4fafcee843d0793eb96c9562d3acad
+
+Package: com.zege.liquidglaze
+Name: 液态琉璃 Liquid Glaze
+Version: 2.0.0-334
+Architecture: iphoneos-arm64e
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Maintainer: 泽哥有道理
+Author: 泽哥有道理
+Section: Tweaks
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+Filename: debs/com.zege.liquidglaze-2.0.0-334-roothide.deb
+Size: 5455256
+MD5sum: 02da0a1fa6da90ccc4e5b284f4a5026b
+SHA1: 033231aa1e231ee84d3e12945852bf6c5777df83
+SHA256: 12d858049bb3ea09e7df24d08c8e686d482d6665a907d3e9ca64ad1b08411521
+
+Package: com.zege.liquidglaze
+Name: 液态琉璃 Liquid Glaze
+Description: 自编渲染引擎，不依赖系统 Liquid Glass，逐像素折射 + 高光 + 边缘处理，覆盖锁屏、通知中心、控制中心、App 顶栏与底栏等。
+ QQ 交流群：1104217145
+Maintainer: 泽哥有道理
+Author: 泽哥有道理
+Section: Tweaks
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+Architecture: iphoneos-arm64
+Version: 2.0.0-334+rootless
+Installed-Size: 14916
+Filename: debs/com.zege.liquidglaze-2.0.0-334+rootless-rootless.deb
+Size: 5466332
+MD5sum: ca111254c001752dee2a8d3f3c6020ca
+SHA1: 6a57c443a8ecdcc8b53aed81def852c93b1bf84d
+SHA256: 69de3d725306d972ea675d600c3f418ef99128aa7383eb18f7037546437bdc86
 
 Package: com.zege.sileobackground
 Name: Sileo 背景图
