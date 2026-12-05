@@ -18787,32 +18787,6 @@ MD5sum: 37079d093e7cc4a8294f55890a1c92d2
 SHA1: 
 SHA256: 7ea5a53fb51d1db351b2fa0768b92d86e8dc16c48c038c6ec2061f7f88904bc2
 
-Package: com.ojbkclub.petdfy
-Name: 大肥鱼〇V〇
-Version: 0.3.75
-Architecture: iphoneos-arm64e
-Description: 大肥鱼〇V〇 · 桌面宠物、主题换装、触摸互动与 AI 对话。
- 常驻桌面与 App 内显示，锁屏自动隐藏并暂停。
- 服装支持：女仆装、冬装、店员装、jk水手服；素材通过 ZIP 导入或下载获取。
- 首次使用请在「主题与服装 → 下载 → 从文件导入 ZIP…」选择素材包。
- 素材以 repo.susubaby.cn 官方包为准（可在设置内直接下载）。
- 本版附加 PDFYSecurity：数据目录 0700、密钥文件 0600。
- 本版附加 PDFYEnhance：透明度、活动范围（仅主屏幕）、单击气泡。
- 内置配置备份与单文件记忆备份，支持恢复旧版记忆目录；完整候选包含重建的双架构 Enhance，兼容性待真机验证。
- 桌宠快捷菜单使用统一的深色浮层与外缘流光。
-icon: https://huayuarc.github.io/icon/petdfy.png
-Maintainer: 屿哥精选
-Author: 屿哥精选
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 16.0)
-QQ: 1768873372
-Conflicts: com.ojbkclub.petdfy.inputskin
-Filename: debs/com.ojbkclub.petdfy-0.3.75-roothide.deb
-Size: 9632364
-MD5sum: ad383be75453ac5eee4c99102b4327a5
-SHA1: 83ecbeb96623c998364072e849f7c127a72e0711
-SHA256: 18263e01088fd5cadc328beac7f1ceb0e5b549bf9da7b54035be6078b60beaeb
-
 Package: com.opa334.ccsupport
 Name: CCSupport
 Depends: mobilesubstrate, firmware (>=11.0)
