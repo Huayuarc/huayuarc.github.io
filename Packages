@@ -5892,6 +5892,40 @@ MD5sum: db53452c1f67f80d02990cf66ab14317
 SHA1: 2894e71cd9fb3c7065bc4aae5df3200b81aae296
 SHA256: 5111119c8d7c6cd6ff8b059d263568284ada13d8242091b8725c0bbdcd0d648f
 
+Package: com.crctdd.memtrim
+Name: MemTrim
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Homepage: https://crctdd.github.io/repo/
+Architecture: iphoneos-arm64
+Version: 0.1.2
+Installed-Size: 1204
+Filename: debs/com.crctdd.memtrim-0.1.2-rootless.deb
+Size: 90692
+MD5sum: 4f01ffe237c0c5dc884a58089001ee3a
+SHA1: b4eb17a697ed999a5b1f5be74149dd1c514d665d
+SHA256: 081cf03b36797cb51fca3485d96927e209a9c70855b10fac2cb66ea21c97f333
+
+Package: com.crctdd.memtrim
+Name: MemTrim
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Homepage: https://crctdd.github.io/repo/
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Installed-Size: 1188
+Filename: debs/com.crctdd.memtrim-0.1.2-roothide.deb
+Size: 88532
+MD5sum: 31f488e501599fc18acf90973eb073ba
+SHA1: 6bd17dd53a15c08ba4a989c8b4d1c2f656fd8834
+SHA256: a875771cb85a44d1fbfbed501493e356d647de8d08ffc190c2570fa4d3fb2f51
+
 Package: com.crctdd.mobileslideshowhook
 Name: 系统相册视频进度条
 Description: 系统相册增加视频进度条 (支持iOS 15-17)
@@ -15682,6 +15716,40 @@ Size: 76668
 MD5sum: b4f40afa856cc449c3fb3d5802adba06
 SHA1: 8e5e4129900e93ce4c80f9e90303af3863e465c2
 SHA256: cf4dc2480bb5e2768dfad36b4435f60d7307fa6ae2acc055ba5f6e56c5088668
+
+Package: com.mowang.quicktimefestival
+Version: 0.3.12
+Architecture: iphoneos-arm64
+Name: 快捷时间 · 节日版
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Section: Tweaks
+Author: mowang
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+icon: https://huayuarc.github.io/icon/quicktimefestival.png
+Filename: debs/com.mowang.quicktimefestival-0.3.12-rootless.deb
+Size: 141704
+MD5sum: 9e0ec6d7f69cbda4dd98a3471fd37771
+SHA1: d3b364a4f93cd6afdb3e07732028852caadcebc5
+SHA256: 263cc516f211ecce48761c05d1d3965b50cf96e24843f6785aad08bd7ebab19e
+
+Package: com.mowang.quicktimefestival
+Version: 0.3.12
+Architecture: iphoneos-arm64e
+Name: 快捷时间 · 节日版
+Description: 点击状态栏时间查看公历与农历、秒钟、网速、当前及未来三天天气、80项节日与节气倒计时。独立重写版，倒计时不代表调休放假。
+Section: Tweaks
+Author: mowang
+Maintainer: mowang
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Conflicts: com.zhuifeng.dateinfo
+icon: https://huayuarc.github.io/icon/quicktimefestival.png
+Filename: debs/com.mowang.quicktimefestival-0.3.12-roothide.deb
+Size: 98584
+MD5sum: 7b5e82b945c55ae79185b4cc17675d76
+SHA1: e00f0ca9fcb818a437da119370152b6db8132d62
+SHA256: 3c3bba455f3a45feed1543a06f59867fc9fd902171687c31ea78da3c78f2f58a
 
 Package: com.mowang.rainbowkeyboard
 Name: 彩虹键盘光效（安全版）
@@ -29428,6 +29496,50 @@ MD5sum: 2af5dda11189d37c89af4e1fad8c293b
 SHA1: 
 SHA256: 991e38a2ae1f37b627eb6177486568f9daa903bb5cbfb79cae6b71a292e2d843
 
+Package: com.tsangbaby.pulloverx
+Name: PullOver X
+Version: 2.5.8
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Priority: optional
+Architecture: iphoneos-arm64
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Maintainer: Tsangbaby
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+Filename: debs/com.tsangbaby.pulloverx-2.5.8-rootless.deb
+Size: 745688
+MD5sum: ec45ec8901c7374edc0a5a509e305a32
+SHA1: 4c951c62586af7d85964f952196bf3b20b64e3df
+SHA256: b83fca81b3ec746b1fee5a7fe1c1eba7e011e5a49b11ecd96757a64f4126316c
+
+Package: com.tsangbaby.pulloverx
+Name: PullOver X
+Version: 2.5.8
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Priority: optional
+Architecture: iphoneos-arm64e
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Maintainer: Tsangbaby
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+Filename: debs/com.tsangbaby.pulloverx-2.5.8-roothide.deb
+Size: 744176
+MD5sum: f2a4dc03963c3dab8bd8a0f14557cc7f
+SHA1: d9ef204cee226e052b579ed6fd9001bf947e3530
+SHA256: f444063ffb41d5c8a8d9a5014bbba8a1a6d57a2b1e0d5db9f44a89f1b25419a1
+
 Package: com.tsangbaby.randomiconsflip
 Name: Random Icon Flip
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -30241,6 +30353,37 @@ Size: 647928
 MD5sum: 2a1fa765daeb41e67dc48af66ae9bef3
 SHA1: 
 SHA256: 771f05dd98c555d6c48402bd742a88e8bc3c003cc02235e1b1a3d07c988c675e
+
+Package: com.wkk.glasssuitex
+Name: GlassSuiteX
+Version: 1.1-0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Maintainer: wkk
+Author: wkk
+Description: GlassSuiteX
+Filename: debs/com.wkk.glasssuitex-1.1-0-rootless.deb
+Size: 396544
+MD5sum: 096a1c3392447eac1fd6440a28f15a5b
+SHA1: ebd1292c4793453fdfdec6edf5a23b0c25169aa2
+SHA256: 6b9611f938a6652501f618f70b11e0386519d4e029584afad4b2171ef5f9d1ed
+
+Package: com.wkk.glasssuitex
+Name: GlassSuiteX
+Version: 1.1-0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Maintainer: wkk
+Author: wkk
+Description: GlassSuiteX
+Filename: debs/com.wkk.glasssuitex-1.1-0-roothide.deb
+Size: 396016
+MD5sum: b01869989183267657eddc71958b7575
+SHA1: 7ba640e9c14ce1255acb1054434732d620ecd499
+SHA256: 1c00bebbd0e42b645bb26d88b7b9c5d232076117b11f50af911f1814d489eb0f
 
 Package: com.wkk.screenfarewell
 Name: DriftX
