@@ -3100,6 +3100,43 @@ MD5sum: 3a421369208e3f6374cc033297a2b8a7
 SHA1: f8a44b68b2273b87edb246031d273d565cea34b1
 SHA256: 16879410d222a92cdb690a7534d20dd39d9d18a4dda091c4b2b795af9fb7882d
 
+Package: com.axs.keyboardcat
+Name: KeyboardCat
+Description: 系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。修复与KeyboardTools插件界面串台的bug。
+Maintainer: Axs
+Author: Axs
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-10
+Installed-Size: 468
+Filename: debs/com.axs.keyboardcat-5.2.0-10-rootless.deb
+Size: 52824
+MD5sum: 0ce81806661a05b05befdfdd6ea64333
+SHA1: 9c87ada823db867ad63aafaa66b31293a5c05e36
+SHA256: 6d5123d2a6dc2647afd4d3a858bfb58f07793aec5e7c2a1129d009fb4edb638d
+
+Package: com.axs.keyboardcat
+Name: KeyboardCat
+Description: 系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。修复与KeyboardTools插件界面串台的bug。
+Maintainer: Axs
+Author: Axs
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+Architecture: iphoneos-arm64e
+Version: 5.2.0-10
+Installed-Size: 468
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.axs.keyboardcat-5.2.0-10-roothide.deb
+Size: 51572
+MD5sum: fd29b6e3fdf75b7c83c67b44d64c445f
+SHA1: 92b1af00af38c44078f12f3bf333ad3730ac9f48
+SHA256: b9daaec022b79512fb2093b0a05368f0a869b71bb881938944e1829060563e10
+
 Package: com.axs.screenlocktime
 Name: ScreenLock Time
 Description: 为原生锁屏时间添加五色渐变，沿用系统字体。
@@ -3519,6 +3556,41 @@ Size: 46720
 MD5sum: 0e302252b683440b64e7f53e8669a660
 SHA1: 
 SHA256: 158bffe4a768c2386619c449d88b5ba23f05381ace4c0401848bc8b9cb493152
+
+Package: com.be-huge.bullet
+Name: bullet(弹幕通知)
+Description: bullet(弹幕通知)
+Maintainer: 小菜
+Author: 小菜
+Section: Tweaks
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/bullet.png
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64
+Version: 1.0.10
+Installed-Size: 1072
+Filename: debs/com.be-huge.bullet-1.0.10-rootless.deb
+Size: 205884
+MD5sum: 9d694d22c8774b8f4e595182fb880986
+SHA1: 69b22cf8861789df700d33b6f3b389dce813ac8a
+SHA256: 80abf310996cd6126e6b6a67306cb4fedde7ad95889d420b47b88cd08d53b134
+
+Package: com.be-huge.bullet
+Name: bullet(弹幕通知)
+Description: bullet(弹幕通知)
+Maintainer: 小菜
+Author: 小菜
+Section: Tweaks
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/bullet.png
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64e
+Version: 1.0.10
+Installed-Size: 1072
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.be-huge.bullet-1.0.10-roothide.deb
+Size: 205832
+MD5sum: dfaa2b2ed56729a23e48f8c2332e6e96
+SHA1: e6b3287d603123a3e3bb0676b8d556fcab398dcf
+SHA256: 2295f791ce81ef79eb8c9d623a9305f590ad29198824748db9f1e5428dbaf975
 
 Package: com.be-huge.custom-notification-sound
 Name: CustomWeChatNotificationSound
@@ -5447,6 +5519,38 @@ MD5sum: 8ac418973969e9748b6a043b05e25276
 SHA1: 
 SHA256: 430112b289a3f08d85a2c5ce94dbbde43a7bcf866e49e5954e0798af40b48252
 
+Package: com.crctdd.compass-hook
+Name: compass-hook
+Description: 让系统指南针重新显示经纬度和海拔，并增加精度、气压、磁偏角、日出日落等信息。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Installed-Size: 296
+Filename: debs/com.crctdd.compass-hook-0.0.1-rootless.deb
+Size: 39472
+MD5sum: ec4c57b72f956c7d8653ecf29d14d2c6
+SHA1: ac6e667a5b2d58529b9185874c3d12e1507ebab2
+SHA256: ec48775284206d66543cb9720cb67681091f93eb4a1a00a66343dbed07f92656
+
+Package: com.crctdd.compass-hook
+Name: compass-hook
+Description: 让系统指南针重新显示经纬度和海拔，并增加精度、气压、磁偏角、日出日落等信息。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 296
+Filename: debs/com.crctdd.compass-hook-0.0.1-roothide.deb
+Size: 39464
+MD5sum: b627d368a469ed4075319aee4e656103
+SHA1: dfc8be84ebf1d425cb8edf379cb99ba9fd07643d
+SHA256: 2d6737d9fb932ea1d5f22dea63f3779bcfb58915fa33bf0526cb1fb1e6bc6cf4
+
 Package: com.crctdd.cranedd
 Name: Crane Drop Down
 Description: 下拉桌面图标弹出多开应用容器，无设置项。(支持iOS 15-17)
@@ -6040,6 +6144,44 @@ Size: 995680
 MD5sum: 1a366fda9e369d3e798974ebae6490f7
 SHA1: 
 SHA256: 6bdb5fb72bfd9e27ba6903d47bdf9f1e063d43221f4aaeb3541cf2fb85ecc0e3
+
+Package: com.crctdd.pyvideo
+Name: PyVideo
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Architecture: iphoneos-arm64
+Version: 0.0.6
+Installed-Size: 6532
+Filename: debs/com.crctdd.pyvideo-0.0.6-rootless.deb
+Size: 1667368
+MD5sum: 23ff371ce28b7536a543cf79a7012170
+SHA1: 06c846e1dcff5953b28c10f11a08c4d857dc8734
+SHA256: 360ef6d70c44ae79692fa2a456f51d275c962758b90f58c2bd706419ef73fdc0
+
+Package: com.crctdd.pyvideo
+Name: PyVideo
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Architecture: iphoneos-arm64e
+Version: 0.0.6
+Installed-Size: 6528
+Filename: debs/com.crctdd.pyvideo-0.0.6-roothide.deb
+Size: 1668460
+MD5sum: a54f731fdf57480f2970555f49303b35
+SHA1: 1b900c263e07c5627aeebbe578b0ac0f6ef63d5b
+SHA256: 8b93f722a9472b044f97154407da75e92da46b0e6bd93c414432ca3bf3881117
 
 Package: com.crctdd.sharingx
 Name: SharingX
@@ -12062,6 +12204,42 @@ Size: 134060
 MD5sum: 6c9fa527d649c0cf41dee9fb0a4c0bd0
 SHA1: 2fae5a5215936ed8a2c92af467947f99577c141a
 SHA256: 13447c2820bc2e4391857ba753b15b695f6ce1a433ce4b508ace1212873fdf6e
+
+Package: com.jiboteng.jiboyetai
+Name: 季伯液态 ios 27
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Maintainer: winaviation-tweaks—季伯腾
+Author: winaviation-tweaks—季伯腾
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 8032
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Filename: debs/com.jiboteng.jiboyetai-2.0-rootless.deb
+Size: 3216516
+MD5sum: 7d46b94ebd17bc7866248937f7bb7b6f
+SHA1: 58b83ba3fed37118c9dcd1ce4d72daeb21b90e40
+SHA256: cf91ade006500251969f2c83432e1018d2ff24745c313f7348ea9b4d8e6d3646
+
+Package: com.jiboteng.jiboyetai
+Name: 季伯液态 ios 27
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Maintainer: winaviation-tweaks—季伯腾
+Author: winaviation-tweaks—季伯腾
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.0
+Installed-Size: 8016
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Filename: debs/com.jiboteng.jiboyetai-2.0-roothide.deb
+Size: 3216692
+MD5sum: 51dc2baa9065f3146c2b805507cc6142
+SHA1: f644fd1b54b493a9af461e7d8b7f2de23a6eb922
+SHA256: 0cf41c6641d4b14dc78a6f746dc26e795c94828689f865d928dad55a4ba2e326
 
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
@@ -18646,6 +18824,40 @@ Size: 1828304
 MD5sum: 2c3c9b8cb8e3ad217b2563a550367d5a
 SHA1: 
 SHA256: 3df1c7c8b32dcdb178ad97185ebf6a7226f893820c565d4510e036ebd4f18d14
+
+Package: com.noads.tweka
+Name: NoAdsX
+Description: 去除广告。
+Maintainer: 半生年华
+Author: 半生年华
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Architecture: iphoneos-arm64
+Version: 1.3.7
+Installed-Size: 35204
+icon: https://huayuarc.github.io/icon/NoAds@2x.png
+Filename: debs/com.noads.tweka-1.3.7-rootless.deb
+Size: 4011032
+MD5sum: 02c07e6ce19036a6624a61859713a2db
+SHA1: 31d0d6304696257290faa774fef5ed43e66574ed
+SHA256: d541e899e6ebdc83359e654e7f79804387637de704b8b1437c67b0cce3f048f7
+
+Package: com.noads.tweka
+Name: NoAdsX
+Description: 去除广告。
+Maintainer: 半生年华
+Author: 半生年华
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Architecture: iphoneos-arm64e
+Version: 1.3.7
+Installed-Size: 35204
+icon: https://huayuarc.github.io/icon/NoAds@2x.png
+Filename: debs/com.noads.tweka-1.3.7-roothide.deb
+Size: 4012576
+MD5sum: e5cc6c2a1d193fa0631b9aec04420692
+SHA1: 2e429911af24f9f854cdb7aee24af4dad3683f7f
+SHA256: b4711b77b65fc969ce25fc8b5cba87a63627941018224af1d1d1db136b954b01
 
 Package: com.notiflyx.tweak
 Name: NotiflyX
@@ -29691,6 +29903,44 @@ MD5sum: 2b6733a56d67c343fe1c8fc636fd0f78
 SHA1: c8f53af0043b77df8af0a95640098003fb2d789e
 SHA256: c843f6b135a34864c21f7b16c89c88a61bdf52332d0df3c84016e879a0fa1f69
 
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64
+Version: 1.1.7
+Installed-Size: 556
+Filename: debs/com.tsangbaby.pp-1.1.7-rootless.deb
+Size: 107160
+MD5sum: 1d89d324be1331ea11795aff37f25ab2
+SHA1: d52c8aa09712a4da54ac1d9edccdfbfdb03afd1d
+SHA256: baa956974135dd6616957cfb898057871667b0d457397821a5e4239f1f6a4c40
+
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64e
+Version: 1.1.7
+Installed-Size: 556
+Filename: debs/com.tsangbaby.pp-1.1.7-roothide.deb
+Size: 105464
+MD5sum: da9ce9cc806f2f4e2c1099ce3424dbf6
+SHA1: 24e065989176e9d9c831677a43ecbda29dc1df4b
+SHA256: c027162fad812aa896a05a518c35281811430733820df4f18312a398ce43e12a
+
 Package: com.tsangbaby.pulloverx
 Name: PullOver X
 Version: 2.4.1
@@ -29815,6 +30065,41 @@ Size: 3040
 MD5sum: 34a364e17ae73c390fe4a03c904321d5
 SHA1: 
 SHA256: 824034d359975c9beb17cf7b57726318249dd51544426cb4e8b402f30f46d3bc
+
+Package: com.tsangbaby.stayput
+Name: StayPut
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.2.1
+Installed-Size: 428
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+Filename: debs/com.tsangbaby.stayput-0.2.1-rootless.deb
+Size: 35644
+MD5sum: 16e539b6f6fcf81e57e5417feac7a395
+SHA1: 4b87ac060fd39fb0b9889cbde40561f0499d31b3
+SHA256: 4285ec88024e58f453c1b57a3f07393db0cae304fdd5b6ec6aaa5c4bd90effef
+
+Package: com.tsangbaby.stayput
+Name: StayPut
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Pre-Depends: rootless-compat(>= 0.9)
+Architecture: iphoneos-arm64e
+Version: 0.2.1
+Installed-Size: 428
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+Filename: debs/com.tsangbaby.stayput-0.2.1-roothide.deb
+Size: 35568
+MD5sum: 2ee84880034918dfe77f92efe3a39c95
+SHA1: cc39597d53acc160910953f14c99eeab6dae99d8
+SHA256: 695e1c53c153adb2ede432a03f9b47c999ada2fa1ffc63cd51157e29849fb0c6
 
 Package: com.tune.h3kbhook
 Name: 元书输入法 Hooks
@@ -30623,6 +30908,40 @@ Size: 396016
 MD5sum: b01869989183267657eddc71958b7575
 SHA1: 7ba640e9c14ce1255acb1054434732d620ecd499
 SHA256: 1c00bebbd0e42b645bb26d88b7b9c5d232076117b11f50af911f1814d489eb0f
+
+Architecture: iphoneos-arm64
+Author: wkk
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
+Description: cool
+icon: https://huayuarc.github.io/icon/keyboardcatx.png
+Installed-Size: 930
+Maintainer: wkk
+Name: 键盘小猫
+Package: com.wkk.keyboardcatx
+Section: Tweaks
+Version: 1.0-4
+Filename: debs/com.wkk.keyboardcatx-1.0-4-rootless.deb
+Size: 174288
+MD5sum: 29c7943c6764c5c2debbc2840e865f9f
+SHA1: 7fad99f2b5dcc892c1cb90a6eb914acd7cd0fc39
+SHA256: 9186eb2fb0760dec3b6f65fc4ac54bf723d0f7266edd72c60b73eee8de686c47
+
+Package: com.wkk.keyboardcatx
+Name: 键盘小猫
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+icon: https://huayuarc.github.io/icon/keyboardcatx.png
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0-4
+Installed-Size: 960
+Filename: debs/com.wkk.keyboardcatx-1.0-4-roothide.deb
+Size: 177680
+MD5sum: af18212943383d3acea11ce9a62ef526
+SHA1: a0846eabb06164633841a59c6b2fa762c5bf712c
+SHA256: 2d9a60e37288e11dc16e21bc35cafd7b0834323b56b6e5a106557dd0f488c5ee
 
 Package: com.wkk.screenfarewell
 Name: DriftX
@@ -35880,6 +36199,41 @@ Size: 159008
 MD5sum: c031a64e854a87133cf9f21856c1e7a2
 SHA1: 
 SHA256: 31816a6cd521dfe9141f61f593dffab161032840abb9863c84243bb28d9b00cc
+
+Package: local.amap.twotabs
+Name: 人民的高德
+Version: 1.3
+Architecture: iphoneos-arm64
+Description: 人民的高德，不忘初心砥砺前行
+Maintainer: 祁厅长
+Author: 祁厅长
+Section: Tweaks
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs-1.3-rootless.deb
+Size: 1075992
+MD5sum: 3cc094df29a36f33e1188905c0b4a572
+SHA1: 36772b7ada8ca7821e806be6f374b152e64b6b37
+SHA256: b48922692f74159dade43503ef6a7dffa476d4c1c4e4abb21bcffcb717775ceb
+
+Package: local.amap.twotabs
+Name: 人民的高德
+Version: 1.3
+Architecture: iphoneos-arm64e
+Description: 人民的高德，不忘初心砥砺前行
+Maintainer: 祁厅长
+Author: 祁厅长
+Section: Tweaks
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+Depends: mobilesubstrate
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/local.amap.twotabs-1.3-roothide.deb
+Size: 1076324
+MD5sum: aa7e363652b9c043b5f2143bcfe17302
+SHA1: d18071a56ce8eb274b55eb4eb894fb353cc00cdd
+SHA256: ab14fc7ce28458ab940d11b66b97a1d1beb385fb434e9e7fa85fda1e9950010c
 
 Package: local.apelin.nomo
 Version: 0.0.2
