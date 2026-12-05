@@ -12029,6 +12029,40 @@ MD5sum: 6b79a3a2d5b5e98009226c1bac42a141
 SHA1: 
 SHA256: 9e3c62c2d80ad1d6fb43c66e1e07fa30c2b137b854f1ba01c6ce7c22d7757d9f
 
+Package: com.jiboteng.bordermarquee
+Name: 季伯灯
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
+Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 种灯效：彩色渐变 / 呼吸 / 追光流星 / 霓虹 / 氛围 / 爆闪 / 流水 / 屏幕流水灯 / 常亮静止 / 七彩呼吸 / 七彩爆闪 / 七彩渐变 / 七彩追光流星，流水支持全彩 / 暖色 / 冷色 / 荧光配色，七彩模式七色自动切换；可调快慢、灯条长短、宽度、光点与间隙、离边距离、顶部避让、光晕、方向、整体缩放、圆角、呼吸频率、亮度倍率、预设色与 RGB 自定义色。触发场景：常亮 / 仅充电 / 通知提醒；通知专用色、仅主屏 / 仅锁屏、夜间定时熄灭或降亮微光、低电量红闪、全屏 App 自动隐藏、灵动岛避让。设置页预览随模式刷新，按模式条件显隐，可恢复默认。覆盖层不拦截触控，CAAnimation 低功耗渲染。适配 iOS 15.0–17.3.1，rootless / roothide 双架构。
+Architecture: iphoneos-arm64
+Version: 0.4.16-test
+Installed-Size: 548
+Filename: debs/com.jiboteng.bordermarquee-0.4.16-test-rootless.deb
+Size: 134240
+MD5sum: aa6533b33f7aa234acaaa45cd46c2bea
+SHA1: cb49ea0206abb1cf2e5a5a45c47592f84a159ae0
+SHA256: 7febfa2f705cd37a4693ee4dc3a1817308e0c56663a95c8e6d5571230e7171bd
+
+Package: com.jiboteng.bordermarquee
+Name: 季伯灯
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
+Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 种灯效：彩色渐变 / 呼吸 / 追光流星 / 霓虹 / 氛围 / 爆闪 / 流水 / 屏幕流水灯 / 常亮静止 / 七彩呼吸 / 七彩爆闪 / 七彩渐变 / 七彩追光流星，流水支持全彩 / 暖色 / 冷色 / 荧光配色，七彩模式七色自动切换；可调快慢、灯条长短、宽度、光点与间隙、离边距离、顶部避让、光晕、方向、整体缩放、圆角、呼吸频率、亮度倍率、预设色与 RGB 自定义色。触发场景：常亮 / 仅充电 / 通知提醒；通知专用色、仅主屏 / 仅锁屏、夜间定时熄灭或降亮微光、低电量红闪、全屏 App 自动隐藏、灵动岛避让。设置页预览随模式刷新，按模式条件显隐，可恢复默认。覆盖层不拦截触控，CAAnimation 低功耗渲染。适配 iOS 15.0–17.3.1，rootless / roothide 双架构。
+Architecture: iphoneos-arm64e
+Version: 0.4.16-test
+Installed-Size: 548
+Filename: debs/com.jiboteng.bordermarquee-0.4.16-test-roothide.deb
+Size: 134060
+MD5sum: 6c9fa527d649c0cf41dee9fb0a4c0bd0
+SHA1: 2fae5a5215936ed8a2c92af467947f99577c141a
+SHA256: 13447c2820bc2e4391857ba753b15b695f6ce1a433ce4b508ace1212873fdf6e
+
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
 Section: Tweaks
@@ -12242,6 +12276,60 @@ Size: 282980
 MD5sum: ec4a7dbb752eecd68963af39095311bd
 SHA1: e7e58fdd710af13eb7d7e59cfdb51a178a84b4de
 SHA256: ff18ace3a7f60628f967ae46675d1feca4a87aeefa9cb6f7894d5c03e3a492bf
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64
+Version: 2.3.7
+Installed-Size: 1452
+Filename: debs/com.jiboteng.weatherclock-2.3.7-rootless.deb
+Size: 288720
+MD5sum: 051fc52c411155f81a422c4960b8c900
+SHA1: 6ec840f88569b6e0b3bf0f7890d04a5fb3814a36
+SHA256: a70117b0500a2ee7ce0d73013759427a09b7d5227654c4f78649bbd69646f0b2
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64e
+Version: 2.3.7
+Installed-Size: 1452
+Filename: debs/com.jiboteng.weatherclock-2.3.7-roothide.deb
+Size: 288388
+MD5sum: 79cfdfa512adfa8b9458e977ce574f2e
+SHA1: f66cd3dd0a7c74b1f548a6bdb788675bd1335f0c
+SHA256: 8ec7d4fbd62215efbd75733dfa37469bdf37730c7a4e415f552f485cdd57d9ad
 
 Package: com.jiuyue.lightisle
 Name: 灵动岛手电筒
@@ -31937,44 +32025,6 @@ Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
 SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 Architecture: iphoneos-arm64
-Version: 1.4.0
-Installed-Size: 904
-Filename: debs/com.zhuifeng.dateinfo-1.4.0-rootless.deb
-Size: 138940
-MD5sum: 6c87c02d24d5a342796d1ab8ecd88060
-SHA1: 9038ae81fc4e4db68fe01780395ad5af93142c6d
-SHA256: 5d1ef50874d4d47c7c3bce9b9065b087bddd7c2fbf580ccf5346197eba7aef35
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64e
-Version: 1.4.0
-Installed-Size: 888
-Filename: debs/com.zhuifeng.dateinfo-1.4.0-roothide.deb
-Size: 138636
-MD5sum: 2782a3d6572b7b862e6db0af839387a9
-SHA1: 5516f5c58979fdddbc2bdce187a89329fcac1db1
-SHA256: 4f79ded66cff1b3d983c92546abadf6facd179f6746682b24c8bef224b093ae1
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64
 Version: 1.4.2
 Installed-Size: 1112
 Filename: debs/com.zhuifeng.dateinfo-1.4.2-rootless.deb
@@ -32115,6 +32165,44 @@ Size: 258428
 MD5sum: e3466b643b6cbf895ce38e258226bbc0
 SHA1: e90260f44aa4bf9e67444bb2d3f867072d9fefff
 SHA256: 5314fdaebfe6d67383d592051d0b6904c15663acf383c231197f279e15022d75
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64
+Version: 1.5.3
+Installed-Size: 1588
+Filename: debs/com.zhuifeng.dateinfo-1.5.3-rootless.deb
+Size: 262776
+MD5sum: b9b6832117d5b90b0bdfd5b9cd93ace7
+SHA1: d92523c16af0e1f68289d57741995da20676bb47
+SHA256: 175d51b5c6ed304bcc190009b89c3794ba35c78f585d32b54d3ada54e1243411
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.5.3
+Installed-Size: 1588
+Filename: debs/com.zhuifeng.dateinfo-1.5.3-roothide.deb
+Size: 262376
+MD5sum: 670cb0422d14b73c405c1e97ab560910
+SHA1: 2d44ebf2788d687b143ffa4c37cb529e75c8ebe6
+SHA256: d0247bfb7c6b1fc325e23f4eb320c123a3231472a31616da9e83fd6d990c8840
 
 Package: com.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
@@ -33372,6 +33460,38 @@ MD5sum: 533cf5a925bbfde6100741c116a357fe
 SHA1: 
 SHA256: a17afd4e2a9200bddaa1f93fbb75e2a4f454cd6158abdc85bebc13ed7d858158
 
+Package: im.mjh.doleo
+Name: Doleo
+Description: Download and keep local DEB packages in Sileo.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+icon: https://huayuarc.github.io/icon/doleo.png
+Architecture: iphoneos-arm64
+Version: 1.0.4+glass.1
+Installed-Size: 1008
+Filename: debs/im.mjh.doleo-1.0.4+glass.1-rootless.deb
+Size: 244512
+MD5sum: 6038a2cc69bd53cee96b9de87b48ea9b
+SHA1: 27df31ee68ac5a7690167c002b21a16888594dff
+SHA256: c66e3c21e1f06b50ecc97bbd2abc1ff65134291f16e5c3f341bc68246125fa11
+
+Package: im.mjh.doleo
+Name: Doleo
+Description: Download and keep local DEB packages in Sileo.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+icon: https://huayuarc.github.io/icon/doleo.png
+Architecture: iphoneos-arm64e
+Version: 1.0.4+glass.1
+Installed-Size: 1008
+Filename: debs/im.mjh.doleo-1.0.4+glass.1-roothide.deb
+Size: 245168
+MD5sum: 8ab1ff3e0436ca2e75502c813ed8f294
+SHA1: bdb3d5175812abd32ebcb8db9a4112496d29ce7b
+SHA256: 3b855f7b083c2d796a39c69f0715506d39ff122fd44bd66a5ee9bc6f643560ff
+
 Package: im.mjh.fakenotify
 Name: FakeNotify
 Description: 一款模拟通知插件，允许配置多个通知任务，原生通知方案，支持通知栏、锁屏页面显示。
@@ -34086,6 +34206,54 @@ Size: 884524
 MD5sum: e7a70cac05d24c5077c1b4db5a475d7d
 SHA1: 0257d541ff76bf86e79383038f15f7b22d2c3cb6
 SHA256: caabf140c575d045dfd5953f6715fddd6a458e0fce9417f010f4b92c0c621b4a
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手 Rootful
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 3.2.9
+Installed-Size: 2716
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.9-rootful.deb
+Size: 910164
+MD5sum: 1b1ab79414b87db628429455dde37bd5
+SHA1: 82a43f0d010624677a218f569199fd7546e6ce23
+SHA256: df98c84f510630ba3c3f1139a7e37760efaec11872746fcef34c40dce41a0d61
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.2.9
+Installed-Size: 2716
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.9-rootless.deb
+Size: 907172
+MD5sum: 46e0f0ca7b612e2cc964933e6be179a7
+SHA1: 59be85db23d3fd283a85bc8ad66df2f654848eba
+SHA256: f47e1a3f53516bec808d5cfed6fed240814dd52ad529387d8a78e6bf234651a6
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.2.9
+Installed-Size: 2716
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: debs/im.mjh.xianyuadblock-3.2.9-roothide.deb
+Size: 907980
+MD5sum: 087bd9235503fd7161b04bb6bbf782e4
+SHA1: 5ebbb513a67b16f4187ef03b4f5b992af5964137
+SHA256: 88f7b08e6a9b8ef52a87f094e50617138b37806b5300a9fbeca62936280164be
 
 Architecture: iphoneos-arm64
 Package: im.mjh.xianyuhelper
