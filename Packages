@@ -6712,6 +6712,92 @@ MD5sum: 7b988b8840299f9f736f1b2aae9b5f2e
 SHA1: 8a58544e69e669ebcaec1a85aa5c0705f5b4b013
 SHA256: 561637658041e52e3cc18bb8f8d83b559520cb54f2ed14fbfcfd9c16108d4cb5
 
+Package: com.dafeiyu.homebackring
+Name: HomeBackRing Home 键
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 4.5
+Installed-Size: 1448
+Filename: debs/com.dafeiyu.homebackring-4.5-rootless.deb
+Size: 462180
+MD5sum: 7a22d09123b4532788dfa8d600d1d43d
+SHA1: d8e16c9a8503c238dbfa518a1c4e11e678c940a1
+SHA256: 1f1bc75f8698d7b65a79ef71f2e84a8a08c5f4046a782739c346286fc5a9d69e
+
+Package: com.dafeiyu.homebackring
+Name: HomeBackRing Home 键
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 4.5
+Installed-Size: 1448
+Filename: debs/com.dafeiyu.homebackring-4.5-roothide.deb
+Size: 461948
+MD5sum: 450b4592882b86d1cee404552a26f5eb
+SHA1: 2fce03dd14f47fbf0ec473b6981babab80c3b128
+SHA256: e77131d0da2e5b4d45a629637b46d6a50e0fee32980a7d123bbc29a1d5061235
+
+Package: com.dafeiyu.keybar
+Name: KeyBar 键盘栏
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 2.0.24
+Installed-Size: 776
+Filename: debs/com.dafeiyu.keybar-2.0.24-rootless.deb
+Size: 113360
+MD5sum: ef2ea2b62eb18ab1d5ec8c2b73e6a2e4
+SHA1: 173d65d50608c98d65c9902b9a6fe54518cf4ebc
+SHA256: 7c71abba1c7905ac079b00d4aed43e3552ab4c8fa3f78df19dbae1e5cbf53165
+
+Package: com.dafeiyu.keybar
+Name: KeyBar 键盘栏
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 2.0.24
+Installed-Size: 776
+Filename: debs/com.dafeiyu.keybar-2.0.24-roothide.deb
+Size: 113588
+MD5sum: fce66192e18abda5bedc4f656cd6ea37
+SHA1: ca871a3a9db01fbfeead8928add5642b5d46dc65
+SHA256: 731cd7795470584ab922c4639df6e54276306f13c4b02355da40cfdbe2e77e07
+
 Package: com.dangkhoa.hotspotpro
 Name: HotspotPro
 Description: See how much data your Personal Hotspot has shared, who is using it, and cap them. 查看个人热点已共享的数据用量、接入设备，并可为设备设置流量上限。
@@ -9993,6 +10079,40 @@ Size: 466472
 MD5sum: ef6967cdfc156115971fc1d1819f8cd5
 SHA1: 8aa2ea8472b77a478eb26ea99f218139e99cba9d
 SHA256: f48cc92a4fc34418e0aa413e5125f785633e3d7c16ed6f4c91c90a0af0c98c4d
+
+Package: com.huami.tiebanative
+Name: 百度贴吧插件
+Description: 百度贴吧插件。iOS 26 及以上用系统的液态玻璃，各系统去除开屏和各处广告。
+Homepage: https://github.com/huami1314/TiebaNative
+Maintainer: huami
+Author: huami
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.1
+Installed-Size: 304
+Filename: debs/com.huami.tiebanative-0.1.1-rootless.deb
+Size: 42744
+MD5sum: d4da76387ab1b1fec5f837993e01e97b
+SHA1: 7916ee1d364cf1e57775e4077ed6121a2661731e
+SHA256: ecf6ea9d2186d174bbd780c3807c4a6c69f1d0424d8e62816b6ad50c68255fe6
+
+Package: com.huami.tiebanative
+Name: 百度贴吧插件
+Description: 百度贴吧插件。iOS 26 及以上用系统的液态玻璃，各系统去除开屏和各处广告。
+Homepage: https://github.com/huami1314/TiebaNative
+Maintainer: huami
+Author: huami
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Installed-Size: 304
+Filename: debs/com.huami.tiebanative-0.1.1-roothide.deb
+Size: 42784
+MD5sum: b91a7d0599cc9e81d19fb4e141b264e8
+SHA1: 717688e1e067e8cfe6c4eec074d92f7fe5ed6221
+SHA256: 0bbe8cd872e6d749851867507f211bd4966eaf9e3945b1a2e9e4261993405b32
 
 Package: com.huami.WCallRecorder
 Name: WCallRecorder 微信通话录音
@@ -33982,6 +34102,36 @@ Size: 245168
 MD5sum: 8ab1ff3e0436ca2e75502c813ed8f294
 SHA1: bdb3d5175812abd32ebcb8db9a4112496d29ce7b
 SHA256: 3b855f7b083c2d796a39c69f0715506d39ff122fd44bd66a5ee9bc6f643560ff
+
+Package: im.mjh.duolingofocus
+Name: 多邻国专注
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 212
+Filename: debs/im.mjh.duolingofocus-1.0.0-rootless.deb
+Size: 18532
+MD5sum: 090824402ac9d246ad5e6dd5af1e938f
+SHA1: e7a9537bf819fafdcf80fa218dc9e2650be7315a
+SHA256: ba4ffccf89e67a3c7e60a47e0fb8f97706cd605ea8bd7ae9c5ede33d608b138d
+
+Package: im.mjh.duolingofocus
+Name: 多邻国专注
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 212
+Filename: debs/im.mjh.duolingofocus-1.0.0-roothide.deb
+Size: 18492
+MD5sum: 1863bab76153f1f4c74267e813e345b3
+SHA1: 724eb668452f9926a391b6b5f266159ba560ac7c
+SHA256: 811fa508f31cbbe554ed95712fdc410e3dfd14a3106a613f19e0ead7f75a21c6
 
 Package: im.mjh.fakenotify
 Name: FakeNotify
