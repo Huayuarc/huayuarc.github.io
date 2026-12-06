@@ -4031,6 +4031,40 @@ MD5sum: b236bfe3c74afa414c0b0a779453ef5b
 SHA1: 
 SHA256: efcd9776de337a7f74d79ad401dfb330efb477b205dd2db0ffbdb5b47aa23d98
 
+Package: com.bvn.niceios.rl
+Name: NiceIOS 离线授权
+Description: 破解nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Maintainer: BVN
+Author: BVN
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Installed-Size: 240
+Filename: debs/com.bvn.niceios.rl-1.0.0-rootless.deb
+Size: 31652
+MD5sum: c9776bfbd06faa74522b90bf47d40df4
+SHA1: 05e213ecaea006496f306e688db60eb8e84258a3
+SHA256: 97bb0b5d54c6c791035c44fa7dbb0b382bdf3b15cc8703da2198aabf5c9d3f9b
+
+Package: com.bvn.niceios.rl
+Name: NiceIOS 离线授权
+Description: 破解nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Maintainer: BVN
+Author: BVN
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Installed-Size: 240
+Filename: debs/com.bvn.niceios.rl-1.0.0-roothide.deb
+Size: 31636
+MD5sum: 7084776f9a1abe4d5b0d0e9e74b7e58a
+SHA1: 4a7da6525f6068988a933f69b6593ebe17fb53fa
+SHA256: d127fc48cf2c546fff84351d29f02381f6ffea00565e592ff0183a7e560f2df8
+
 Package: com.callassist.caiphoneduostatus
 Name: CAiPhoneDuoStatus
 Description: 本插件仅为体验版,不得用于商业收费,插件本身也不会收取任何费用,如遇收费,请立即拒绝,本插件发布后不会再进行更新,所以不用提要求和bug报告,如果不满意请自行卸载,信号,WIFI,数据,电量均为安装设备的真实交互
@@ -30812,6 +30846,40 @@ MD5sum: 159b6bb8e505aebd8e6d3906d235f397
 SHA1: 
 SHA256: ec744bdd5b8db06b66fc87ab1f1c6f6b429c2066453979f0e46c685d7eec604a
 
+Package: com.wkk.copylogx
+Name: CopylogX
+Description: cool！
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+icon: https://huayuarc.github.io/icon/copylogx.png
+Architecture: iphoneos-arm64
+Version: 1.2-3
+Installed-Size: 1732
+Filename: debs/com.wkk.copylogx-1.2-3-rootless.deb
+Size: 264848
+MD5sum: 5874da56fd1fdf21e760324908e41294
+SHA1: e053843befcd0c1fddc3ddd9e2583eafc4e51246
+SHA256: cf5fe521892540414349d882c95744dce814784f3f1c7ba90d8d7316b4c3db4a
+
+Package: com.wkk.copylogx
+Name: CopylogX
+Description: cool！
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+icon: https://huayuarc.github.io/icon/copylogx.png
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Installed-Size: 1732
+Filename: debs/com.wkk.copylogx-1.2-3-roothide.deb
+Size: 260600
+MD5sum: 255fc82f668b0e3a6a9e0fba9b086f55
+SHA1: b33a0d71b6593a4f3b6733ce87f4b4a1ec1155e3
+SHA256: 123cd7b159af69d9887721526565a6d3536b7a33eb726f582e99d5aa422ec860
+
 Package: com.wkk.fakesignalbar
 Name: Fakesignalbar
 Description: 自定义状态栏显示的运营商名称、信号强度和蜂窝网络类型等。灵感来自 SniperGER 的 Signal 插件，修复且补全没有双卡时或单 eSIM 时的不生效卡2逻辑，已汉化。
@@ -30943,6 +31011,74 @@ MD5sum: af18212943383d3acea11ce9a62ef526
 SHA1: a0846eabb06164633841a59c6b2fa762c5bf712c
 SHA256: 2d9a60e37288e11dc16e21bc35cafd7b0834323b56b6e5a106557dd0f488c5ee
 
+Package: com.wkk.keyboardx
+Name: KeyboardX
+Description: 键盘调整。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+icon: https://huayuarc.github.io/icon/keyboardx.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.2-2end
+Installed-Size: 604
+Filename: debs/com.wkk.keyboardx-1.2-2end-rootless.deb
+Size: 76628
+MD5sum: 5fc702d400658d0817e39aaf164366c5
+SHA1: 8ec2a9be3a61782175296eddcf8bdb7d2c09987e
+SHA256: ab461a3efd54dee23941927ef16c5243cb6fce20963163d38bd22fce73de0b97
+
+Package: com.wkk.keyboardx
+Name: KeyboardX
+Description: 键盘调整。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+icon: https://huayuarc.github.io/icon/keyboardx.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.2-2end
+Installed-Size: 568
+Filename: debs/com.wkk.keyboardx-1.2-2end-roothide.deb
+Size: 74848
+MD5sum: 8d28b7ce32c3cb37eebdf50328258a5e
+SHA1: 6bc78e153b69511dccc2ae85871c390b017c772b
+SHA256: aa79f8630b847419cacfec318a59bdc5443746824c5d8d12727c8875eec4dccd
+
+Package: com.wkk.onestepx
+Name: OneStepX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+icon: https://huayuarc.github.io/icon/onestepx.png
+Architecture: iphoneos-arm64
+Version: 1.2-3
+Installed-Size: 968
+Filename: debs/com.wkk.onestepx-1.2-3-rootless.deb
+Size: 159564
+MD5sum: cd5a75e54a2c3429992d0bf52ac7fc97
+SHA1: decca7eb7a458d59f7c131016241ca15b871563d
+SHA256: 9ff0bcc8c9d089287d871776d8eabe3e2f7c2d60ed88e8fcac7aaa74d5109596
+
+Package: com.wkk.onestepx
+Name: OneStepX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+icon: https://huayuarc.github.io/icon/onestepx.png
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Installed-Size: 968
+Filename: debs/com.wkk.onestepx-1.2-3-roothide.deb
+Size: 156680
+MD5sum: 9b92f83ef4c6bfbd7a4beb525928fa90
+SHA1: b73bf774fbd006e59ddfa10faa6637c95a5b5778
+SHA256: a1a34d535b0c576dcbeff49d8a0e19a1dd9295755fd4254558cd0bab3a8955cf
+
 Package: com.wkk.screenfarewell
 Name: DriftX
 Description: 锁屏特效，效果任选，无用请卸载。
@@ -30994,6 +31130,42 @@ Size: 9224
 MD5sum: dd84928085fbb846f8a97dd502df920f
 SHA1: 
 SHA256: 829d254e1d20918c233069863e1846c7a37ec416a9d50d23d777bf3c269ac6dd
+
+Package: com.wkk.systembox
+Name: SystemX
+Description: 系统军刀不支持15系统。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+icon: https://huayuarc.github.io/icon/systembox.png
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Architecture: iphoneos-arm64
+Version: 1.5-8end
+Installed-Size: 2792
+Filename: debs/com.wkk.systembox-1.5-8end-rootless.deb
+Size: 596712
+MD5sum: 065b315834134829eebb82adccb47307
+SHA1: 316c644dbfe40ac531013c979bff74d6853d6a47
+SHA256: 86ada92c34ccf988691c513811e063f3e550ffc5ac586ea83d6e7d797df32be6
+
+Package: com.wkk.systembox
+Name: SystemX
+Description: 系统军刀不支持15系统。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+icon: https://huayuarc.github.io/icon/systembox.png
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.wkk.clockglass
+Architecture: iphoneos-arm64e
+Version: 1.5-8end
+Installed-Size: 2792
+Filename: debs/com.wkk.systembox-1.5-8end-roothide.deb
+Size: 592136
+MD5sum: 78d9461f775cf4c9f4cc0ff8bd6ca98e
+SHA1: 427250b22c60dbaa9263cd86ee575063f7b9dbf8
+SHA256: 2d438e937f526f8464a7de553ec534ac58e66d0cd3d380d8279f414c77bb5171
 
 Package: com.wubage.answerspeaker
 Name: 接听免提 AnswerSpeaker
