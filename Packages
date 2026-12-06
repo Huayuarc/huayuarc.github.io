@@ -4031,6 +4031,40 @@ MD5sum: b236bfe3c74afa414c0b0a779453ef5b
 SHA1: 
 SHA256: efcd9776de337a7f74d79ad401dfb330efb477b205dd2db0ffbdb5b47aa23d98
 
+Package: com.bvn.niceios.rl
+Name: NiceIOS VIP
+Description: 离线授权nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Maintainer: BVN
+Author: BVN
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Installed-Size: 240
+Filename: debs/com.bvn.niceios.rl-1.0.0-rootless.deb
+Size: 31628
+MD5sum: ca2cf489ccfe6dad6b3d549e86ab2b54
+SHA1: fa6f3c98694b3e81bae1168a5a6c1ec601227ee6
+SHA256: d8af97af0ba3a22ebeacd07ca9ab7339e0324b809b131aae2993b384707c88f9
+
+Package: com.bvn.niceios.rl
+Name: NiceIOS VIP
+Description: 离线授权nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Maintainer: BVN
+Author: BVN
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Installed-Size: 240
+Filename: debs/com.bvn.niceios.rl-1.0.0-roothide.deb
+Size: 31684
+MD5sum: 8db4d15f5074f4ceffdd94c4748ab8e1
+SHA1: f7136f0962e68d65be280973c5f040ff87a8509f
+SHA256: ec67bcf34ed1fe139341c417c24bd49adb2ae417fa55a8086c30d356dc72a235
+
 Package: com.callassist.caiphoneduostatus
 Name: CAiPhoneDuoStatus
 Description: 本插件仅为体验版,不得用于商业收费,插件本身也不会收取任何费用,如遇收费,请立即拒绝,本插件发布后不会再进行更新,所以不用提要求和bug报告,如果不满意请自行卸载,信号,WIFI,数据,电量均为安装设备的真实交互
