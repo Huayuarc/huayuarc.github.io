@@ -3483,6 +3483,38 @@ MD5sum: 397baca44087c59765a2c68032b03cfd
 SHA1: a1c7b514a8c2916e57f3bc1c5dba9c1a2bdff1c3
 SHA256: c6522c50fd6059dc01666bdd54a440e937c4b8c0d625cff3a38dcae14b16eb19
 
+Package: com.banana.ipadkeyboard
+Name: FlickBar
+Description: 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools, menu or horizontal scrolling, compatible third-party bottom toolbars, and number/symbol flicks on supported Apple layouts (iOS 15-17).
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 0.1.4
+Installed-Size: 716
+Filename: debs/com.banana.ipadkeyboard-0.1.4-rootless.deb
+Size: 106296
+MD5sum: 08d8564bcf01ae8cc2297bde5cbc31a9
+SHA1: c0d1dd8168647e154d34da770267b7b8da8aa8d1
+SHA256: 3543d9e047733e94944e0f49057382228bd82ac8b5880f4c55677d888f96bcfa
+
+Package: com.banana.ipadkeyboard
+Name: FlickBar
+Description: 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools, menu or horizontal scrolling, compatible third-party bottom toolbars, and number/symbol flicks on supported Apple layouts (iOS 15-17).
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.4
+Installed-Size: 716
+Filename: debs/com.banana.ipadkeyboard-0.1.4-roothide.deb
+Size: 106300
+MD5sum: d0557ed45caf7768693401be45f9b2e5
+SHA1: bd44b330d84ac85bb108e992e09ef636d9ac4cde
+SHA256: e014ce6cb1ca56a3ead61e47a9051c7af122a61fc9af365598f50f7908f63a01
+
 Package: com.banana.trollpadex
 Name: TrollPadEx
 Description: 为 iPhone 带来更灵活的多任务、窗口与外接显示体验。Enhanced iPhone multitasking and Stage Manager controls based on TrollPad.
@@ -7577,6 +7609,44 @@ MD5sum: 9113a3a797246f96e8c5e823f273d5df
 SHA1: fef9b277efac8f23112278165b2f4f2d3d1f7c95
 SHA256: 5586731e1a4a7dc85a278897867243415449a41f8a000415e4001abb9d6be033
 
+Package: com.doimty.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64
+Version: 0.1.43.5
+Installed-Size: 920
+Filename: debs/com.doimty.insulation-0.1.43.5-rootless.deb
+Size: 107024
+MD5sum: 399d7bfa3e8b92d2be9ff0f0078ea7ce
+SHA1: 70ef157a2079a33e31c9755042248778faa9ac06
+SHA256: e5f9657da1de2fc97dc1895eebf93594ab51a62bb5d6edac1ea58e5ef601b780
+
+Package: com.doimty.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.43.5
+Installed-Size: 916
+Filename: debs/com.doimty.insulation-0.1.43.5-roothide.deb
+Size: 104048
+MD5sum: cc5063cedf0442b16eaf6ff084a2f47c
+SHA1: b81160ae5eab30b60fd7eecb78c740f35ac9e763
+SHA256: 9ea72bf4b86ae3e994b75f2a136c4731c7ff07045fa68b4e67c0bd4d5f553179
+
 Package: com.doimty.nrmanager
 Name: NR Manager
 Depends: mobilesubstrate, com.opa334.ccsupport
@@ -7608,6 +7678,38 @@ Size: 181324
 MD5sum: 00336016706d2179f98e2f21f8294b2a
 SHA1: 5b007bb47de98f96c355eb81b2f1f163dce96bfc
 SHA256: 40071a481c6e89037690637e8d36f2cc2860905a00b0a83ffad976803854c9d3
+
+Package: com.doimty.nrmanager
+Name: NR Manager
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Maintainer: doimty
+Author: doimty
+Section: Control Center (Modules)
+Architecture: iphoneos-arm64
+Version: 2.0.9
+Installed-Size: 1548
+Filename: debs/com.doimty.nrmanager-2.0.9-rootless.deb
+Size: 229212
+MD5sum: 3554b955b73af090cdaf825c4d00a932
+SHA1: 90cbe3356b8fb3b2cd849c3de00b553d7a455d97
+SHA256: 14e4cebaf485c6aa2f84b1fae13af0ee794fa141558e80f0cefe585ff53976ca
+
+Package: com.doimty.nrmanager
+Name: NR Manager
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Maintainer: doimty
+Author: doimty
+Section: Control Center (Modules)
+Architecture: iphoneos-arm64e
+Version: 2.0.9
+Installed-Size: 1548
+Filename: debs/com.doimty.nrmanager-2.0.9-roothide.deb
+Size: 236768
+MD5sum: 9c18b88638e8491d6950713b84ca0f5c
+SHA1: c49b88b0a9ef63b71339e7e7b7dd795ea9b424d4
+SHA256: b02f49f4420e7a8df401a2521bd4dd896b1ca7afa543e7b715c5f38cbc5b61bb
 
 Package: com.doimty.promotion
 Name: ProMotion 120Hz
@@ -13048,6 +13150,40 @@ Size: 1181468
 MD5sum: f1f0bcfa3aa60d46d3511bc49b0f2e78
 SHA1: b5c8158dee25a6838dde97fcf16467e6cd6190e3
 SHA256: 56122e123ed557e071a7a3a30c1066b5e71e81bfda5bd92f8cea1240c6875148
+
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Utilities
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Installed-Size: 2420
+Filename: debs/com.jkclub.app-1.0.8-rootless.deb
+Size: 1191792
+MD5sum: 93758456c5b94e4e91f413b66c6408df
+SHA1: 6e34161eeefd77ff6708f1a6af86c199e380df08
+SHA256: 7291838e31ff8ed670460f3ed6a793a12243263df806157bb31cd660ce8aa58e
+
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Utilities
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Installed-Size: 2420
+Filename: debs/com.jkclub.app-1.0.8-roothide.deb
+Size: 1190412
+MD5sum: e53bee6c4cf4e22a773724523fa388a9
+SHA1: 7132f4ca8eb69a37dab0a4e0ac507bc91d8e8574
+SHA256: 6c7ed825eb5f0308da7f3c6f9476d4d0fb7da2d8a6632d8364893e73c9e5009a
 
 Package: com.johndie.anywhere
 Name: Anywhere
@@ -35949,6 +36085,38 @@ Size: 95552
 MD5sum: 8b7e8219b70b86f6b3a5c891a2b6c439
 SHA1: 9ea9371339823cb7451f8abe991530955313e185
 SHA256: 52049bdaae57a792672c87c9a75efdd70a8d76d981b91d72cbee738efdfa4a24
+
+Package: iya.banana.flashlight18
+Name: Flashlight18
+Description: ios18 风格手电筒控制，带来顺滑调光与已适配机型的光束宽度调节。iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 816
+Filename: debs/iya.banana.flashlight18-1.0.1-rootless.deb
+Size: 99512
+MD5sum: 0abe0ff786f08a886b57d60cc7cd5f63
+SHA1: fd1a1278f58b807f10450d82e15ca42fcd76ab0c
+SHA256: f18c56852084c84cf6e639203ffa49b5fb6d59ceb6557018ee4be0dc7c6da568
+
+Package: iya.banana.flashlight18
+Name: Flashlight18
+Description: ios18 风格手电筒控制，带来顺滑调光与已适配机型的光束宽度调节。iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 816
+Filename: debs/iya.banana.flashlight18-1.0.1-roothide.deb
+Size: 99280
+MD5sum: 72d87c59d81bd13253e30410d278e9dd
+SHA1: 3a71d72da4fbcbe3c7a96bda905bd949e87bb968
+SHA256: 22fab7f764ebbad70473d1f6c57f8524413b1ee448b879e504688a8de5378456
 
 Package: iya.banana.hide2less
 Name: Hide2Less
