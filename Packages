@@ -5687,6 +5687,40 @@ MD5sum: 11716e527875b40acf931ad5364a39ed
 SHA1: c58a2f218af007e563d7aa0788f21fb013288133
 SHA256: 56dd063da58c73acd73b1b45a2e0b0cf4e5b6fce19f77a0b0dbd83ffa1af9247
 
+Package: com.crctdd.dasx
+Name: DasX
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Architecture: iphoneos-arm64
+Version: 0.0.5
+Installed-Size: 200
+Filename: debs/com.crctdd.dasx-0.0.5-rootless.deb
+Size: 6812
+MD5sum: fe65dbb27bc0ac0f949798eb4aa58b21
+SHA1: a9072368eec6d20c8a33fe2169c2da9fc0d3529c
+SHA256: 71f14289abe9a54f39e2e2b5d70648b8b7cc65131bff732200b0fb396f290b9a
+
+Package: com.crctdd.dasx
+Name: DasX
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Architecture: iphoneos-arm64e
+Version: 0.0.5
+Installed-Size: 200
+Filename: debs/com.crctdd.dasx-0.0.5-roothide.deb
+Size: 6752
+MD5sum: 50ce53c04d55f40477ed8dbc21f61977
+SHA1: 7422ff6702ef877b5579df84a5d4e8bd9fafe654
+SHA256: b034eefd709d91a060f02f00fd4b1c7c7695d9b5a5576cdd4e1a07bf95305a8b
+
 Package: com.crctdd.disablecallpop
 Name: Disable CallPoP
 Description: 禁用闪信弹窗通知；无设置项。(支持iOS 15-17)
@@ -7779,6 +7813,43 @@ Size: 77524
 MD5sum: 9eafcf35f2d649a67d874153e8405129
 SHA1: 
 SHA256: c1b6bff62897baadc374e3579fce775d86bedd28613f27a9ba51f993ec96df96
+
+Package: com.dumpapp.wechat-rootless
+Name: 锤子助手
+Depends: mobilesubstrate, firmware (>= 12.0)
+Description: 锤子助手微信插件
+ 微信增强 Tweak，提供聊天、语音和界面等可配置功能。
+Maintainer: WeChat
+Author: DumpApp
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.9.7
+Installed-Size: 17692
+icon: https://huayuarc.github.io/icon/WeChat.jpg
+Filename: debs/com.dumpapp.wechat-rootless-2.9.7-rootless.deb
+Size: 6649476
+MD5sum: e7dd5d9d660eeb621aafe00f695f4f76
+SHA1: 79310cae3b87e1b034538344bdb93348461ea235
+SHA256: 747b94d54abcd136e01cf3c7cd75dcb6ebc2216297e492178bcb51bbc84b6744
+
+Package: com.dumpapp.wechat-rootless
+Name: 锤子助手
+Depends: mobilesubstrate, firmware (>= 12.0)
+Description: 锤子助手微信插件
+ 微信增强 Tweak，提供聊天、语音和界面等可配置功能。
+Maintainer: WeChat
+Author: DumpApp
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.9.7
+Installed-Size: 17692
+Pre-Depends: rootless-compat(>= 0.9)
+icon: https://huayuarc.github.io/icon/WeChat.jpg
+Filename: debs/com.dumpapp.wechat-rootless-2.9.7-roothide.deb
+Size: 6563740
+MD5sum: 21b81ab7aea3fb72735ca8ea26cc8d19
+SHA1: 3f75dcf5f7b45b37bac4636e058bbffbf7615472
+SHA256: eb9d41f7b256662432a9396fba1dc9e7c95048dd2c94b74431e68c21d227528e
 
 Package: com.dvntm.infuseplus
 Name: Infuse Plus
@@ -19255,6 +19326,52 @@ MD5sum: e5cc6c2a1d193fa0631b9aec04420692
 SHA1: 2e429911af24f9f854cdb7aee24af4dad3683f7f
 SHA256: b4711b77b65fc969ce25fc8b5cba87a63627941018224af1d1d1db136b954b01
 
+Package: com.nongfu.shangquan
+Name: 农夫山泉
+Description: 农夫山泉有点甜～
+Maintainer: 老农夫
+Author: 老农夫
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nongfu.wechatavatarextension
+Replaces: com.nongfu.wechatavatarextension
+X-NFQ-App-Id: com.nongfu.shangquan
+X-NFQ-Build: 20261207233620
+X-NFQ-Channel: rootless
+X-NFQ-Device-Report: 1
+X-NFQ-Release-Id: 2.5.7-20261207233620-rootless-26d2385d44e9e28dd6602c1222ebb096
+Architecture: iphoneos-arm64
+Version: 2.5.7
+Installed-Size: 13816
+Filename: debs/com.nongfu.shangquan-2.5.7-rootless.deb
+Size: 4284048
+MD5sum: 04af8aecff20a6a950e2c6b52d6ba268
+SHA1: 5b41cbfe140b205aa953ea0fa1e06c314d8a2f89
+SHA256: 889b8d6559c936a83942be1fa5139df7f290fc505bf18f857d221828175685e6
+
+Package: com.nongfu.shangquan
+Name: 农夫山泉
+Description: 农夫山泉有点甜～
+Maintainer: 老农夫
+Author: 老农夫
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nongfu.wechatavatarextension
+Replaces: com.nongfu.wechatavatarextension
+X-NFQ-App-Id: com.nongfu.shangquan
+X-NFQ-Build: 20261207233620
+X-NFQ-Channel: roothide
+X-NFQ-Device-Report: 1
+X-NFQ-Release-Id: 2.5.7-20261207233620-roothide-f1d7e03d4201f54bd23fc75c624edf11
+Architecture: iphoneos-arm64e
+Version: 2.5.7
+Installed-Size: 13816
+Filename: debs/com.nongfu.shangquan-2.5.7-roothide.deb
+Size: 4283804
+MD5sum: 292bc866523ac31245f19e19729c8f3a
+SHA1: 6568c11503a4a64ec02a34bda84aea52e9a07365
+SHA256: acde5401e05cd40156c0c3bea3b1cccc4c4af1cf8fd2f8eb3c4523fa6ef229d3
+
 Package: com.notiflyx.tweak
 Name: NotiflyX
 Description: 横屏弹幕通知
@@ -21045,6 +21162,38 @@ Size: 120224
 MD5sum: a1801b38119260dd2db2771322e232db
 SHA1: be8a9c44e2d171c87aa0c2c76b1a6c7e64894dc0
 SHA256: 7a80c47344a257382518939c337a3140c4b5fb6b326adb6efc3e7ee36123c3ba
+
+Package: com.saihgupr.remotecompanioncn
+Name: RemoteCompanion CN (Externalized)
+Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
+Depends: mobilesubstrate
+Maintainer: 777qwq
+Author: 777qwq yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 470
+Installed-Size: 1308
+Filename: debs/com.saihgupr.remotecompanioncn-470-rootless.deb
+Size: 180876
+MD5sum: c548ca2345415f822be3241b0ca494a7
+SHA1: f63694c49b0ac5f9165f06ebdb7a9ac41d0000b1
+SHA256: ab17ec2e77be7a74cbda7a7e6598a249d09fac7f3dd52c05b391295fc596a484
+
+Package: com.saihgupr.remotecompanioncn
+Name: RemoteCompanion CN (Externalized)
+Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
+Depends: mobilesubstrate
+Maintainer: 777qwq
+Author: 777qwq yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 470
+Installed-Size: 1308
+Filename: debs/com.saihgupr.remotecompanioncn-470-roothide.deb
+Size: 181280
+MD5sum: 978fe164c1dfd2c59c244844494b5dc7
+SHA1: f96fe83d065c7fe7b340442aad3409b326b59ecf
+SHA256: b49c6fd244847f2b91932f7b8b34d33f07db5d87e5e9856ee2f402b1d65112e0
 
 Package: com.sbcpu.floating
 Name: 灵动监测
@@ -34632,6 +34781,40 @@ MD5sum: eedeb6b6947ba4363fbce8f783840682
 SHA1: 
 SHA256: 1930d93cd3834971f2de244ff2feb4d632c16f68734bdae149f1e1e97727cfca
 
+Package: im.mjh.fakenotify
+Name: FakeNotify 模拟通知
+Description: 一款模拟通知插件，允许配置多个通知任务，原生通知方案，支持通知栏、锁屏页面显示。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 584
+Filename: debs/im.mjh.fakenotify-1.0.1-rootless.deb
+Size: 78224
+MD5sum: 20431a6d7f0ec95c57a421887533f4d7
+SHA1: 1f1943e6408e53260758306bc307345fa10d2e4e
+SHA256: 4f147107aeef89172ad3a1e5b24a8275380e04447026205339f3683a1aa214be
+
+Package: im.mjh.fakenotify
+Name: FakeNotify 模拟通知
+Description: 一款模拟通知插件，允许配置多个通知任务，原生通知方案，支持通知栏、锁屏页面显示。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: im.mjh.fakenotify
+Replaces: im.mjh.fakenotify
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 584
+Filename: debs/im.mjh.fakenotify-1.0.1-roothide.deb
+Size: 78676
+MD5sum: e4995bc7996a798f7e8ac37b9366f8bd
+SHA1: a097e09d1bf63bb2ff356bb38bef5729125ea8c6
+SHA256: dd6e087167cc89a6347d0e057c1023ef28de48763225b5aadb9ec270d82f052f
+
 Package: im.mjh.fakeperm
 Name: 虚拟权限 · Fake Permission
 Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度索要。
@@ -35771,6 +35954,38 @@ Size: 66880
 MD5sum: cdbad160dce670d99fb5cd1bf19ebaa6
 SHA1: 
 SHA256: 205364d244fe9f977d81a3f1ce6801bc95586f8cb933a9101f4340150f6d85ef
+
+Package: iya.banana.flashlight18
+Name: Flashlight18
+Description: iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 816
+Filename: debs/iya.banana.flashlight18-1.0.0-rootless.deb
+Size: 95236
+MD5sum: 3b2482a80ff6a3fc8846b9c2992420ae
+SHA1: 0eec19d0e75f75d0b2cbcb27baeb1c8f60f20dc1
+SHA256: b0b2bba281a4c345460cf38b95db144f1036fe43cad877db0a703a08d2ef3c84
+
+Package: iya.banana.flashlight18
+Name: Flashlight18
+Description: iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 816
+Filename: debs/iya.banana.flashlight18-1.0.0-roothide.deb
+Size: 95552
+MD5sum: 8b7e8219b70b86f6b3a5c891a2b6c439
+SHA1: 9ea9371339823cb7451f8abe991530955313e185
+SHA256: 52049bdaae57a792672c87c9a75efdd70a8d76d981b91d72cbee738efdfa4a24
 
 Package: iya.banana.hide2less
 Name: Hide2Less
@@ -37052,6 +37267,41 @@ MD5sum: aa7e363652b9c043b5f2143bcfe17302
 SHA1: d18071a56ce8eb274b55eb4eb894fb353cc00cdd
 SHA256: ab14fc7ce28458ab940d11b66b97a1d1beb385fb434e9e7fa85fda1e9950010c
 
+Package: local.amap.twotabs
+Name: 人民的高德
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Description: 人民的高德，不忘初心砥砺前行
+Maintainer: 祁厅长
+Author: 祁厅长
+Section: Tweaks
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs-1.3.1-rootless.deb
+Size: 1091796
+MD5sum: b8f0dfa0484d0b682dde3716af99ee9b
+SHA1: e5022e5e58dddf20673593f250822e70e10414fa
+SHA256: 23b17b44149a8135f2ada343e79937c0c3adaccc5ea8cf1ffe9cd3d431489b6d
+
+Package: local.amap.twotabs
+Name: 人民的高德
+Version: 1.3.1
+Architecture: iphoneos-arm64e
+Description: 人民的高德，不忘初心砥砺前行
+Maintainer: 祁厅长
+Author: 祁厅长
+Section: Tweaks
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+Depends: mobilesubstrate
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/local.amap.twotabs-1.3.1-roothide.deb
+Size: 1094016
+MD5sum: 679a1c7ce74e6b845be7dc81bcceda42
+SHA1: 45a4934f9776d570be63f4c581d15dfcbc45ba4a
+SHA256: 57070aab5f4628108f06712bcf9b54904bcb9d42c0f7496c1490dd728635fc8d
+
 Package: local.apelin.nomo
 Version: 0.0.2
 Architecture: iphoneos-arm64
@@ -37085,38 +37335,6 @@ Size: 18704
 MD5sum: fd46e15e78f58bb6ed29e49cc3b98312
 SHA1: 
 SHA256: 2596d1a0ffe44ac235346dd3c85af89e29d2001f7285ec3f945337b047863dfc
-
-Package: local.jibo.batteryicon
-Name: 季伯电池图标
-Version: 0.4.5
-Description: Adaptive outline and green fill status bar battery. Resource-only settings page. iOS 16 test build.
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64
-Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Filename: debs/local.jibo.batteryicon-0.4.5-rootless.deb
-Size: 157256
-MD5sum: 35c92aba4ab5f4b86604f5ed9b8ed0b6
-SHA1: c0c2f69cd8e16c808197a4a86bf360de41c5e3c8
-SHA256: 3e0001fd1bb5330fbe9d811bc7c8ef379800fd06e87cbbaa9a99789629cc4da2
-
-Package: local.jibo.batteryicon
-Name: 季伯电池图标
-Version: 0.4.5
-Description: Adaptive outline and green fill status bar battery. Resource-only settings page. iOS 16 test build.
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 16.0), firmware (<< 17.0), mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64e
-Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Filename: debs/local.jibo.batteryicon-0.4.5-roothide.deb
-Size: 157228
-MD5sum: af979ac3f2c05d8767c5f9d10ed72f45
-SHA1: 210ccbbd37145a146aa7113eb76943a7ed8a69dc
-SHA256: bfc6e864f5a3b6a5882f520e7ff7b9145993a9786f67b918a24bf8352364f0e0
 
 Package: local.jibo.batteryicon
 Name: 季伯电池图标
@@ -37343,6 +37561,66 @@ Size: 161984
 MD5sum: 94def7b83df4bed3d937d0a0ee058d0d
 SHA1: 48cf0d4cfde3830f8183fb572ffb853225f06152
 SHA256: f63a09a519e2e1135cdfb4f12d33393f6677739bbba639413a2f78b3135fa024
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 1.0.30
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
+ · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 满电 100% 时图标闪一次高光
+ · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Architecture: iphoneos-arm64
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/batteryicon/js.json
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.30-rootless.deb
+Size: 179820
+MD5sum: 54251012f8b65276a0caa587d44d4c74
+SHA1: a72bb849f91889b970a2291515dfaef71e1ac550
+SHA256: b76c3af070293e6c8d31f7c37987dd44e224b67cdfe3308ed3639c7e4b20e339
+
+Package: local.jibo.batteryicon
+Name: 季伯电池图标
+Version: 1.0.30
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
+ 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+ .
+ 功能一览：
+ · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
+ · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
+ · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
+ · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
+ · 显示 100% 时停止晃动，闪电保留
+ · 不充电时只显示放大一号的百分比，整颗图形完全静止
+ · 满电 100% 时图标闪一次高光
+ · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
+ .
+ 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+Architecture: iphoneos-arm64e
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/batteryicon/js.json
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.30-roothide.deb
+Size: 179700
+MD5sum: 6750f6a419d0607f472f9653f6d95a54
+SHA1: a256de6c6481997a5758adf611bdbb05edc3099b
+SHA256: cc0096d90d86e818b7b8e84e6ecf41a9fe1ac522b4eaa480c69fd7f451534dae
 
 Package: me.ikghd.pmp
 Section: Tweaks
@@ -38722,6 +39000,46 @@ MD5sum: 22804fd1899fdd0210e9de1980e5ac89
 SHA1: 
 SHA256: b009abda7c5f8e345a2e047b2b40a789bf49e9a35b83e4910d0215eedabd9ec9
 
+Package: org.coolstar.libhooker
+Name: libhooker
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Maintainer: libhooker roothide port contributors
+Author: CoolStar and contributors
+Section: Tweak Injection
+Priority: optional
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
+SileoDepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
+Architecture: iphoneos-arm64e
+Version: 1.6.9-27
+Installed-Size: 580
+Filename: debs/org.coolstar.libhooker-1.6.9-27-roothide.deb
+Size: 52972
+MD5sum: 97b257683e1a96765ed5d4395f2554f2
+SHA1: 63328e8956b1f27514b32d732d90c6114c1762fd
+SHA256: 0476117567482aaf90c98022c3bf7c074c6d5829027d3eef92d1f04945108433
+
+Package: org.coolstar.libhooker-configurator
+Name: libhooker Configurator
+Version: 1.5.1
+Architecture: iphoneos-arm64e
+Priority: optional
+Section: Tweaks
+Maintainer: RootHide addon maintainers
+Author: CoolStar
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Filename: debs/org.coolstar.libhooker-configurator-1.5.1-roothide.deb
+Size: 299080
+MD5sum: b8afa5b3949c465c30c33bac893f9f53
+SHA1: becee24ef7948115665265c678f834e964c826bb
+SHA256: 0a624d7b863e9a3c9877f80fa9cd51aa7e1890b27f5a3a6260827bde92291a49
+
 Package: org.mlgm.sileo
 Name: Sileo
 Version: 2.5.1-18
@@ -39041,12 +39359,11 @@ Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
 Architecture: iphoneos-arm64
 Version: 1.0.2
 Installed-Size: 300
-icon: https://huayuarc.github.io/icon/spoofnotify.png
 Filename: debs/spoofnotify-1.0.2-rootless.deb
-Size: 36720
-MD5sum: 2039fb5ee5b7d7baac07de9afcfeb85a
-SHA1: 
-SHA256: 09ba1ac7b20c6fb1ac708e421b767876c900406a9c792889cac639635ffd4bb5
+Size: 36664
+MD5sum: 9825f5f619ebc3cac46c6b81471735db
+SHA1: 0a2f75625a44d35ec57de4484237316934c9f989
+SHA256: 7d309a2862e88d7fd98d6cd4f872af65d9ef55a8a88075e28dd5754ca47e9f8d
 
 Package: spoofnotify
 Name: 通知权限伪装
@@ -39073,6 +39390,31 @@ Size: 36644
 MD5sum: 0df70995c192a77af1f15083a3f06127
 SHA1: 
 SHA256: bd15949bf2bdf4ccb620bc1a04d46c029100897fa7d51ca29fb984267a787887
+
+Package: spoofnotify.roothide
+Name: 通知权限伪装
+Description: 从虚拟权限插件独立出来的通知权限伪装插件
+ 使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。
+ App 正常开启通知权限时不会被拦截，通知提醒正常放行。
+ .
+ 兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。
+ .
+ 越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App
+ 即可生效，默认伪装已开启通知权限，无需配置。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Conflicts: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 300
+Filename: debs/spoofnotify.roothide-1.0.2-roothide.deb
+Size: 36632
+MD5sum: 07d15a9d1dc2d70e3edac72bca855fa1
+SHA1: 22c2ca947ce3e9ba82c8bf10842345cf1e7f0098
+SHA256: 7332f531226da1794e29240b72253cd912954b3dc372829730d0e9bb808fb10c
 
 Package: tools4cydia.flexpatch.pro
 Name: FlexPatch Pro
