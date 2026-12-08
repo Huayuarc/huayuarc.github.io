@@ -17912,46 +17912,6 @@ SHA1:
 SHA256: f9c255322d35acd60da7dd95fb94b37a5fc5d541bfbe11782b01e103952f07ae
 
 Package: com.netskao.batterycycletime
-Name: 电池周期-屏幕使用情况统计
-Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
- 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
- 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
- 插电即冻结本轮数值，拔线后重新开始统计。
-Maintainer: Huayuarc
-Author: Ntonia
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
-Architecture: iphoneos-arm64
-Version: 0.2.2-6
-Installed-Size: 404
-Filename: debs/com.netskao.batterycycletime-0.2.2-6-rootless.deb
-Size: 38520
-MD5sum: 0eecf91cd62e22fdde8f46e16a4d7fbd
-SHA1: e7ef48b9a03e8710b8865f199f23416658912932
-SHA256: 1b45e8f8b7a3c3e5f82cff5956ffc1a2b250720fb31b07c3d2407914eff39d1c
-
-Package: com.netskao.batterycycletime
-Name: 电池周期-屏幕使用情况统计
-Description: 记录上次拔掉充电器之后的亮屏时长与熄屏时长，秒级实时刷新。
- 屏幕亮/灭状态不再依赖系统通知，而是每 5 秒实测一次（背光控制器 → displayStatus → 锁屏状态），
- 设置页按 1 秒刷新并按最近采样外推，因此数字会像秒表一样连续跳动。
- 插电即冻结本轮数值，拔线后重新开始统计。
-Maintainer: Huayuarc
-Author: Ntonia
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-PreferenceLoader/battery-cycle-time/BatteryCycleTime/icon/icon-sileo.png
-Architecture: iphoneos-arm64e
-Version: 0.2.2-6
-Installed-Size: 404
-Filename: debs/com.netskao.batterycycletime-0.2.2-6-roothide.deb
-Size: 38564
-MD5sum: 60ff83e52d1c794d55a9bdab71271208
-SHA1: a83ca8da2ca766e949b3d68d4da4f087018a062b
-SHA256: de272c9c90bc2f14d7fcd19de15992e751e26377e116e403be95ce47aceec0fa
-
-Package: com.netskao.batterycycletime
 Name: 电池周期
 Description: 它只干一件事：记下你拔掉充电器以后，手机亮屏多久、息屏多久，哪个应用跑了多久、耗了多少电。
  什么时候开始：电量充满后拔线开始计时，插回充电器就冻结本轮，下次拔线重新开始。
@@ -18114,6 +18074,40 @@ Size: 207572
 MD5sum: 4a0946452326b6815822379d5995ab95
 SHA1: 6e4d7bbd38de7eb100c6b62e43ec898d9c389d8d
 SHA256: 2afddf5c69880e2daf9c92ae1422eb15b232d6d8752b7ff72617eabdf493c7bd
+
+Package: com.netskao.batterycycletime
+Name: 电池周期
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Maintainer: Huayuarc
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64
+Version: 5.01
+Installed-Size: 1460
+Filename: debs/com.netskao.batterycycletime-5.01-rootless.deb
+Size: 303932
+MD5sum: e71ccbf53cbedf554ed4a3595ba03014
+SHA1: feffac7ad6edcfa0d58f51d33fbd2c7304d10cf6
+SHA256: d83d30322f25d7ead6b78ba8d9fe1579da347cf740656f39f01aef72f04f6179
+
+Package: com.netskao.batterycycletime
+Name: 电池周期
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Maintainer: Huayuarc
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64e
+Version: 5.01+roothide
+Installed-Size: 1460
+Filename: debs/com.netskao.batterycycletime-5.01+roothide-roothide.deb
+Size: 303124
+MD5sum: 97c24f76f85ceabcd92bd817a1c8451f
+SHA1: 9325b06359854115a085a81c52ea13228803df48
+SHA256: 34dd4580aaff05cd06c9a2258a3c1a92ad3d2aa789f8ea9b875c54e66f53610f
 
 Package: com.netskao.ccbadgeclear
 Name: CCBadgeClear 清理角标
