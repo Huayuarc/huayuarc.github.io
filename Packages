@@ -31610,37 +31610,6 @@ MD5sum: 2a1fa765daeb41e67dc48af66ae9bef3
 SHA1: 
 SHA256: 771f05dd98c555d6c48402bd742a88e8bc3c003cc02235e1b1a3d07c988c675e
 
-Package: com.wkk.glasssuitex
-Name: GlassSuiteX
-Version: 1.1-0
-Architecture: iphoneos-arm64
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
-Maintainer: wkk
-Author: wkk
-Description: GlassSuiteX
-Filename: debs/com.wkk.glasssuitex-1.1-0-rootless.deb
-Size: 396544
-MD5sum: 096a1c3392447eac1fd6440a28f15a5b
-SHA1: ebd1292c4793453fdfdec6edf5a23b0c25169aa2
-SHA256: 6b9611f938a6652501f618f70b11e0386519d4e029584afad4b2171ef5f9d1ed
-
-Package: com.wkk.glasssuitex
-Name: GlassSuiteX
-Version: 1.1-0
-Architecture: iphoneos-arm64e
-Section: Tweaks
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
-Maintainer: wkk
-Author: wkk
-Description: GlassSuiteX
-Filename: debs/com.wkk.glasssuitex-1.1-0-roothide.deb
-Size: 396016
-MD5sum: b01869989183267657eddc71958b7575
-SHA1: 7ba640e9c14ce1255acb1054434732d620ecd499
-SHA256: 1c00bebbd0e42b645bb26d88b7b9c5d232076117b11f50af911f1814d489eb0f
-
 Architecture: iphoneos-arm64
 Author: wkk
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
