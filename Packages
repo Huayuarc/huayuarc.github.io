@@ -3992,6 +3992,74 @@ MD5sum: 85dfd214bba170add6775ac9b114e310
 SHA1: 
 SHA256: c200e71bae67b4ef1a4a09d5986ed28dbe1e48101cfd4b8b8e721f5b53cbaa56
 
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64
+Version: 3.0
+Installed-Size: 556
+Filename: debs/com.brkr1.tweaks.betterccvpn-3.0-rootless.deb
+Size: 212316
+MD5sum: bc5e314b917631a44f66aa2fac882a5f
+SHA1: c6493608be480b512684b8cf8f704d39ec21ef5f
+SHA256: cbabc538a6a128c1c4d06696567a97cb724431f5464e361a203bab29a87e774f
+
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.0
+Installed-Size: 556
+Filename: debs/com.brkr1.tweaks.betterccvpn-3.0-roothide.deb
+Size: 212304
+MD5sum: 2868595c0da158e0d885f9c44e8281c8
+SHA1: 91bca1fa7c8bde72b7ef2a9327d85503b035a67b
+SHA256: ce210d1adc290789fe26f1ac276fe7933eb939afb3d39d8c42245bcef0eeb9f6
+
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64
+Version: 3.6
+Installed-Size: 696
+Filename: debs/com.brkr1.tweaks.betterccvpn-3.6-rootless.deb
+Size: 214308
+MD5sum: 607e9c1a002b29b904b4bacc2459c320
+SHA1: d8f70ab8493da829f2d102b21c0825791ae25a07
+SHA256: bfa2b922bfd383cc7fadff0a7c1cc5bd31a9097bd6e73fb71a2be239ca911fb0
+
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.6
+Installed-Size: 696
+Filename: debs/com.brkr1.tweaks.betterccvpn-3.6-roothide.deb
+Size: 214084
+MD5sum: 6fee1df6811cee952a66aa37f270c653
+SHA1: fb03fbb5bb47281471a509c59bbfaf9adf4e05d6
+SHA256: f1eabc3b52d88ef4b3438386cdf4566c36217adf037542f02d36734c5a686504
+
 Package: com.bsnh.touch3ddeblur
 Name: Touch3DDeblur
 Description: 3D Touch 长按图标弹出菜单时去除背景毛玻璃模糊，仅保留轻微灰色变暗，关闭时平滑渐隐
@@ -7634,6 +7702,38 @@ Size: 5020
 MD5sum: 2a4b32f222a1de655b7a69ddc78d4d8b
 SHA1: 
 SHA256: bbf2e0a737a761266f63cc89124977505c51374f505ef0e30d1c8778f26ec94f
+
+Package: com.doimty.fiona
+Name: Fiona
+Author: doimty
+Maintainer: doimty
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Depends: firmware (>= 15.0)
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.4-4
+Installed-Size: 304
+Filename: debs/com.doimty.fiona-0.4-4-rootless.deb
+Size: 5268
+MD5sum: 0c5e8cb11145c5f3f52185cd435bc884
+SHA1: 6357e67e8b23a43c573fde67c72ae7f5e1930fb8
+SHA256: 4323ed900695c07cf0782269a082399929ce3481e7eb6f5306541eab24344cf2
+
+Package: com.doimty.fiona
+Name: Fiona
+Author: doimty
+Maintainer: doimty
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Depends: firmware (>= 15.0)
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.4-4
+Installed-Size: 304
+Filename: debs/com.doimty.fiona-0.4-4-roothide.deb
+Size: 5208
+MD5sum: 507105c66287c10769dbe2f979e99e46
+SHA1: 0bf20259b945a3afb9f0a59f93980fdc443d49a0
+SHA256: 688283ca27ed13b4975f37f2f7f16bf72d7a17e28886370ba65432ccb85b63d3
 
 Package: com.doimty.insulation
 Name: insulation
@@ -33429,44 +33529,6 @@ Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
 SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 Architecture: iphoneos-arm64
-Version: 1.4.5
-Installed-Size: 1176
-Filename: debs/com.zhuifeng.dateinfo-1.4.5-rootless.deb
-Size: 208052
-MD5sum: 52c12ceef9e1b22753c8009b55eae45b
-SHA1: 4b4908637f5601ff4dacf90b5bb1f45de9285e69
-SHA256: a3436a8d6be73c3cea3d2e9efaca5ebfd1e2254c1d9d73f4f90c53a20d68a536
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64e
-Version: 1.4.5
-Installed-Size: 1176
-Filename: debs/com.zhuifeng.dateinfo-1.4.5-roothide.deb
-Size: 208636
-MD5sum: 7e7d5ccd8cc1ca4657a0ac170cc9508c
-SHA1: 3d14096cf49b1557c8d35e727f666ba7b3f2c9a1
-SHA256: 1abcd05af0c076bdc3082a88c1a9a1646b98a9f06b92cfa92f652dca2fe068b2
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64
 Version: 1.5.0
 Installed-Size: 1324
 Filename: debs/com.zhuifeng.dateinfo-1.5.0-rootless.deb
@@ -33607,6 +33669,44 @@ Size: 283336
 MD5sum: ce1b14cb99f066c25661c6b790418292
 SHA1: 171593e56e0cbd1f747209193100e06295e17225
 SHA256: 67eed02eb8c0b46c8ece93ab08a23618203a54fdddf2ec8a4c282f235a7befb1
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64
+Version: 1.5.6
+Installed-Size: 1688
+Filename: debs/com.zhuifeng.dateinfo-1.5.6-rootless.deb
+Size: 284684
+MD5sum: 981ded926c7f4624432c1156e3866b27
+SHA1: fa996f4d59b5745c8c4d4889effe8cb9b11dd4a0
+SHA256: 6c713fcab7e2a7963b70f285cca161ba9dfb9cefae7d349a4a29d64aa7fdd8a7
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.5.6
+Installed-Size: 1688
+Filename: debs/com.zhuifeng.dateinfo-1.5.6-roothide.deb
+Size: 284564
+MD5sum: 95ffcbe2ffdacedee5a3d050e7867297
+SHA1: 406d337ef9d6cb2bf2df24a29646e6f83c184b81
+SHA256: b1daa2969de34b61e1837d93c92b2c248de917b81cd6b4a7ef2eecb8aecb0b0c
 
 Package: com.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
@@ -37515,6 +37615,41 @@ MD5sum: 679a1c7ce74e6b845be7dc81bcceda42
 SHA1: 45a4934f9776d570be63f4c581d15dfcbc45ba4a
 SHA256: 57070aab5f4628108f06712bcf9b54904bcb9d42c0f7496c1490dd728635fc8d
 
+Package: local.amap.twotabs
+Name: 人民的高德
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Description: 人民的高德，不忘初心砥砺前行
+Maintainer: 祁厅长
+Author: 祁厅长
+Section: Tweaks
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+Depends: mobilesubstrate
+Filename: debs/local.amap.twotabs-1.3.2-rootless.deb
+Size: 1092220
+MD5sum: 1698d59bbabbcbe4d68eaf54a75169b6
+SHA1: 2c993e5b65c3ebe7d67c5fcb34be776a76e04036
+SHA256: 656420503f0d12bf1a4a42d0a6e948871fca9deaab48635912852d41efff4da4
+
+Package: local.amap.twotabs
+Name: 人民的高德
+Version: 1.3.2
+Architecture: iphoneos-arm64e
+Description: 人民的高德，不忘初心砥砺前行
+Maintainer: 祁厅长
+Author: 祁厅长
+Section: Tweaks
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+Depends: mobilesubstrate
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/local.amap.twotabs-1.3.2-roothide.deb
+Size: 1092392
+MD5sum: dd721bae6b47e2c1bc803c70fee79b76
+SHA1: cb75e1d0952d8bc8ffde6f53ce56c827e5646786
+SHA256: f90c0657325c9e92fa73e1d0c021cbeaacaa5ab03eece7195ab89489af50c97b
+
 Package: local.apelin.nomo
 Version: 0.0.2
 Architecture: iphoneos-arm64
@@ -37548,62 +37683,6 @@ Size: 18704
 MD5sum: fd46e15e78f58bb6ed29e49cc3b98312
 SHA1: 
 SHA256: 2596d1a0ffe44ac235346dd3c85af89e29d2001f7285ec3f945337b047863dfc
-
-Package: local.jibo.batteryicon
-Name: 季伯电池图标
-Version: 1.0.11
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
- 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
- .
- 功能一览：
- · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
- · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
- · 显示 100% 时停止晃动，闪电保留
- · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
- · 设置页可开关注入、开关诊断横幅，并提供微信赞助码与 QQ 交流群入口
- .
- 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
-Architecture: iphoneos-arm64
-Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Filename: debs/local.jibo.batteryicon-1.0.11-rootless.deb
-Size: 159464
-MD5sum: a355ce661090507c0e54419d6ccdf927
-SHA1: e1499aec9cd599800334b1cc937a8e78c0063622
-SHA256: a2c6fbd6601edd6e32330c1e0fbaf0f4c7a4e37613a0e47b2356f679bd255aaa
-
-Package: local.jibo.batteryicon
-Name: 季伯电池图标
-Version: 1.0.11
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
- 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
- .
- 功能一览：
- · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
- · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
- · 显示 100% 时停止晃动，闪电保留
- · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
- · 设置页可开关注入、开关诊断横幅，并提供微信赞助码与 QQ 交流群入口
- .
- 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
-Architecture: iphoneos-arm64e
-Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Filename: debs/local.jibo.batteryicon-1.0.11-roothide.deb
-Size: 159452
-MD5sum: 51d625edfa9e1e842700bbf1e8aadcdf
-SHA1: ab3543286c91a0e9eb6356d7b43d2d29085e3717
-SHA256: 75814ebdcd9daeec9d3a039d215500f8f62f078190d8098bafa7b6e050f5b874
 
 Package: local.jibo.batteryicon
 Name: 季伯电池图标
@@ -37835,6 +37914,48 @@ MD5sum: 6750f6a419d0607f472f9653f6d95a54
 SHA1: a256de6c6481997a5758adf611bdbb05edc3099b
 SHA256: cc0096d90d86e818b7b8e84e6ecf41a9fe1ac522b4eaa480c69fd7f451534dae
 
+Package: local.jibo.batteryicon
+Name: 季伯状态栏
+Version: 1.0.33
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（25 款主题、单卡 / 双卡手动单选并直接控制状态栏、信号大小 0.80–1.30 缩放）。
+ WiFi 图标与蜂窝图标将在后续版本开放。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Architecture: iphoneos-arm64
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.33-rootless.deb
+Size: 453728
+MD5sum: 28be631f7efcd122a66cab406b6efd9b
+SHA1: 41a7734df568029cc1578c5b6805a100fec124e9
+SHA256: 34e16e25518b96a951bb5dc7ae9fd5913a71bed8ee32f1049300f2d1f724a92b
+
+Package: local.jibo.batteryicon
+Name: 季伯状态栏
+Version: 1.0.33
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（25 款主题、单卡 / 双卡手动单选并直接控制状态栏、信号大小 0.80–1.30 缩放）。
+ WiFi 图标与蜂窝图标将在后续版本开放。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Architecture: iphoneos-arm64e
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
+Filename: debs/local.jibo.batteryicon-1.0.33-roothide.deb
+Size: 453628
+MD5sum: 46ace1dc490168924bb0d267b0c62358
+SHA1: 4141a7070c051e74b627aa0789c86d39b180e5c2
+SHA256: 54a5c684083cc13da88720319d348489a01381cd75b3f9d245272d774a7bca59
+
 Package: local.minis.ios27flashlight
 Name: iOS 27 手电筒
 Version: 1.2.0
@@ -37866,6 +37987,37 @@ Size: 1799504
 MD5sum: be731ad7054078fac09a8ffff3ed80d7
 SHA1: b4a9e776f7b8ed8089c82eecc35196d354df6c0d
 SHA256: 2f41861f087e755f4a1e6a4ba91095775d78fdfb10aaf4e8b0ba3f3a8e76aba9
+
+Architecture: iphoneos-arm64
+Author: local
+Depends: firmware (>= 16.0), preferenceloader, mobilesubstrate, com.opa334.altlist (>= 1.0.4), iya.banana.hide2less.compat (>= 0.1.0)
+Description: 一键启用或禁用注入插件，可保存禁用偏好并一键恢复全部插件；长按应用图标可本次无插件启动；支持按应用配置插件注入（直写 Choicy 配置，路径对齐 roothide jbroot）。应用列表外链系统 AltList.framework 原生渲染，已生效配置的应用自动置顶，取消配置后自动回到普通排序；首页与偏好禁用清单搜索框与应用程序列表同式（导航栏胶囊搜索栏）；重置设置可清空按应用配置并恢复全部插件启用。
+Installed-Size: 288
+Maintainer: local
+Name: 插件管理
+Package: local.tweakmanager
+Section: Tweaks
+Version: 1.0.48
+Filename: debs/local.tweakmanager-1.0.48-rootless.deb
+Size: 51828
+MD5sum: c28274ffb258db4a4c7ff84bb01937b1
+SHA1: a6bd0c6778fa391611f35c473ad495371f83f5a1
+SHA256: 74eada05206cc67fc8b3df2689f17a2b5038aaba4b31660a86f5b00209ee0957
+
+Package: local.tweakmanager
+Name: 插件管理
+Version: 1.0.48
+Architecture: iphoneos-arm64e
+Description: 一键启用或禁用注入插件，可保存禁用偏好并一键恢复全部插件；长按应用图标可本次无插件启动；支持按应用配置插件注入（直写 Choicy 配置，路径对齐 roothide jbroot）。应用列表外链系统 AltList.framework 原生渲染，已生效配置的应用自动置顶，取消配置后自动回到普通排序；首页与偏好禁用清单搜索框与应用程序列表同式（导航栏胶囊搜索栏）；重置设置可清空按应用配置并恢复全部插件启用。
+Section: Tweaks
+Depends: firmware (>= 16.0), preferenceloader, mobilesubstrate, com.opa334.altlist (>= 1.0.4)
+Maintainer: local
+Author: local
+Filename: debs/local.tweakmanager-1.0.48-roothide.deb
+Size: 51188
+MD5sum: 8676a3afc8bb463c4030961ef9d5af38
+SHA1: a04956b589167158300ec19961c7fcbdd203687c
+SHA256: 7eba232df4819559ec228111c74f8659a3cac6217fecfb9e5c951534fa44bff0
 
 Package: me.ikghd.pmp
 Section: Tweaks
@@ -39324,6 +39476,24 @@ Size: 299716
 MD5sum: 6d501afe4ba80866a62ffffb9ae47f50
 SHA1: f3376f679c55367984204004d0778df0d0003954
 SHA256: f853210f71c307f35c0dfb0985df589b90156b17c85205f079bebad338f8436b
+
+Package: org.coolstar.libhooker-configurator
+Name: libhooker Configurator
+Version: 1.5.9.3
+Architecture: iphoneos-arm64e
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Filename: debs/org.coolstar.libhooker-configurator-1.5.9.3-roothide.deb
+Size: 435872
+MD5sum: 1ff4303c964680d2898e07ec33bae5da
+SHA1: e9dd90c611ac2ca5f6b569a3bf811f1f99c2455a
+SHA256: 794e6bdb26433e888e43a20b75b203acb1a41704d751ff8f9e1b22e745a104c4
 
 Package: org.mlgm.sileo
 Name: Sileo
