@@ -5753,6 +5753,38 @@ MD5sum: 50ce53c04d55f40477ed8dbc21f61977
 SHA1: 7422ff6702ef877b5579df84a5d4e8bd9fafe654
 SHA256: b034eefd709d91a060f02f00fd4b1c7c7695d9b5a5576cdd4e1a07bf95305a8b
 
+Package: com.crctdd.detent
+Name: Detent
+Description: 控制中心增加铃声模块、参数百分比、震动；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Installed-Size: 468
+Filename: debs/com.crctdd.detent-0.0.1-rootless.deb
+Size: 53484
+MD5sum: d72119d50fafd0b571acf699f113eee4
+SHA1: f8baba1bd545aa6dcd56ce0786ff668fc4ea69f5
+SHA256: 067433c8bfeecc92646fd637d9ae1cafb3a9ad6b918bc33a22990901f37547ea
+
+Package: com.crctdd.detent
+Name: Detent
+Description: 控制中心增加铃声模块、参数百分比、震动；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 468
+Filename: debs/com.crctdd.detent-0.0.1-roothide.deb
+Size: 53528
+MD5sum: eab1aba51c296f0899423c5e37e1b41b
+SHA1: 768f8297655fdb1aa22eeae717aa10b1ae6efd2b
+SHA256: efc91392f28d4d2bf82407067b3549b947ed1857e13aca1cd74f593167068fa4
+
 Package: com.crctdd.disablecallpop
 Name: Disable CallPoP
 Description: 禁用闪信弹窗通知；无设置项。(支持iOS 15-17)
@@ -5960,6 +5992,38 @@ Size: 56964
 MD5sum: 4777570a75baac87d5af0bba450bf749
 SHA1: 89236bd17f584a9d5992f659d3be873382d94b45
 SHA256: 5cbbd29b1cfc7257c84e8c238838732bcbcff9cfad7261c865cb551f1b153788
+
+Package: com.crctdd.invisinotif
+Name: Invisinotif
+Description: 半透明通知；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Installed-Size: 168
+Filename: debs/com.crctdd.invisinotif-0.0.1-rootless.deb
+Size: 4356
+MD5sum: b60196f7f0d1cc35f643952f481912be
+SHA1: ed44b05938f996b73c6a39525ee02d7bfef78d7a
+SHA256: a7cfa3f3ce1156e020c68a3314171987c7ee290eb8f39259bf27fdaf874112b0
+
+Package: com.crctdd.invisinotif
+Name: Invisinotif
+Description: 半透明通知；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: debs/com.crctdd.invisinotif-0.0.1-roothide.deb
+Size: 4276
+MD5sum: 1800c90dbada6a6634470031e3cf174c
+SHA1: 038c02d915d6a0e1c99845b579096d0a85c0e17d
+SHA256: b8d78a930059cf5c7074b137c41e79926c9bd75fd133e21ec20ba6280900d645
 
 Package: com.crctdd.ios27animation
 Name: iOS27 Animation
@@ -14862,68 +14926,6 @@ SHA1: 24899ea318d098b38d092aed990ac0e0f292b76b
 SHA256: fd8b10f4340504e5a2ba8c382792e93056007b3e2f3f5fbe04bd1b05fed7c854
 
 Package: com.mg.pavo
-Version: 1.0.5
-Architecture: iphoneos-arm64
-Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
- Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
- .
- - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
- - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
- - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
- - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
- - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
- - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
- - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
- - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
- .
- 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
-Name: Pavo
-Icon: https://wwg151.github.io/images/pavo.png
-SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
-Author: M哥
-Maintainer: M哥
-Section: Tweaks
-Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
-Suggests: com.opa334.ccsupport
-Installed-Size: 4235
-Filename: debs/com.mg.pavo-1.0.5-rootless.deb
-Size: 1657600
-MD5sum: 5f0a4350c500f715ba438e6e1c38983e
-SHA1: 03dcfbb91b2415e483b4ee0d75d9494a057dac86
-SHA256: 3fc08db824463c6e62625c3da6076eeefecbd29055b2a7028be5d4c43836644e
-
-Package: com.mg.pavo
-Version: 1.0.5
-Architecture: iphoneos-arm64e
-Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
- Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
- .
- - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
- - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
- - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
- - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
- - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
- - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
- - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
- - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
- .
- 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
-Name: Pavo
-Icon: https://wwg151.github.io/images/pavo.png
-SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
-Author: M哥
-Maintainer: M哥
-Section: Tweaks
-Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
-Suggests: com.opa334.ccsupport
-Installed-Size: 4250
-Filename: debs/com.mg.pavo-1.0.5-roothide.deb
-Size: 1663172
-MD5sum: ce18808deeff7c18dc7919d24a763729
-SHA1: a0a1c553decafe2443598da04d4a004f8f352648
-SHA256: d8084306d9fa52634f5482714d9e7d5dee82279f5ed9540bcb98ab57b389fdcd
-
-Package: com.mg.pavo
 Version: 1.0.6
 Architecture: iphoneos-arm64
 Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
@@ -15174,6 +15176,70 @@ Size: 1739208
 MD5sum: c197f96ec0a9cc2c27c599cb0395e97b
 SHA1: 9250dcf9ef95eaef9ade74d956febb33e1e984cf
 SHA256: 18705dae9796fbe59cd73b08a8ce50996c7c173932ed9550e24d0727bdf833ac
+
+Package: com.mg.pavo
+Version: 1.2.3
+Architecture: iphoneos-arm64
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持一键清理，可保留来源应用并在清理后返回，也可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4686
+Filename: debs/com.mg.pavo-1.2.3-rootless.deb
+Size: 1776388
+MD5sum: 8a8605cc275d83a5f518d69bd8cc5a9f
+SHA1: c8c244c16e81b999941a701d99ea29274d1f30a6
+SHA256: cb9011e56eb1a8d557374f4d5c1b068dbaa1cef13029ba324bde876ee691edc2
+
+Package: com.mg.pavo
+Version: 1.2.3
+Architecture: iphoneos-arm64e
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持一键清理，可保留来源应用并在清理后返回，也可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4685
+Filename: debs/com.mg.pavo-1.2.3-roothide.deb
+Size: 1780960
+MD5sum: 17a90f1755188034047b3d5fd35c29f4
+SHA1: d0f6942b20075e306f8df7d7f0e417a8663eabc1
+SHA256: dc1742fd222317f16eada9118bdd5f0b27462ff7c01ee2db93be457c7ede62a4
 
 Package: com.miguelaka95.bettercc
 Name: BetterCC
@@ -30483,6 +30549,42 @@ MD5sum: 016084868f78247d71a090c93f74a591
 SHA1: 0a1b91cc6722946f6fad9e1845331c87931666eb
 SHA256: 86e9e6358bf6f186f008eb176a4d5ed2c1fda6c1f52a8131efd1bd7651c3c5c7
 
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64
+Version: 0.9.17
+Installed-Size: 3072
+Filename: debs/com.tsangbaby.galaxy-0.9.17-rootless.deb
+Size: 742360
+MD5sum: e5674bae12d3be11f3b5bba3fa163157
+SHA1: 1b729ff1b0c8ff7a32a5ac06e99208a9d42ffc6e
+SHA256: a838200ef90332f067e1f09260805888d6974b67ef17b9615918688c647c389a
+
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64e
+Version: 0.9.17
+Installed-Size: 3072
+Filename: debs/com.tsangbaby.galaxy-0.9.17-roothide.deb
+Size: 743180
+MD5sum: 617a6ea30af5c752fcce55dd37ba6eca
+SHA1: ab8cca2ada6c3dd1389ad457ae7dc9c157694f38
+SHA256: 515321e2b79ec2037179e84e7865260fffcc9ac903bf0cb176b66893d292959e
+
 Package: com.tsangbaby.kayoko
 Name: Kayoko
 Description: Kayoko 剪切板，Tsangbaby 基于 mlgm 版进行二次修改
@@ -32260,6 +32362,38 @@ MD5sum: a7fa6f421f6db0dbc4092c6bbcf4d641
 SHA1: 7ce459e40bd9fb40ae1cf2154362df88ee2f1869
 SHA256: 29852cfabc13dfb827420f6a1707eee91cfbf7299aad069d587f70411cfd7c67
 
+Package: com.xx.supervolume
+Name: 多路音频控制
+Version: 0.1.12
+Architecture: iphoneos-arm64
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Author: xx
+Maintainer: xx
+Section: Tweaks
+Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume-0.1.12-rootless.deb
+Size: 83112
+MD5sum: 774bd69749ba529b25e5a390d96ffd72
+SHA1: aa0c83ec965f9b535f72ffa76ff9cc8834db0bd5
+SHA256: 6712e982e0ea5d87160be1edd3129cab3d8c3d7b91d77f9a2eccd337a13ea29d
+
+Package: com.xx.supervolume
+Name: 多路音频控制
+Version: 0.1.12
+Architecture: iphoneos-arm64e
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Author: xx
+Maintainer: xx
+Section: Tweaks
+Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume-0.1.12-roothide.deb
+Size: 106080
+MD5sum: 895e6cc9b49b079316dea65c9ee2b521
+SHA1: 2ddb99d94a1cbdbcd09e0f0c3e6dbab66fd1ba98
+SHA256: 65df2e9857e32c548fca901b9ae55abe384f912751cb1b2c50840242e53646f8
+
 Package: com.xybp888.callassist16.dopamine
 Name: 电话助手iOS16
 Version: 3.1.1
@@ -32488,6 +32622,38 @@ Size: 4776
 MD5sum: fa0ecc7bb2e38759b59b641c2717377c
 SHA1: 
 SHA256: ea505ec3443953422aaf4f927a3a517521764c7e1b7c803e0059adf27375e538
+
+Package: com.yechen.ccplayer
+Section: Tweaks
+Installed-Size: 2048
+Maintainer: 夜辰
+Architecture: iphoneos-arm64
+Version: 1.7.599
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
+Name: cc播放器
+Author: 夜辰
+Filename: debs/com.yechen.ccplayer-1.7.599-rootless.deb
+Size: 4307412
+MD5sum: f4fd33377b0ed3aa934374a83a2ddf4a
+SHA1: 2b4733b90f313e113dabf75e770ee9654504453b
+SHA256: 93bd7faa3dc4cf399d26ed17462a4e8e53fc2989fe421737ee669eb17686d5e7
+
+Package: com.yechen.ccplayer
+Section: Tweaks
+Installed-Size: 2048
+Maintainer: 夜辰
+Architecture: iphoneos-arm64e
+Version: 1.7.599
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
+Name: cc播放器
+Author: 夜辰
+Filename: debs/com.yechen.ccplayer-1.7.599-roothide.deb
+Size: 4324232
+MD5sum: 47acd9083ea9ff39035b31226189e0ac
+SHA1: 265a32e70c653cacd1b4ccd9086efe8947e170e8
+SHA256: 8046ddcc02f378a69c4a91462c8bb6a0ff506419d4633613a3867b7c0e435015
 
 Package: com.ylr.wchook
 Name: 悬浮按钮分屏
@@ -37669,6 +37835,38 @@ MD5sum: 6750f6a419d0607f472f9653f6d95a54
 SHA1: a256de6c6481997a5758adf611bdbb05edc3099b
 SHA256: cc0096d90d86e818b7b8e84e6ecf41a9fe1ac522b4eaa480c69fd7f451534dae
 
+Package: local.minis.ios27flashlight
+Name: iOS 27 手电筒
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Description: Native flashlight settings refresh for rootless; iOS 16-17. Beam hardware requires iPhone 14/15 Pro series. This updated package has not been device-tested.
+Maintainer: Local Developer
+Author: wkk (original implementation); local compatibility work
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Conflicts: com.wkk.glasssuitex
+Filename: debs/local.minis.ios27flashlight-1.2.0-rootless.deb
+Size: 1803464
+MD5sum: b123548edc3ef431364db47a32f95213
+SHA1: 7c6b86e8c26adda4c4264e97f3af927370d7c216
+SHA256: 9f6a4dd88e4f265055f8c0c920ac9ac9878464cabbbf46dc96ecece19d888e81
+
+Package: local.minis.ios27flashlight
+Name: iOS 27 手电筒
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Description: Native flashlight settings refresh for roothide; iOS 16-17. Beam hardware requires iPhone 14/15 Pro series. This updated package has not been device-tested.
+Maintainer: Local Developer
+Author: wkk (original implementation); local compatibility work
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Conflicts: com.wkk.glasssuitex
+Filename: debs/local.minis.ios27flashlight-1.2.0-roothide.deb
+Size: 1799504
+MD5sum: be731ad7054078fac09a8ffff3ed80d7
+SHA1: b4a9e776f7b8ed8089c82eecc35196d354df6c0d
+SHA256: 2f41861f087e755f4a1e6a4ba91095775d78fdfb10aaf4e8b0ba3f3a8e76aba9
+
 Package: me.ikghd.pmp
 Section: Tweaks
 Installed-Size: 792
@@ -39069,6 +39267,28 @@ MD5sum: 97b257683e1a96765ed5d4395f2554f2
 SHA1: 63328e8956b1f27514b32d732d90c6114c1762fd
 SHA256: 0476117567482aaf90c98022c3bf7c074c6d5829027d3eef92d1f04945108433
 
+Package: org.coolstar.libhooker
+Name: libhooker
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Maintainer: Doimty
+Author: CoolStar (libhooker), Doimty (roothide port)
+Section: Tweak Injection
+Priority: optional
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+Architecture: iphoneos-arm64e
+Version: 1.6.9-35
+Installed-Size: 648
+Filename: debs/org.coolstar.libhooker-1.6.9-35-roothide.deb
+Size: 54660
+MD5sum: 574e15a1c06261eee61fedb843a9431a
+SHA1: 0976e108d3b37f27c7bb5f399c3d891739123ce4
+SHA256: 475c56528c395bc5f9d9c1280774591044518680c28c71537294b01259f4d9ce
+
 Package: org.coolstar.libhooker-configurator
 Name: libhooker Configurator
 Version: 1.5.1
@@ -39086,6 +39306,24 @@ Size: 299080
 MD5sum: b8afa5b3949c465c30c33bac893f9f53
 SHA1: becee24ef7948115665265c678f834e964c826bb
 SHA256: 0a624d7b863e9a3c9877f80fa9cd51aa7e1890b27f5a3a6260827bde92291a49
+
+Package: org.coolstar.libhooker-configurator
+Name: libhooker Configurator
+Version: 1.5.2
+Architecture: iphoneos-arm64e
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Filename: debs/org.coolstar.libhooker-configurator-1.5.2-roothide.deb
+Size: 299716
+MD5sum: 6d501afe4ba80866a62ffffb9ae47f50
+SHA1: f3376f679c55367984204004d0778df0d0003954
+SHA256: f853210f71c307f35c0dfb0985df589b90156b17c85205f079bebad338f8436b
 
 Package: org.mlgm.sileo
 Name: Sileo
