@@ -5687,6 +5687,24 @@ MD5sum: 8ac418973969e9748b6a043b05e25276
 SHA1: 
 SHA256: 430112b289a3f08d85a2c5ce94dbbde43a7bcf866e49e5954e0798af40b48252
 
+Package: com.crctdd.choicy-whitelist
+Name: Choicy-Whitelist
+Depends: mobilesubstrate, com.opa334.altlist (>= 1.0.4), preferenceloader
+Conflicts: com.opa334.choicy, com.crctdd.choicy-patch
+Replaces: com.opa334.choicy, com.crctdd.choicy-patch
+Description: Choicy白名单 (支持iOS 15-17 roothide)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.5.4-13
+Installed-Size: 1388
+Filename: debs/com.crctdd.choicy-whitelist-1.5.4-13-roothide.deb
+Size: 221776
+MD5sum: 24a2f792ed574e4d5834c5ae4a361ab8
+SHA1: 34e91cac88abe4fc322f33407f8b8aadbdab8d72
+SHA256: ee8aa5248a10fb8845eee91cba2185e8fd1008088578b3c5a27805ce1a49c105
+
 Package: com.crctdd.compass-hook
 Name: compass-hook
 Description: 让系统指南针重新显示经纬度和海拔，并增加精度、气压、磁偏角、日出日落等信息。(支持iOS 15-17)
@@ -6698,10 +6716,10 @@ Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 300
 Filename: debs/com.crctdd.tailscale-zh-0.0.1-rootless.deb
-Size: 34516
-MD5sum: b56faad3a39225555f9e70d3bd63fc53
-SHA1: eb19d5ba6f397d4fa14ac7350a840f958a97a484
-SHA256: 327c27b109c618f98db108aec723caf9b7c7fb3ace5115c28e1718ca675622ac
+Size: 34504
+MD5sum: b6de5762f59c687701738955c01f359f
+SHA1: d9236b8362a18f804018cbde4ef0b906ba3d5a92
+SHA256: 27be7dbe9b6b7170b16bd5b99e034ec049ef4a6f32924c3cfe07fef95b18565c
 
 Package: com.crctdd.tailscale-zh
 Name: Tailscale-zh
@@ -6714,10 +6732,10 @@ Architecture: iphoneos-arm64e
 Version: 0.0.1
 Installed-Size: 300
 Filename: debs/com.crctdd.tailscale-zh-0.0.1-roothide.deb
-Size: 34476
-MD5sum: 509e55c5bc99105c11a2941c2ffb30ee
-SHA1: 862d8fa3cd6ddd940ce4658670a28896ed9a0cf6
-SHA256: e9f2bd47356acb6be4ea57b9f824a0c4820c2458183435aa8a0b90810e80c88a
+Size: 34520
+MD5sum: 9e134202f45bd92969805979f3099bc9
+SHA1: c032825811f57fac2d2e385759c3b640a36ee831
+SHA256: f86e63cc2b331d8427d50eebd8c8f5d68386f9df00e77639a54929fc103bca45
 
 Package: com.crctdd.taplink
 Name: TapLink
@@ -10880,6 +10898,36 @@ Size: 5708
 MD5sum: b4b9dd0b42568db29873c08b4fbb0f0b
 SHA1: 
 SHA256: a48a42344ab9977897dc8ef3a34b90a6e1f7ee50ad751d974d2d7dff7464062e
+
+Package: com.huayuarc.airplanelowpower
+Name: 飞行模式低电量
+Version: 0.1.1
+Architecture: iphoneos-arm64
+Description: 开启飞行模式时自动打开低电量模式。
+Maintainer: Huayuarc
+Author: Huayuarc
+Section: Tweaks
+Depends: mobilesubstrate
+Filename: debs/com.huayuarc.airplanelowpower-0.1.1-rootless.deb
+Size: 10744
+MD5sum: acda0a598833aa4efd35a2c54aa3db6d
+SHA1: 65eb73b85fcfc57503bb17a829cdd0aec4107e44
+SHA256: 67609431b1b8573b186f8336c25cf49947ac2ef4f11e8845cc14859b1afe07e6
+
+Package: com.huayuarc.airplanelowpower
+Name: 飞行模式低电量
+Version: 0.1.1
+Architecture: iphoneos-arm64e
+Description: 开启飞行模式时自动打开低电量模式。
+Maintainer: Huayuarc
+Author: Huayuarc
+Section: Tweaks
+Depends: mobilesubstrate
+Filename: debs/com.huayuarc.airplanelowpower-0.1.1-roothide.deb
+Size: 8352
+MD5sum: 770dae18d6fb43e81961cbb42a037d87
+SHA1: 7ed34052e8975226cf092203e252a1d2c0bc55f4
+SHA256: 35988687ee68343f5703f58255393543e0cf4dea42745e673a3b257dd9ae1587
 
 Package: com.huayuarc.bdtbnoads
 Architecture: iphoneos-arm64
@@ -33412,10 +33460,10 @@ Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
 Installed-Size: 6766
 Filename: debs/com.zengniu.splitview-5.4.8-rootless.deb
-Size: 1500632
-MD5sum: e029a7cc613224c80542c216b191f878
-SHA1: 4a00cd225a216824cc03e1352c5736a1a4355680
-SHA256: 80223fed549dbd82181da67a83f08b56be599b1f97040796099244b611949f85
+Size: 1506092
+MD5sum: 9f9cabd2f0d6f36af6888bfb0c6c6e5e
+SHA1: dfbd4c3d7bd9e3234966d649e9d82a084171099d
+SHA256: a5bc4d1eab69984438534a561c0e62f807e3cba778c6c0f7ba8f8ee999e44d1f
 
 Package: com.zengniu.splitview
 Version: 5.4.8
@@ -33429,10 +33477,10 @@ Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
 Installed-Size: 3437
 Filename: debs/com.zengniu.splitview-5.4.8-roothide.deb
-Size: 965024
-MD5sum: 203a14533bc13d3524ff63df4e180544
-SHA1: 2d1b7004ff4d88a5c6418ed52813dde1b47c7623
-SHA256: 8509ee15b45f44f8a1fcf1aa746ff2a76993506c12d5915c3e957852decdcb45
+Size: 964820
+MD5sum: e4dec092db4113257ac4191be0968ada
+SHA1: 75f9c3d08704a6d115ceecba21f7d31aabec79c2
+SHA256: 7f1981b2f3565b3c628662f212349b214af3a7bd1fe91fdc3bd657b057dd6f96
 
 Package: com.zengniu.splitview.compat
 Name: 曾牛分屏 iOS 15 专用版
@@ -33524,10 +33572,10 @@ Version: 5.4.8
 Architecture: iphoneos-arm64
 Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
 Filename: debs/com.zengniu.splitview.compat-5.4.8-rootless.deb
-Size: 1784352
-MD5sum: 3e193b67528826eba5fa4462723ab6eb
-SHA1: 790219349f4e2ca218cf8c74c04e14c0b0744cca
-SHA256: 1eab930066e87ff4edb3bf0beeaee51cead2f642be23f79293f84a15a18a54cc
+Size: 1782980
+MD5sum: 23f3d14fa19a77e0a0e7d567b319f180
+SHA1: 68ff08e9b6dc586c96984b33907dd3891edd511b
+SHA256: 7df50dc829b06621a3128c3a17e0ef1b95085bba49cc1f5b0d5bd025b52f340d
 
 Package: com.zengniu.splitview.compat
 Name: 曾牛分屏 iOS 15 专用版
@@ -33543,10 +33591,10 @@ Version: 5.4.8
 Architecture: iphoneos-arm64e
 Depends: firmware (>= 15.1), mobilesubstrate, preferenceloader
 Filename: debs/com.zengniu.splitview.compat-5.4.8-roothide.deb
-Size: 1785028
-MD5sum: 201736cc62e38216ddf87b413376e0df
-SHA1: 39e2f8000addada5db57982a76365a88c211b0e1
-SHA256: 0e7f2f699b4f1c731fee1246fea189eaef6a7dc64fe96d13669c7436fb5e598c
+Size: 1788532
+MD5sum: 0ccd197c789253fc8da7b09106ba798d
+SHA1: f05457ac489bfea362c6a1d53f9329d9d4d0c781
+SHA256: 3327790192a61e78edd7768e82090be3c86ee85b9c3bf0c7fc4fe4456ae46c2b
 
 Package: com.zengniu.splitview.compat
 Name: 曾牛分屏 iOS 15 专用版
@@ -40919,6 +40967,54 @@ Size: 5016296
 MD5sum: 20deb39ceac6a6a4b4e19fa3e1e0a6df
 SHA1: 
 SHA256: 975c56e310731af18d2175f1a464447e0ed1457db4586dd1a6e2f86a638503ee
+
+Package: wiki.qaq.ighostvt
+Name: iGhostVT
+Version: 1.6.43-459
+Architecture: iphoneos-arm64
+Description: Ghostty-powered terminal for iOS
+ A real terminal on your device, drawn by the same engine as Ghostty on the
+ desktop. Your shell keeps running in the background, so a build you started
+ is still going when you switch apps and still there when you come back.
+ Runs on iPhone and iPad.
+Icon: https://owngoal-dev.github.io/iGhostVT/icon.png
+Depiction: https://owngoal-dev.github.io/iGhostVT/
+SileoDepiction: https://owngoal-dev.github.io/iGhostVT/depiction.json
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Section: Utilities
+Priority: optional
+Depends: firmware (>= 15.0), uikittools, launchctl, shell-cmds
+Installed-Size: 17464
+Filename: debs/wiki.qaq.ighostvt-1.6.43-459-rootless.deb
+Size: 5170956
+MD5sum: d7db5165ec86cdd936903bf09ea5f59d
+SHA1: 61180c95161ebae5c82537d92910951afa7c9888
+SHA256: e6f47e9635e4566995f034da6a1f5d8585317002f76a059bf42337f2ee28b58d
+
+Package: wiki.qaq.ighostvt
+Name: iGhostVT
+Version: 1.6.43-459
+Architecture: iphoneos-arm64e
+Description: Ghostty-powered terminal for iOS
+ A real terminal on your device, drawn by the same engine as Ghostty on the
+ desktop. Your shell keeps running in the background, so a build you started
+ is still going when you switch apps and still there when you come back.
+ Runs on iPhone and iPad.
+Icon: https://owngoal-dev.github.io/iGhostVT/icon.png
+Depiction: https://owngoal-dev.github.io/iGhostVT/
+SileoDepiction: https://owngoal-dev.github.io/iGhostVT/depiction.json
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Section: Utilities
+Priority: optional
+Depends: firmware (>= 15.0), uikittools, launchctl, shell-cmds
+Installed-Size: 17464
+Filename: debs/wiki.qaq.ighostvt-1.6.43-459-roothide.deb
+Size: 5171200
+MD5sum: 595c148e5ab91acce4884e31cb69d94d
+SHA1: 8905c4cfb9e12e02026f955d40d13d4c86dbef22
+SHA256: 137f2a81dc54ee5f2b4024c12636b0f1cc9703c36217ac724e06e81f7bd53a61
 
 Package: wiki.qaq.inspector
 Name: Inspector
