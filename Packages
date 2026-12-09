@@ -6687,6 +6687,38 @@ MD5sum: 33cb4129b9ed2504000ce10eb237bbe5
 SHA1: 
 SHA256: 33590030a353510a54bba4eb406ea52cac55a73a327d56fe821435d8290f7172
 
+Package: com.crctdd.tailscale-zh
+Name: Tailscale-zh
+Description: Tailscale简体中文补丁
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Installed-Size: 300
+Filename: debs/com.crctdd.tailscale-zh-0.0.1-rootless.deb
+Size: 34516
+MD5sum: b56faad3a39225555f9e70d3bd63fc53
+SHA1: eb19d5ba6f397d4fa14ac7350a840f958a97a484
+SHA256: 327c27b109c618f98db108aec723caf9b7c7fb3ace5115c28e1718ca675622ac
+
+Package: com.crctdd.tailscale-zh
+Name: Tailscale-zh
+Description: Tailscale简体中文补丁
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 300
+Filename: debs/com.crctdd.tailscale-zh-0.0.1-roothide.deb
+Size: 34476
+MD5sum: 509e55c5bc99105c11a2941c2ffb30ee
+SHA1: 862d8fa3cd6ddd940ce4658670a28896ed9a0cf6
+SHA256: e9f2bd47356acb6be4ea57b9f824a0c4820c2458183435aa8a0b90810e80c88a
+
 Package: com.crctdd.taplink
 Name: TapLink
 Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
@@ -7810,6 +7842,44 @@ Size: 104048
 MD5sum: cc5063cedf0442b16eaf6ff084a2f47c
 SHA1: b81160ae5eab30b60fd7eecb78c740f35ac9e763
 SHA256: 9ea72bf4b86ae3e994b75f2a136c4731c7ff07045fa68b4e67c0bd4d5f553179
+
+Package: com.doimty.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64
+Version: 0.1.43.6
+Installed-Size: 936
+Filename: debs/com.doimty.insulation-0.1.43.6-rootless.deb
+Size: 107232
+MD5sum: 71973511cabceaa334ffc26255f9f185
+SHA1: 79e39de15540773fa588edfa76c7cbe0cc6b5db8
+SHA256: e10c75c446319373f6529853ebabc8048367126f30144541828ec0dfae608b13
+
+Package: com.doimty.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.43.6
+Installed-Size: 916
+Filename: debs/com.doimty.insulation-0.1.43.6-roothide.deb
+Size: 104744
+MD5sum: 5da7f2b903f58b46e96a55ced61b6daa
+SHA1: 2cf084b60ea18ce9b74a8b486058867a9af2989b
+SHA256: 2059c521e179b0a9732d9f1cd553b52f2bec5b155f11534060c9b96b2a91bad2
 
 Package: com.doimty.nrmanager
 Name: NR Manager
@@ -12468,6 +12538,42 @@ Size: 22380
 MD5sum: 9daa267420ebc79611da7869ecc70d09
 SHA1: 
 SHA256: 6b84c25ef1d250458c2017e3c57632417385e0204786f9fc05f1da73bd2cf6eb
+
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: 自动或手动调整 swap 与冻结策略，并恢复App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 1048
+Filename: debs/com.iyaway.swapmem-1.1.0-rootless.deb
+Size: 163072
+MD5sum: e047ba8cd03fab37ed6de094de8f2fe6
+SHA1: e74089d025cfb8de4b9662268731d7e10b265ded
+SHA256: 9809fb1760038b2e45c1b728160bee7c2e086a72c2cba4dd0d4b4fa1b5550b2f
+
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: 自动或手动调整 swap 与冻结策略，并恢复App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 1048
+Filename: debs/com.iyaway.swapmem-1.1.0-roothide.deb
+Size: 163192
+MD5sum: dcb6068f9b5e392e6a47496594714b98
+SHA1: f10fe0cef294a84daba2cf99435e61641b3be2af
+SHA256: 2022bb9e1414d58064e33f870b8c340ec0cc3b593fc650fe72bfbbf2d5c0418a
 
 Package: com.jaysuen.artmotion
 Name: ArtMotion
@@ -39441,6 +39547,28 @@ MD5sum: 574e15a1c06261eee61fedb843a9431a
 SHA1: 0976e108d3b37f27c7bb5f399c3d891739123ce4
 SHA256: 475c56528c395bc5f9d9c1280774591044518680c28c71537294b01259f4d9ce
 
+Package: org.coolstar.libhooker
+Name: libhooker
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Maintainer: Doimty
+Author: CoolStar (libhooker), Doimty (roothide port)
+Section: Tweak Injection
+Priority: optional
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+Architecture: iphoneos-arm64e
+Version: 1.6.9-36
+Installed-Size: 648
+Filename: debs/org.coolstar.libhooker-1.6.9-36-roothide.deb
+Size: 54920
+MD5sum: ffdf8a7fe3cabc236bcbb3487f97e4b9
+SHA1: e05d407b71bcb6c0153599e1c7d1d45d65b0d414
+SHA256: 12ea0ccb9f6f7ef5c35b6ae3a83341d99680e9c98134d1712bb88cad275c7138
+
 Package: org.coolstar.libhooker-configurator
 Name: libhooker Configurator
 Version: 1.5.1
@@ -39494,6 +39622,24 @@ Size: 435872
 MD5sum: 1ff4303c964680d2898e07ec33bae5da
 SHA1: e9dd90c611ac2ca5f6b569a3bf811f1f99c2455a
 SHA256: 794e6bdb26433e888e43a20b75b203acb1a41704d751ff8f9e1b22e745a104c4
+
+Package: org.coolstar.libhooker-configurator
+Name: libhooker Configurator
+Version: 1.6.0
+Architecture: iphoneos-arm64e
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Filename: debs/org.coolstar.libhooker-configurator-1.6.0-roothide.deb
+Size: 548712
+MD5sum: 02e2ab8d7500873b6c09000d68a6d0c6
+SHA1: 29b26fbe46505621a685ce7aaaac8b2314e80942
+SHA256: 6c29ed29e8798f92c2721530bf589a053874bb55c48cfe95793a03c4ed1f414e
 
 Package: org.mlgm.sileo
 Name: Sileo
