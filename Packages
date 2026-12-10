@@ -32338,6 +32338,42 @@ MD5sum: b6e25ee29a8187107d6f302b66b9238d
 SHA1: db73d3b1ca06581b091b09e0c207a84e6863b80f
 SHA256: 3323aa6c32d491f9d4fb54f3d9b8ab7b7e51683228e3a7e1bd95bb2961b923bd
 
+Architecture: iphoneos-arm64
+Author: wkk
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+icon: https://huayuarc.github.io/icon/keyboardcatx.png
+Installed-Size: 1098
+Maintainer: wkk
+Name: 键盘小猫
+Package: com.wkk.keyboardcatxfix
+Section: Tweaks
+Version: 1.0-5+size6persist1
+Conflicts: com.wkk.keyboardcatx
+Filename: debs/com.wkk.keyboardcatxfix-1.0-5+size6persist1-rootless.deb
+Size: 180812
+MD5sum: ae7c1c3ee022d3a0271821e5313d48d2
+SHA1: cfbe20f5bb49b5639137b2a6a826233d39d8cbe7
+SHA256: 865742b2e03eeb889ec79f6f3e04f510cc5253950f1bbe53a83717bb80b2eb68
+
+Package: com.wkk.keyboardcatxfix
+Name: 键盘小猫
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+icon: https://huayuarc.github.io/icon/keyboardcatx.png
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0-5+size6persist1
+Installed-Size: 1101
+Conflicts: com.wkk.keyboardcatx
+Filename: debs/com.wkk.keyboardcatxfix-1.0-5+size6persist1-roothide.deb
+Size: 184212
+MD5sum: e28258b362d953ba6410356d5b0b2ff3
+SHA1: d1bae9b186aea07856e955f483642f562a6772ab
+SHA256: 2516d97424db05a79e55b52f3572f61d31c161ed9ff9a2c9626f2545aa2e384f
+
 Package: com.wkk.keyboardx
 Name: KeyboardX
 Description: 键盘调整。
