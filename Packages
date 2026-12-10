@@ -7186,6 +7186,50 @@ MD5sum: 5d5b4eff296bafa45256961f3c8805fe
 SHA1: 62d1fde242c1f737fa310c12e121621c06ff39d4
 SHA256: 2eca0e2eed5a6d5c7da341b3b5a83c9e6113f0c27614befb1187ca0aec415659
 
+Package: com.dafeiyu.tapbackm
+Name: Tapback-M
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 按压、固态 Home 轻触（实验）、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 1500
+Filename: debs/com.dafeiyu.tapbackm-1.0-rootless.deb
+Size: 447832
+MD5sum: a4be9cb71af60eb814f878cc3a9287e0
+SHA1: c8b0191c844b0d6a4a13e3d10496c32ebb883389
+SHA256: cce4d45bf46b18e8813775e65f2fb0e1108c97f4fd85ec78b496c6c2c578cc5c
+
+Package: com.dafeiyu.tapbackm
+Name: Tapback-M
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 按压、固态 Home 轻触（实验）、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 1500
+Filename: debs/com.dafeiyu.tapbackm-1.0-roothide.deb
+Size: 447708
+MD5sum: 4ab0ff93485c25cfc243b015323f63e8
+SHA1: d6aba9f4ee72f2ddb485e92867448a6bfb1a00a1
+SHA256: 492d27f87f73c87de7e0e91609fee3183a2ff7f09dcaab375af73b465b26ff76
+
 Package: com.dangkhoa.hotspotpro
 Name: HotspotPro
 Description: See how much data your Personal Hotspot has shared, who is using it, and cap them. 查看个人热点已共享的数据用量、接入设备，并可为设备设置流量上限。
@@ -20895,6 +20939,46 @@ MD5sum: 1353d9880ca2544dd0e26bf04d2181ff
 SHA1: 
 SHA256: 6b77de79d03e67703c42011a053d1a3a4141f5a49e79d1d950abb6d959e81b62
 
+Package: com.qq391160.cpucore
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Maintainer: qq391160
+Section: Tweaks
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Priority: optional
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+Depends: firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 2.1.2
+Installed-Size: 4444
+Filename: debs/com.qq391160.cpucore-2.1.2-rootless.deb
+Size: 684184
+MD5sum: 37928ccad8461722645ca767cf289e1e
+SHA1: 5d046dea6f117d6c2e91f78ce5590eaa9aab7280
+SHA256: 00deccc3412c659fe8012b01e6328664bff908e3d31546c46c30178beca43f11
+
+Package: com.qq391160.cpucore
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Maintainer: qq391160
+Section: Tweaks
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Priority: optional
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+Depends: firmware (>= 16.0)
+Architecture: iphoneos-arm64e
+Version: 2.1.2
+Installed-Size: 4716
+Filename: debs/com.qq391160.cpucore-2.1.2-roothide.deb
+Size: 749524
+MD5sum: 02b9f56502f27f0ed194907fe3c00989
+SHA1: fa023a6618929b91add787837e91f50ba1685e9e
+SHA256: 93115412eac8a57c2be17b5a5ea3155b0dafcfbb8bdf07d6397ab289a6f5dbe1
+
 Package: com.qq391160.pulloverplus
 Name: PullOver Plus
 Version: 1.0.567
@@ -30705,42 +30789,6 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 Depends: firmware (>= 15.0), preferenceloader
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 Architecture: iphoneos-arm64
-Version: 0.5.3
-Installed-Size: 2852
-Filename: debs/com.tsangbaby.galaxy-0.5.3-rootless.deb
-Size: 620692
-MD5sum: 737f65509b53b18698639abd92bbf48d
-SHA1: 
-SHA256: b0d03bdb7bce34aacf71ba1e79a12d64a77b7bab8e05c7c55ab426eb1f15fc38
-
-Package: com.tsangbaby.galaxy
-Name: Galaxy
-Description: Independent circular app launcher for iOS 15 and later.
-Maintainer: Tsangbaby
-Author: Tsangbaby
-Section: Tweaks
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Depends: firmware (>= 15.0), preferenceloader
-SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-Architecture: iphoneos-arm64e
-Version: 0.6.4
-Installed-Size: 2960
-Filename: debs/com.tsangbaby.galaxy-0.6.4-roothide.deb
-Size: 656692
-MD5sum: efd0d369c48618d9232de0a66c00369c
-SHA1: 
-SHA256: 25a7673e894ecda173c6b8416d9968331b49b36cf3a2b911e8c91827e4cbe710
-
-Package: com.tsangbaby.galaxy
-Name: Galaxy
-Description: Independent circular app launcher for iOS 15 and later.
-Maintainer: Tsangbaby
-Author: Tsangbaby
-Section: Tweaks
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Depends: firmware (>= 15.0), preferenceloader
-SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-Architecture: iphoneos-arm64
 Version: 0.7.0
 Installed-Size: 2976
 Filename: debs/com.tsangbaby.galaxy-0.7.0-rootless.deb
@@ -30874,6 +30922,42 @@ Size: 743180
 MD5sum: 617a6ea30af5c752fcce55dd37ba6eca
 SHA1: ab8cca2ada6c3dd1389ad457ae7dc9c157694f38
 SHA256: 515321e2b79ec2037179e84e7865260fffcc9ac903bf0cb176b66893d292959e
+
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 3192
+Filename: debs/com.tsangbaby.galaxy-1.1.0-rootless.deb
+Size: 772184
+MD5sum: 8f8c58fd29bdad83bd2dc631f03b2db9
+SHA1: 37e07e553a53b8ad9e879d3ed0ef6988871dc8f9
+SHA256: b22b9d6213d0917ad01080364e559839737a595c84868df1a67c0bfd8fffa772
+
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 3192
+Filename: debs/com.tsangbaby.galaxy-1.1.0-roothide.deb
+Size: 772260
+MD5sum: 6524bda85ffdd01cd3f15489dd0c581f
+SHA1: 2cc5f4b929df7408fcfb805be926275ecffeea73
+SHA256: 89a3f7bbccb4fac6e521669608573ac017431e02556558deeff616ab2a23888e
 
 Package: com.tsangbaby.kayoko
 Name: Kayoko
@@ -31201,6 +31285,39 @@ Size: 3040
 MD5sum: 34a364e17ae73c390fe4a03c904321d5
 SHA1: 
 SHA256: 824034d359975c9beb17cf7b57726318249dd51544426cb4e8b402f30f46d3bc
+
+Architecture: iphoneos-arm64
+Author: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Description: 主屏蹦迪：让主屏图标站起来跳舞、打篮球。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Installed-Size: 301
+Maintainer: Tsangbaby
+Name: SpringDance
+Package: com.tsangbaby.springdance
+Section: Tweaks
+Version: 2.3.0
+Filename: debs/com.tsangbaby.springdance-2.3.0-rootless.deb
+Size: 110128
+MD5sum: 4e03c4513b4c020022ed56428ef923a2
+SHA1: 63f17955ed728c96b0e026ee6cb0ac01cbd260ed
+SHA256: 7a1ba31a0b679e807290963dfae93af09e9401f35eef91c0ea6cd1a22937dc27
+
+Package: com.tsangbaby.springdance
+Name: SpringDance
+Version: 2.3.0
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Depends: mobilesubstrate, firmware (>= 15.0)
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Description: 主屏蹦迪：让主屏图标站起来跳舞、打篮球。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Filename: debs/com.tsangbaby.springdance-2.3.0-roothide.deb
+Size: 110240
+MD5sum: 6adb028504a1fab47c70078c93656010
+SHA1: 6a911dcbb7877592712899e7b20a820365f3bd5e
+SHA256: 441241408ba2424b68f595cd99826cb63dc33e0c00c16ebd2c0f283f7712f41d
 
 Package: com.tsangbaby.stayput
 Name: StayPut
