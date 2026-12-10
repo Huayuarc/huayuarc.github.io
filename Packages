@@ -15331,68 +15331,6 @@ SHA1: 24899ea318d098b38d092aed990ac0e0f292b76b
 SHA256: fd8b10f4340504e5a2ba8c382792e93056007b3e2f3f5fbe04bd1b05fed7c854
 
 Package: com.mg.pavo
-Version: 1.0.6
-Architecture: iphoneos-arm64
-Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
- Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
- .
- - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
- - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
- - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
- - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
- - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
- - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
- - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
- - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
- .
- 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
-Name: Pavo
-Icon: https://wwg151.github.io/images/pavo.png
-SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
-Author: M哥
-Maintainer: M哥
-Section: Tweaks
-Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
-Suggests: com.opa334.ccsupport
-Installed-Size: 4285
-Filename: debs/com.mg.pavo-1.0.6-rootless.deb
-Size: 1673616
-MD5sum: 8a95c2270477957e68bba8fbf34e1e06
-SHA1: 282446ea48c9f840cfc35cd4936c18bf160878c4
-SHA256: 1df7af4fb9423aed3f37239a9cdbff844c1b5da04b4803bfaa319bac664cd147
-
-Package: com.mg.pavo
-Version: 1.0.6
-Architecture: iphoneos-arm64e
-Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
- Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
- .
- - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
- - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
- - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持长按卡片清理，并可指定不清理的应用。
- - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
- - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
- - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
- - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
- - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸。
- .
- 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
-Name: Pavo
-Icon: https://wwg151.github.io/images/pavo.png
-SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
-Author: M哥
-Maintainer: M哥
-Section: Tweaks
-Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
-Suggests: com.opa334.ccsupport
-Installed-Size: 4301
-Filename: debs/com.mg.pavo-1.0.6-roothide.deb
-Size: 1672876
-MD5sum: 6d528dd6266539570d8413db8e60b8e1
-SHA1: 67efce46e3d7068617211173dc6cab698c7c7359
-SHA256: 2c5714047e2a23c2f818197e36abd4674f1a6670d80873f2a62ef1d64a023495
-
-Package: com.mg.pavo
 Version: 1.0.7
 Architecture: iphoneos-arm64
 Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
@@ -15645,6 +15583,70 @@ Size: 1780960
 MD5sum: 17a90f1755188034047b3d5fd35c29f4
 SHA1: d0f6942b20075e306f8df7d7f0e417a8663eabc1
 SHA256: dc1742fd222317f16eada9118bdd5f0b27462ff7c01ee2db93be457c7ede62a4
+
+Package: com.mg.pavo
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持一键清理，可保留来源应用并在清理后返回，也可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4876
+Filename: debs/com.mg.pavo-1.3.0-rootless.deb
+Size: 1844960
+MD5sum: d6c626312316f276fea4b1471a2b1f4d
+SHA1: 912e906b4421528f5262e4ee2224295c987650eb
+SHA256: 57d2b461ed0dac4f4bec0bb77694887baac836cdc1c0a02cf903d5e9e47a678f
+
+Package: com.mg.pavo
+Version: 1.3.0
+Architecture: iphoneos-arm64e
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持一键清理，可保留来源应用并在清理后返回，也可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Name: Pavo
+Icon: https://wwg151.github.io/images/pavo.png
+SileoDepiction: https://wwg151.github.io/depictions/com.mg.pavo/depiction.json
+Author: M哥
+Maintainer: M哥
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Installed-Size: 4875
+Filename: debs/com.mg.pavo-1.3.0-roothide.deb
+Size: 1847236
+MD5sum: 5978b02fd10945a9f532dc7c61f912d9
+SHA1: 29ad19234c96e3cb9e2ad9a1311868ffd7d2260e
+SHA256: 1d79f9b110094afb49a6682df249deffd79f4dd13ae9d63e923a48c2ee770c5d
 
 Package: com.miguelaka95.bettercc
 Name: BetterCC
@@ -28369,6 +28371,38 @@ Size: 4088
 MD5sum: 3d61a9d58331044c67d9fd3bf15bbf0c
 SHA1: d3b9261aee17ba6c7a8779bf0cb1908408071fdd
 SHA256: 6173c6824d9633599375ab243c1b8b7f6600e7f8eeb67e614aa6ef470afc2e6b
+
+Package: com.sunny-guo.replace5gplus
+Name: Replace5GA
+Description: 把状态栏5G+替换成5Gᴀ，2.0版新增适配CarPlay，3.0版新增CarPlay电池原生数字百分比。
+Maintainer: Sunny-Guo
+Author: Sunny-Guo
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 3.0
+Installed-Size: 168
+Filename: debs/com.sunny-guo.replace5gplus-3.0-rootless.deb
+Size: 4520
+MD5sum: d21bd66ce00c2ac876509e7065402936
+SHA1: a9c39b2e0b38bb146dba0a6b0634bedc5ccb5efe
+SHA256: a77490a185574eb8e126518f25bbf5115ab8211660a380e210690a789c1128ca
+
+Package: com.sunny-guo.replace5gplus
+Name: Replace5GA
+Description: 把状态栏5G+替换成5Gᴀ，2.0版新增适配CarPlay，3.0版新增CarPlay电池原生数字百分比。
+Maintainer: Sunny-Guo
+Author: Sunny-Guo
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 3.0
+Installed-Size: 168
+Filename: debs/com.sunny-guo.replace5gplus-3.0-roothide.deb
+Size: 4468
+MD5sum: 4a5fb951c3a1157898af0654ff633166
+SHA1: 10cd17b20e273d2484f95787d57742d4dc610e7f
+SHA256: f2ed727944f265ceeede9fdbfcada3a60495389b5e99ea95cd6ad2605334ee18
 
 Package: com.sunshinesong.native-island
 Name: native-island-notifier
