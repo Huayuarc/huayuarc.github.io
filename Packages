@@ -12623,6 +12623,42 @@ MD5sum: dcb6068f9b5e392e6a47496594714b98
 SHA1: f10fe0cef294a84daba2cf99435e61641b3be2af
 SHA256: 2022bb9e1414d58064e33f870b8c340ec0cc3b593fc650fe72bfbbf2d5c0418a
 
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 1080
+Filename: debs/com.iyaway.swapmem-1.1.1-rootless.deb
+Size: 172508
+MD5sum: 20f847ee9ab955dcd3ee3497c09fc067
+SHA1: 1b8a2056cc0b393cf23ee2eb58791f832e143cfb
+SHA256: aa6ce5c26aa11fe70415dc555c94ce24a682fe12e38c4db68de985265529d988
+
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Installed-Size: 1080
+Filename: debs/com.iyaway.swapmem-1.1.1-roothide.deb
+Size: 171908
+MD5sum: ed6255b10186dbfa1637ba25525de38f
+SHA1: ca52f8888adb71abeee47d028fbe3224bce7272c
+SHA256: 72048a44a91978669a561198b8bfa8fd0ef1d45fc1485cf504d4b73ec500a6a1
+
 Package: com.jaysuen.artmotion
 Name: ArtMotion
 Version: 1.0~beta1.5
@@ -32648,6 +32684,38 @@ MD5sum: 895e6cc9b49b079316dea65c9ee2b521
 SHA1: 2ddb99d94a1cbdbcd09e0f0c3e6dbab66fd1ba98
 SHA256: 65df2e9857e32c548fca901b9ae55abe384f912751cb1b2c50840242e53646f8
 
+Package: com.xx.supervolume
+Name: 多路音频控制
+Version: 0.1.15
+Architecture: iphoneos-arm64
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Author: xx
+Maintainer: xx
+Section: Tweaks
+Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume-0.1.15-rootless.deb
+Size: 108816
+MD5sum: 922fdd3d2e175a0cc101db27898bde1f
+SHA1: 7d5898f9bf57b88894954a83e6c488cba29e3992
+SHA256: 191b052e4fd69f2419565a85c05741150a54882e8ebad400498826a353f2ba1f
+
+Package: com.xx.supervolume
+Name: 多路音频控制
+Version: 0.1.15
+Architecture: iphoneos-arm64e
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Author: xx
+Maintainer: xx
+Section: Tweaks
+Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume-0.1.15-roothide.deb
+Size: 109324
+MD5sum: 284bf6c997861d71a85575323c39d730
+SHA1: 595b4739f6554ffa6a1e34d25ec1140cc2008c16
+SHA256: 60219b97944af620d627f9de26a30b2edd411ad927802650d4486f544890ff23
+
 Package: com.xybp888.callassist16.dopamine
 Name: 电话助手iOS16
 Version: 3.1.1
@@ -33683,44 +33751,6 @@ Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
 SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 Architecture: iphoneos-arm64
-Version: 1.5.0
-Installed-Size: 1324
-Filename: debs/com.zhuifeng.dateinfo-1.5.0-rootless.deb
-Size: 246520
-MD5sum: 22c75bc5e4df4b11c150a9c65f992629
-SHA1: bfc69090b0c87153900f2f9a8ac57ebbcd91c5a2
-SHA256: 2887b03e547b9a394b61bc41932575777aa16c5147e5fb1153c13efb236f90f9
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64e
-Version: 1.5.0
-Installed-Size: 1324
-Filename: debs/com.zhuifeng.dateinfo-1.5.0-roothide.deb
-Size: 247184
-MD5sum: 5e5d303e957acd00da353ff4b7503064
-SHA1: 5bcca16e00b53f3f8052934c0b5962bb3b1d7998
-SHA256: b9ef48c94ac4fa5ebad5a0a279e1cb008fba06f6872d13d6d617e9890e9f3762
-
-Package: com.zhuifeng.dateinfo
-Name: 快捷时间胶囊
-Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
-Maintainer: zhuifeng
-Author: zhuifeng
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
-SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
-Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
-Architecture: iphoneos-arm64
 Version: 1.5.2
 Installed-Size: 1420
 Filename: debs/com.zhuifeng.dateinfo-1.5.2-rootless.deb
@@ -33861,6 +33891,44 @@ Size: 284564
 MD5sum: 95ffcbe2ffdacedee5a3d050e7867297
 SHA1: 406d337ef9d6cb2bf2df24a29646e6f83c184b81
 SHA256: b1daa2969de34b61e1837d93c92b2c248de917b81cd6b4a7ef2eecb8aecb0b0c
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64
+Version: 1.5.7
+Installed-Size: 1888
+Filename: debs/com.zhuifeng.dateinfo-1.5.7-rootless.deb
+Size: 301848
+MD5sum: 9f980132226c604c32221d4c1b93581b
+SHA1: 576340baf35d9fc94f46d4d5fb4a8e37655d2504
+SHA256: 67f847dcf73da80e7856626557dc44d686b37084ad8edb7c9f907954b6032242
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.5.7
+Installed-Size: 1888
+Filename: debs/com.zhuifeng.dateinfo-1.5.7-roothide.deb
+Size: 301476
+MD5sum: 07f0d9c09106c259c3b1d4cbd9d27acc
+SHA1: af50f4242b4c1ebf763facb21d0baf620761f771
+SHA256: cedbd17ff377ec7bd8a52b5c90139aa9459c2d32acf4c5a60646d6aafd17bd8b
 
 Package: com.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
