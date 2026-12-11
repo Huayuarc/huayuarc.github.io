@@ -8146,6 +8146,23 @@ MD5sum: 383e396ad17b25cbf2c1d75166051dfc
 SHA1: f4081cf96bbedba258d089e0008675f8ba321bc6
 SHA256: eb34700f66b926fe5e9d256536a79490f7ce1af121bca371d43d089f54472e0e
 
+Package: com.doimty.urlschemeguard
+Name: URL Scheme Guard Core
+Description: 让 App 之间的链接跳转更可控：按Scheme 拦截或转到别处，支持全局与单个App 规则。Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery.
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Tag: purpose::uikit, compatible::ios14
+Architecture: iphoneos-arm64e
+Version: 0.6.3.1
+Installed-Size: 1704
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.urlschemeguard-0.6.3.1-roothide.deb
+Size: 312448
+MD5sum: ede0edfc1bdf7d7aae85546e20725dd5
+SHA1: a31cfd3f12b6976ad219a09c1b8f79c688f064b6
+SHA256: 9d4c60ed9f22bedd87fd254b255078ceb24ed2ae3459498a6ab033aaa1e3f75c
+
 Package: com.doimty.vedette
 Name: Vedette
 Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
@@ -27264,6 +27281,42 @@ Size: 89204
 MD5sum: 90f070f0f0fb6e24a02134e96548be03
 SHA1: 
 SHA256: f914a9c21d42f34af1562cab8f131bf8a58810b56ab2bb5ed7834c1d2af23b1b
+
+Package: com.sini921.randommagic
+Name: RandomMagic
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+Architecture: iphoneos-arm64
+Version: 0.0.1-1
+Installed-Size: 532
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.randommagic-0.0.1-1-rootless.deb
+Size: 83732
+MD5sum: 5f18ac57157b71551cdfc08b8a7d397c
+SHA1: 71fa572b83eecd52a56addf5106e2778e1b4ddfe
+SHA256: 309e53e0e00294879288f0992f3e44408f92a67b07f4a2b5952e14e0f85cfa85
+
+Package: com.sini921.randommagic
+Name: RandomMagic
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-1
+Installed-Size: 540
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.randommagic-0.0.1-1-roothide.deb
+Size: 83016
+MD5sum: f2c3475a3e1f248ec1c79b6661994978
+SHA1: decadcc74ba0d7dd42db10d1d28802a89f32b9c5
+SHA256: 34025b9be2e66b9ea15f187a71475a626bc8d2637f06c4ac306234e51c17eb13
 
 Package: com.sini921.reachplayer
 Name: ReachPlayer 便捷访问
