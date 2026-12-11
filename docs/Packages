@@ -14177,6 +14177,39 @@ MD5sum: 034e20abd89a78458d68999fb9af32f9
 SHA1: 
 SHA256: a636560d589feaf15eb3e0526773e44bf2ffe40762659895b6d4c9e3e001624a
 
+Package: com.jumping.thermaldetect
+Name: 耗电发热排行榜
+Version: 1.0.32-2
+Architecture: iphoneos-arm64
+Description: 定位哪个插件耗电发热排行榜，仅16.2系统真机，其他系统要安装自行负责。
+Maintainer: jumping8
+Author: jumping8
+Section: Utilities
+Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon.png
+Depends: org.coolstar.ellekit | mobilesubstrate | com.ex.substitute
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jumping.thermaldetect-1.0.32-2-rootless.deb
+Size: 200024
+MD5sum: 0a0b362f3409bc578947191937b9f485
+SHA1: 7a1c07172c6b0a8f5740d9bb564cec4e376ce8a9
+SHA256: e108a484e24f13da3d99a632a4c90983b3572bfdd2d0734cc65676cb242bccd1
+
+Package: com.jumping.thermaldetect
+Name: 耗电发热排行榜
+Version: 1.0.32-2
+Architecture: iphoneos-arm64e
+Description: 定位哪个插件耗电发热排行榜，仅16.2系统真机，其他系统要安装自行负责。（roothide 隐根版：dpkg 自动装入随机 jbroot，适用 RootHide / Dopamine roothide 等，仅 A12+ arm64e）
+Maintainer: jumping8
+Author: jumping8
+Section: Utilities
+Icon: file:///Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon-sileo.png
+Depends: org.coolstar.ellekit | mobilesubstrate | com.ex.substitute
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jumping.thermaldetect-1.0.32-2-roothide.deb
+Size: 219804
+MD5sum: 6780e0226c5cc5f2e35ee6024a6924a8
+SHA1: af7110c2a4174b3d4b465f68c60197d410bc9012
+SHA256: bce51549a7095da3ef0422d104c4e47a1b5f83be14595e36e457a39f4ad3426e
+
 Package: com.jumping.wxcallmute
 Name: 微信通话助手
 Version: 1.0.47
