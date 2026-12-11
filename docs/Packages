@@ -22035,27 +22035,6 @@ MD5sum: 9df6b021525e63c02c2253357fd3c995
 SHA1: e5f9cbf9954ec659b7ce8133a7ad05a41295e582
 SHA256: 42f4a3596fae376e15ce49548189bcc16aacbaaad041354e7c4a1d3db0c962bc
 
-Package: com.shadow.h5ggapp
-Name: H5GG跨进程悬浮版(iOS15)
-Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
-Section: Tweaks
-Depends: firmware (>= 5.0), mobilesubstrate
-Conflicts: 
-Replaces: 
-Priority: optional
-Architecture: iphoneos-arm64
-Author: H5GG
-dev: 
-Depiction: 
-Maintainer: H5GG
-Icon: https://mlgm66.github.io/icon/h5gg.png
-Version: 7.9
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.shadow.h5ggapp-7.9-rootless.deb
-Size: 2069284
-MD5sum: 6ea26c52dc15745073ece7c781c2a17e
-SHA1: 
-SHA256: 6b1d9008caec7a42bcd5ef051926aba2985ffdda4cb1aa3d635de0fb1d59ea5f
-
 Package: com.sileowallpaper.tweak
 Name: sileo 壁纸
 Version: 0.1.10
@@ -38358,50 +38337,6 @@ Size: 4076
 MD5sum: fbd38e3c0d842ce89d331c79f84819c0
 SHA1: 
 SHA256: 3ef7322955b4cc44affbe81082c67c9675899bbf203429c70accb73263de1569
-
-Package: me.jjolano.shadow
-Name: Shadow
-Pre-Depends: dpkg
-Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit, me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge
-Suggests: com.ps.injectionfoundation
-Recommends: mobilesubstrate, preferenceloader, me.jjolano.hkmodule.fishhook
-Provides: me.jjolano.shadow.beta
-Replaces: me.jjolano.shadow.beta
-Conflicts: me.jjolano.shadow.beta, me.jjolano.shadow.legacy
-Description: A modern jailbreak detection bypass.
-Maintainer: jjolano
-Author: jjolano
-Section: System
-Architecture: iphoneos-arm64
-Version: 3.7.6
-Installed-Size: 1076
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/me.jjolano.shadow_3.7.6_iphoneos-arm64.deb
-Size: 100852
-MD5sum: 602d746e9fb57bbfd8cb2950562fef5f
-SHA1: 
-SHA256: 4e61102b4320dab28d8870b1b5586e9d3956e6fef4b9e0d3238fa94a2b624886
-
-Package: me.jjolano.shadow
-Name: Shadow
-Pre-Depends: rootless-compat(>= 0.9), dpkg
-Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit, me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge
-Suggests: com.ps.injectionfoundation
-Recommends: mobilesubstrate, preferenceloader, me.jjolano.hkmodule.fishhook
-Provides: me.jjolano.shadow.beta
-Replaces: me.jjolano.shadow.beta
-Conflicts: me.jjolano.shadow.beta, me.jjolano.shadow.legacy
-Description: A modern jailbreak detection bypass.
-Maintainer: jjolano
-Author: jjolano
-Section: System
-Architecture: iphoneos-arm64e
-Version: 3.7.6
-Installed-Size: 1076
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/me.jjolano.shadow_3.7.6_iphoneos-arm64e.deb
-Size: 98856
-MD5sum: f621947d5bf799994793a46ab473187f
-SHA1: 
-SHA256: 6be78d1d69a9956519389c151cb6b18ccb504fba0866ca083436677429e7cbb8
 
 Package: me.lau.atria
 Version: 1.4.1-11
