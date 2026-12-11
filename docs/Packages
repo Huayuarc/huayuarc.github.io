@@ -19820,24 +19820,25 @@ MD5sum: 3c4b5dd5abfe29dab952a3e8cd028e1a
 SHA1: d190a94c5f3a9c09af89a519ec284507058e8083
 SHA256: 95869bc4f310af24787fc5e8d5914670a42299b51f7a4937c70539b1df33faa7
 
-Package: com.ning.qqencryption
-Name: qqEncryption
-Version: 1.0.1
 Architecture: iphoneos-arm64
-Maintainer: Ning
 Author: Ning
-Section: Tweaks
-Priority: optional
-Depends: firmware (>= 15.0)
 Conflicts: com.ning.qqphotobase64
-Replaces: com.ning.qqphotobase64
-Icon: https://ningios.github.io/debs/icons/qqencryption.png
+Depends: firmware (>= 15.0)
 Description: QQ static-photo Base64 containers with a circular toggle and file decode preview. Base64 provides no secrecy.
+Icon: https://ningios.github.io/debs/icons/qqencryption.png
+Installed-Size: 212
+Maintainer: Ning
+Name: qqEncryption
+Package: com.ning.qqencryption
+Priority: optional
+Replaces: com.ning.qqphotobase64
+Section: Tweaks
+Version: 1.0.1
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.ning.qqencryption-1.0.1-rootless.deb
-Size: 44772
-MD5sum: 466549a5e545297c000988400d6ae90d
-SHA1: 
-SHA256: be93589e1c17f32ff6713f3511696da4c353e1f542e6b3c94cd972f15fa00c84
+Size: 45456
+MD5sum: afec9f034ab52767db9532e3ebb4f160
+SHA1: d177f015664be31418c6dfaca48265a8a7dd06ba
+SHA256: b31197fcd92836727db5d0b7a7e4aa42ddfe568a2f04e174ce313583e17c1ef2
 
 Package: com.ning.qqencryption
 Name: qqEncryption
@@ -19853,10 +19854,10 @@ Replaces: com.ning.qqphotobase64
 Icon: https://ningios.github.io/debs/icons/qqencryption.png
 Description: QQ static-photo Base64 containers with a circular toggle and file decode preview. Base64 provides no secrecy.
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.ning.qqencryption-1.0.1-roothide.deb
-Size: 45328
-MD5sum: b51a25a1fa518cd2226b00b17643282f
-SHA1: 
-SHA256: 65a78e36b6ee812586cb3a92b79eae857572a15f3ded8cfc1c08a83a4495daa3
+Size: 45300
+MD5sum: b409ec97b6969ee3b22efc441091de30
+SHA1: fc9fe795d95a9bf2dde5457790971a806d0270d8
+SHA256: 92b89fd7deeabcbc7f686f7b536e063ed230c81747dcc4e4af99f8349c246ca2
 
 Package: com.ning.simcontrol
 Name: 蜂窝管理
@@ -36836,6 +36837,38 @@ MD5sum: 72d87c59d81bd13253e30410d278e9dd
 SHA1: 3a71d72da4fbcbe3c7a96bda905bd949e87bb968
 SHA256: 22fab7f764ebbad70473d1f6c57f8524413b1ee448b879e504688a8de5378456
 
+Package: iya.banana.flashlight18
+Name: Flashlight18
+Description: ios27 风格手电筒面板，斜拖同时调节亮度与已适配机型的光束宽度。iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 1996
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.flashlight18-1.2.0-rootless.deb
+Size: 989224
+MD5sum: c4b61e2cdf0a0ba39a9b3e0e83fd869c
+SHA1: 19a10d20bc3a4c6cf620a60d57c89d4a3158e243
+SHA256: 02fb5e158d5885ae93f2ac276350634e27e70469b582b47b361c45ba8b9f70e8
+
+Package: iya.banana.flashlight18
+Name: Flashlight18
+Description: ios27 风格手电筒面板，斜拖同时调节亮度与已适配机型的光束宽度。iOS 18-style flashlight controls with an instant enable switch for iOS 15, 16 and 17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Installed-Size: 1996
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.flashlight18-1.2.0-roothide.deb
+Size: 989304
+MD5sum: 2d5a0caac355ddbb487d2c073b025431
+SHA1: 765a395eca52cd9f31988b7a852dc205823a30ee
+SHA256: 8bfb7f6a9bbfa3bcc3890c45cdf48d18ce47184367d69bf36829e15a44fa40b1
+
 Package: iya.banana.hide2less
 Name: Hide2Less
 Description: 在手机上将受支持的 RootHide 插件包转换为 Rootless 安装包。Convert supported RootHide tweak packages to Rootless on device.
@@ -37271,6 +37304,40 @@ Size: 195144
 MD5sum: 6b126d1df93d58ff65575c59653ce66a
 SHA1: 2f9edd2c08a6e940839eb3dabeeaa2dc2f61467f
 SHA256: 31bdbd793743567914f01248c49d2deb9caf11bc3aaf1c101e9b50d07fe932f2
+
+Package: iya.banana.liquidglass27
+Name: LiquidGlass27
+Description: Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.Component-based Liquid Glass for iOS 15-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64
+Version: 1.1.0-3
+Installed-Size: 1592
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.liquidglass27-1.1.0-3-rootless.deb
+Size: 251728
+MD5sum: eb5362417c31e02b4673b2b26616c9d5
+SHA1: 9c1d4d247c3345b05693d026bb6a247578e1e341
+SHA256: c73cb47e06078136bec83fd6a2710ccf7d5e421317fda8c449bcaba8bf2c57de
+
+Package: iya.banana.liquidglass27
+Name: LiquidGlass27
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64e
+Version: 1.1.0-3
+Installed-Size: 1592
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.liquidglass27-1.1.0-3-roothide.deb
+Size: 251524
+MD5sum: 09bbfb06869c3379effeaaf374a1183c
+SHA1: 9b3e6f3cbbc8e78d4e035f11caba32ed7645e9e2
+SHA256: 32d0b7019eb30fc1a53f0031c0f7372201abe4ed528a273f206becd12560b849
 
 Package: iya.banana.multitask
 Name: 一芽分屏 (Iya Split)
