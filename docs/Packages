@@ -8243,6 +8243,46 @@ MD5sum: ff3a6f8d5e027966fc02c266c8d0bae6
 SHA1: efde499db6e45eaab246357790e0a76d2a29d955
 SHA256: 202161213b1fc31fc73ed1be3c27ff145a69c2d89a36f8eff7faed610466dc43
 
+Package: com.doimty.vedette
+Name: Vedette
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Architecture: iphoneos-arm64
+Version: 1.2.3
+Installed-Size: 1996
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.vedette-1.2.3-rootless.deb
+Size: 402804
+MD5sum: 16e4b16ac7ec58d7522cf4f1b77113c1
+SHA1: 323cdbf6a40225dc8fd07b77507032a1c9e179b0
+SHA256: 04e79fd8159b4eb0ea4626fa1725d112240becba8be94151505f79743f14ffab
+
+Package: com.doimty.vedette
+Name: Vedette
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Architecture: iphoneos-arm64e
+Version: 1.2.3
+Installed-Size: 1976
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.vedette-1.2.3-roothide.deb
+Size: 393448
+MD5sum: 3efc3f66cc2e3bffab664949555700b2
+SHA1: 2d96f81f88995f0c9680085f2bb1e0dea633eea5
+SHA256: 4566cf55844e8c035768d8d01eaffec27888223f6c16cea745935aaa964aa11f
+
 Package: com.Doki.wxkeyboarduihook
 Name: 微信输入法自定义
 Depends: mobilesubstrate, firmware (>= 14.0)
