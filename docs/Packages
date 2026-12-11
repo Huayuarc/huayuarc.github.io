@@ -2748,6 +2748,55 @@ MD5sum: cfe8fc52ee24fc69cbb661f9ed195951
 SHA1: 
 SHA256: b17f10b3cfbeea1277e0d7682c6b8b77f1716e63e22a31faefe2a0201a454ad1
 
+Package: com.aronsz26.lockscreenrestore
+Name: LockScreenRestore
+Description: 基于 LockScreenRestore 1.9.7 的定制版：iOS 16 锁屏恢复 iOS 15 风格，并加入中文农历
+ 本次修改（1.9.7+lunar1）：
+ 1. 时钟下方日期改为「12月10日 星期四」。
+ 2. 日期下方新增农历行「丙午年冬月初二」；字号与间距参照苹果官方锁屏，农历标签并入系统日期视图，随日期的字体、颜色和动画一起变化。
+ 3. 设置页与弹窗全面简体中文，并在设置页顶部写明本次修改。
+ 4. 跨零点或切换时区时自动刷新公历与农历（明天会显示星期五），无需重新锁屏。
+ 5. 保持 arm64 + arm64e 双架构；其余功能与官方 1.9.7 一致。
+Maintainer: aronsz26
+Author: aronsz26
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+SileoDepiction: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/sileo.json
+Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
+Architecture: iphoneos-arm64
+Version: 1.9.7+lunar1-1
+Installed-Size: 824
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.aronsz26.lockscreenrestore-1.9.7+lunar1-1-rootless.deb
+Size: 134144
+MD5sum: 79367dfaf42922a8daedb9a0d2162a47
+SHA1: 0723451943d733a2c3d45c3679f571f22e64bb0a
+SHA256: 5b349cb20a48d4feadb306cc054e6a631d6349592a3ed3d63bad5d85d7cb2319
+
+Package: com.aronsz26.lockscreenrestore
+Name: LockScreenRestore
+Description: 基于 LockScreenRestore 1.9.7 的定制版：iOS 16 锁屏恢复 iOS 15 风格，并加入中文农历
+ 本次修改（1.9.7+lunar1）：
+ 1. 时钟下方日期改为「12月10日 星期四」。
+ 2. 日期下方新增农历行「丙午年冬月初二」；字号与间距参照苹果官方锁屏，农历标签并入系统日期视图，随日期的字体、颜色和动画一起变化。
+ 3. 设置页与弹窗全面简体中文，并在设置页顶部写明本次修改。
+ 4. 跨零点或切换时区时自动刷新公历与农历（明天会显示星期五），无需重新锁屏。
+ 5. 保持 arm64 + arm64e 双架构；其余功能与官方 1.9.7 一致。
+Maintainer: aronsz26
+Author: aronsz26
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+SileoDepiction: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/sileo.json
+Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
+Architecture: iphoneos-arm64e
+Version: 1.9.7+lunar1-1
+Installed-Size: 824
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.aronsz26.lockscreenrestore-1.9.7+lunar1-1-roothide.deb
+Size: 133364
+MD5sum: 1aa1bf0132395f9933d5bc71467f1143
+SHA1: 1cca16dbb79892a69bc4d50f3d9b86299a5c785d
+SHA256: 32f5b6e1404f2d537e173297b75d9e650aefe0f12bbb45122290cec5f0b71f45
+
 Package: com.assitdev.qujiankuaima
 Name: 取件快码 Assit
 Maintainer: AssitDev <dev@example.com>
