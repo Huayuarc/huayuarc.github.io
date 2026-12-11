@@ -39521,46 +39521,6 @@ MD5sum: 02e2ab8d7500873b6c09000d68a6d0c6
 SHA1: 29b26fbe46505621a685ce7aaaac8b2314e80942
 SHA256: 6c29ed29e8798f92c2721530bf589a053874bb55c48cfe95793a03c4ed1f414e
 
-Package: org.mlgm.sileo
-Name: Sileo
-Version: 2.5.1-18
-Author: Amy While <me@anamy.gay>
-Maintainer: Amy While <me@anamy.gay>
-Description: A modern APT package manager frontend
-Architecture: iphoneos-arm64e
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Conflicts: org.coolstar.sileo
-Replaces: org.coolstar.sileo
-Provides: org.coolstar.sileo (= 2.5.1-18)
-Section: Packaging
-Icon: https://getsileo.app/img/icon.png
-SileoDepiction: https://featuredpage.getsileo.app/depiction.json
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/org.mlgm.sileo-2.5.1-18-roothide.deb
-Size: 3113492
-MD5sum: 72ccfec335cc4ed0f170e7f91ec5766f
-SHA1: 
-SHA256: f033602c3e216d2b1eff486ee5865d10dee41282a77c4a7047ea16ab45d32c8d
-
-Package: org.mlgm.sileo
-Name: Sileo
-Version: 2.5.1-19
-Author: Amy While <me@anamy.gay>
-Maintainer: Amy While <me@anamy.gay>
-Description: A modern APT package manager frontend
-Architecture: iphoneos-arm64e
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Conflicts: org.coolstar.sileo
-Replaces: org.coolstar.sileo
-Provides: org.coolstar.sileo (= 2.5.1-19)
-Section: Packaging
-Icon: https://getsileo.app/img/icon.png
-SileoDepiction: https://featuredpage.getsileo.app/depiction.json
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/org.mlgm.sileo-2.5.1-19-roothide.deb
-Size: 3107520
-MD5sum: 906fc243fcc572c9ce4483bbd25cfd4a
-SHA1: ad94f8f67d11202cb4138ce5e93919aa474edbd3
-SHA256: 6d125ffd82eb66b8e71510c9a758ab489262b4b550dd1c51b2e53f582d8edf1f
-
 Package: org.shallowdream.dockpages
 Version: 1.0.3
 Architecture: iphoneos-arm64
