@@ -7919,10 +7919,10 @@ Architecture: iphoneos-arm64
 Version: 0.1.43.6
 Installed-Size: 936
 Filename: debs/com.doimty.insulation-0.1.43.6-rootless.deb
-Size: 107232
-MD5sum: 71973511cabceaa334ffc26255f9f185
-SHA1: 79e39de15540773fa588edfa76c7cbe0cc6b5db8
-SHA256: e10c75c446319373f6529853ebabc8048367126f30144541828ec0dfae608b13
+Size: 107304
+MD5sum: 4d03124ebb827b198ad464d3e4e3f916
+SHA1: c0a0178e82bac49b4862043cf65315f810ef246b
+SHA256: 4619dce75e99ddd1d7b3de9f632aa158cf5a0479023149bbb442842663d4f600
 
 Package: com.doimty.insulation
 Name: insulation
@@ -7938,10 +7938,10 @@ Architecture: iphoneos-arm64e
 Version: 0.1.43.6
 Installed-Size: 916
 Filename: debs/com.doimty.insulation-0.1.43.6-roothide.deb
-Size: 104744
-MD5sum: 5da7f2b903f58b46e96a55ced61b6daa
-SHA1: 2cf084b60ea18ce9b74a8b486058867a9af2989b
-SHA256: 2059c521e179b0a9732d9f1cd553b52f2bec5b155f11534060c9b96b2a91bad2
+Size: 104896
+MD5sum: 28d2b77f522097818e10a8bffbad7c7a
+SHA1: 00468fcd4563721b634da47fd0ff36f5948cf914
+SHA256: 545761e3778d1df9178e68af5d9d31a69636cb3dad36ff884fea37e4202f4c2d
 
 Package: com.doimty.nrmanager
 Name: NR Manager
@@ -20233,13 +20233,12 @@ Author: opa334 <opa334@protonmail.com>
 Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 1.5.4
-Installed-Size: 1136
-icon: https://huayuarc.github.io/icon/choicy.jpg
+Installed-Size: 1104
 Filename: debs/com.opa334.choicy-1.5.4-roothide.deb
-Size: 159664
-MD5sum: 4a2923dc060fa9a7e346062ee629bb0a
-SHA1: 
-SHA256: e6c14c0942114c275108eb6ab407319daa2cf6f4d3060e95e641f4f0215321e2
+Size: 163032
+MD5sum: 39fef1611d4b3d79879792c62ebfce5f
+SHA1: 26f509e25eaabc989e42df44436bdddeba3976db
+SHA256: 9e34511c2bb7aded46412df13833f39980b16aee34ae1931072e578fdeb0ae1c
 
 Package: com.opa334.trollstorelite
 Name: TrollStore Lite
@@ -31423,6 +31422,39 @@ Size: 110240
 MD5sum: 6adb028504a1fab47c70078c93656010
 SHA1: 6a911dcbb7877592712899e7b20a820365f3bd5e
 SHA256: 441241408ba2424b68f595cd99826cb63dc33e0c00c16ebd2c0f283f7712f41d
+
+Architecture: iphoneos-arm64
+Author: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Description: 主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和电臀舞。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Installed-Size: 301
+Maintainer: Tsangbaby
+Name: SpringDance
+Package: com.tsangbaby.springdance
+Section: Tweaks
+Version: 2.4.0
+Filename: debs/com.tsangbaby.springdance-2.4.0-rootless.deb
+Size: 114372
+MD5sum: f472571b87601a609ae6c257013a9f08
+SHA1: 487045678ec067eb9cb2d0b1fd96de7a83346666
+SHA256: f384a61c78abc8ead4b8feb39431212f8e106103b887efc4f0892f4681ba4ad5
+
+Package: com.tsangbaby.springdance
+Name: SpringDance
+Version: 2.4.0
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Depends: mobilesubstrate, firmware (>= 15.0)
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Description: 主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和电臀舞。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Filename: debs/com.tsangbaby.springdance-2.4.0-roothide.deb
+Size: 114164
+MD5sum: ee1e9959febb023cd35b87d3f9090a82
+SHA1: 2b446ac89aba884709baab5b719e7b6e880e6467
+SHA256: c325333d30142c37e69415ba390055440b5f5388ded7be0d33191d21ba821fc0
 
 Package: com.tsangbaby.stayput
 Name: StayPut
