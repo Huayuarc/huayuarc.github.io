@@ -8029,6 +8029,46 @@ MD5sum: 28d2b77f522097818e10a8bffbad7c7a
 SHA1: 00468fcd4563721b634da47fd0ff36f5948cf914
 SHA256: 545761e3778d1df9178e68af5d9d31a69636cb3dad36ff884fea37e4202f4c2d
 
+Package: com.doimty.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 968
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.insulation-1.0.0-rootless.deb
+Size: 119520
+MD5sum: 037468e9b8389cf1053b01eaf854e31d
+SHA1: d0fe7f73c0ee03bb4328f3c2ecfb0ee17eea5bfc
+SHA256: 38d1c0a58561ae50d74eabcc91329ac478fea38f0210dfbd3429546fbc22a812
+
+Package: com.doimty.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 968
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.insulation-1.0.0-roothide.deb
+Size: 116624
+MD5sum: 37f8b8d7e66a17f48e12f30aa71124c5
+SHA1: a4217ca513974bf6094b13506f1a4f8adf4ae279
+SHA256: be396e1a72cb6f37fb1bd3c0c7e7fb759da7950b31b468838ed7ffe67185ca0d
+
 Package: com.doimty.nrmanager
 Name: NR Manager
 Depends: mobilesubstrate, com.opa334.ccsupport
@@ -27464,6 +27504,42 @@ MD5sum: f2c3475a3e1f248ec1c79b6661994978
 SHA1: decadcc74ba0d7dd42db10d1d28802a89f32b9c5
 SHA256: 34025b9be2e66b9ea15f187a71475a626bc8d2637f06c4ac306234e51c17eb13
 
+Package: com.sini921.randommagic
+Name: RandomMagic
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+Architecture: iphoneos-arm64
+Version: 0.0.1-3
+Installed-Size: 532
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.randommagic-0.0.1-3-rootless.deb
+Size: 84096
+MD5sum: 0c5316f1f8b609782de38d3fb685113d
+SHA1: 225467125f5490290754921f3b92c59fbf97f7ce
+SHA256: 5c68068ae172b585522441609725c282e5bf7cb7662e572f06985c2b16f9cf6a
+
+Package: com.sini921.randommagic
+Name: RandomMagic
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-3
+Installed-Size: 532
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.randommagic-0.0.1-3-roothide.deb
+Size: 83192
+MD5sum: 1b0519a702d14fb8883d0131b04e7580
+SHA1: 96eee33e8a984de407eebdcb74e99394a1d4223d
+SHA256: 66fd54001e836a852804c7a55e125cffbcdb27cf131f31b7466a34cb1acddeed
+
 Package: com.sini921.reachplayer
 Name: ReachPlayer 便捷访问
 Description: 在便捷访问模式上方的空白处增加音乐控制器，基于开源优化编译。
@@ -37474,42 +37550,6 @@ SHA256: e1db61d4e36b48dd8ab4739d647d564496d61dd980692a2499f4493c05338610
 
 Package: iya.banana.liquidglass27
 Name: LiquidGlass27
-Description: Component-based Liquid Glass for iOS 15-18.
-Maintainer: Banana
-Author: Banana
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
-Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
-Architecture: iphoneos-arm64
-Version: 1.0.7
-Installed-Size: 1070
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/liquidglass27.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.liquidglass27-1.0.7-rootless.deb
-Size: 174188
-MD5sum: 38399db805c6cae83f45398cb7ae1aef
-SHA1: a5c3a13699ee1bdbec242275ca745d1484314d88
-SHA256: e1fe39c823bedc736614427baff3651300f456ed350214150bac9713db8380a5
-
-Package: iya.banana.liquidglass27
-Name: LiquidGlass27
-Description: Component-based Liquid Glass for iOS 15-18.
-Maintainer: Banana
-Author: Banana
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
-Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
-Architecture: iphoneos-arm64e
-Version: 1.0.7
-Installed-Size: 1070
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/liquidglass27.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.liquidglass27-1.0.7-roothide.deb
-Size: 173392
-MD5sum: 2460b1a9f17aaad48f76213547a74843
-SHA1: bb4955a79016d742b5e2338cfd440825304f348e
-SHA256: 6ead24aa21111a30a35582a74bfc45632d3f6af7d4694a285a54044fbdea1d75
-
-Package: iya.banana.liquidglass27
-Name: LiquidGlass27
 Description: 为 ioS 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
 Maintainer: Banana
 Author: Banana
@@ -37647,6 +37687,40 @@ Size: 257432
 MD5sum: 2e2c84212b2077597fe771a13cc156fc
 SHA1: ca6badfc0cef6872f992c4fe64073a7b612de91f
 SHA256: 53b4966e3c366c296d2266ab5a944acdb89b2214b809eccf2421584b2200fc01
+
+Package: iya.banana.liquidglass27
+Name: LiquidGlass27
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64
+Version: 1.1.1-5
+Installed-Size: 1658
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.liquidglass27-1.1.1-5-rootless.deb
+Size: 263488
+MD5sum: 7a6fa8ca20847bd8f7779174ae60f9f7
+SHA1: 505252b79d5e02eee41f34210950f603ebfa48e5
+SHA256: bd19a76933931517ee126e766a049128a57d37bc55028aee165e542134e5a4a6
+
+Package: iya.banana.liquidglass27
+Name: LiquidGlass27
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64e
+Version: 1.1.1-5
+Installed-Size: 1658
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.liquidglass27-1.1.1-5-roothide.deb
+Size: 262640
+MD5sum: 5a73abad65d4068f91d3c9170b2e65cd
+SHA1: 68180594fd87dfc3096ea858d93802f08fb568de
+SHA256: 371a14381c48c3781e6f480d8627e5e29be14183421b17dc69ece38035e3116c
 
 Package: iya.banana.multitask
 Name: 一芽分屏 (Iya Split)
