@@ -12917,6 +12917,42 @@ MD5sum: ed6255b10186dbfa1637ba25525de38f
 SHA1: ca52f8888adb71abeee47d028fbe3224bce7272c
 SHA256: 72048a44a91978669a561198b8bfa8fd0ef1d45fc1485cf504d4b73ec500a6a1
 
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: 可选SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 1144
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.iyaway.swapmem-1.2.0-rootless.deb
+Size: 184268
+MD5sum: 28e9b5d8fdcd77eed354d4335242822c
+SHA1: 9dac6ce17becb2c02243011e67b646c380c05f76
+SHA256: 6ba51c7f92baed0a9660614274884105aea677bee71b706478fb2e62256c3fa7
+
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: 可选SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Installed-Size: 1144
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.iyaway.swapmem-1.2.0-roothide.deb
+Size: 184020
+MD5sum: 17e95744cda945d18e2169150e0879fc
+SHA1: 778df6cadad6f1f9a9d63cf4f44c0ab2320850bc
+SHA256: bebde95479e01aedfc38ae4c4772507ec6211522971ed86f52f7232040b7259e
+
 Package: com.jaysuen.artmotion
 Name: ArtMotion
 Version: 1.0~beta1.5
@@ -31544,6 +31580,50 @@ MD5sum: f2a4dc03963c3dab8bd8a0f14557cc7f
 SHA1: d9ef204cee226e052b579ed6fd9001bf947e3530
 SHA256: f444063ffb41d5c8a8d9a5014bbba8a1a6d57a2b1e0d5db9f44a89f1b25419a1
 
+Package: com.tsangbaby.pulloverx
+Name: PullOver X
+Version: 2.5.9
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Priority: optional
+Architecture: iphoneos-arm64
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Maintainer: Tsangbaby
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pulloverx-2.5.9-rootless.deb
+Size: 745504
+MD5sum: 67364eae56ecf83c9649061449347f4f
+SHA1: 403096a40e5a27a5e32b76fd4a14de86a1b27cc9
+SHA256: 71507dbec4ae5844f3e103c89a0ec4b8a5a26d1adc3769c597476984ca5a6eb2
+
+Package: com.tsangbaby.pulloverx
+Name: PullOver X
+Version: 2.5.9
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Priority: optional
+Architecture: iphoneos-arm64e
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Maintainer: Tsangbaby
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pulloverx-2.5.9-roothide.deb
+Size: 744148
+MD5sum: 7e2860d84c440823fbc3db8aca9e5a2a
+SHA1: eaca3530b4dcdb20d8b77623f96c6b0ae5100de2
+SHA256: 4aa0b8cacf01543d68ea4cbbf1a5f0957ed2ce57dc23956e4cd831844e0edaae
+
 Package: com.tsangbaby.randomiconsflip
 Name: Random Icon Flip
 Depends: firmware (>= 15.0), mobilesubstrate
@@ -34529,45 +34609,6 @@ Author: zooah212
 Section: Tweaks
 Depends: firmware (>= 15.0), preferenceloader
 Architecture: iphoneos-arm64
-Version: 0.6.7-6
-Installed-Size: 8384
-SileoDepiction: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/sileodepiction/swipedeck/swipedeck.json
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/swipedeck.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zooah.swipedeck-0.6.7-6-rootless.deb
-Size: 2667244
-MD5sum: defc92abdade420e740e0cc481ecbaa1
-SHA1: 4667762ab08795219d6234ac6930a10372db62f1
-SHA256: f5f6a333a7a652aa87a20722fa6816aa1e97ec83793a7630187ce194707a0822
-
-Package: com.zooah.swipedeck
-Name: SwipeDeck - 快捷助手
-Description: Quick action panel accessible by swiping up from the bottom-right corner.
-             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
-Maintainer: zooah212
-Author: zooah212
-Section: Tweaks
-Depends: firmware (>= 15.0), preferenceloader
-Architecture: iphoneos-arm64e
-Version: 0.6.7-6
-Installed-Size: 8384
-Pre-Depends: rootless-compat(>= 0.9)
-SileoDepiction: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/sileodepiction/swipedeck/swipedeck.json
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/swipedeck.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zooah.swipedeck-0.6.7-6-roothide.deb
-Size: 2634208
-MD5sum: 69fb52dcf2f93cce50dcabf2c9e2a594
-SHA1: 5e8e3359794696570409ca46812048b0ac8a2980
-SHA256: dd55d2f76b2e0978dcb802285b68f7e6b1e01b12d511bb1006c60ab683452d15
-
-Package: com.zooah.swipedeck
-Name: SwipeDeck - 快捷助手
-Description: Quick action panel accessible by swiping up from the bottom-right corner.
-             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
-Maintainer: zooah212
-Author: zooah212
-Section: Tweaks
-Depends: firmware (>= 15.0), preferenceloader
-Architecture: iphoneos-arm64
 Version: 0.6.7-16
 Installed-Size: 8384
 SileoDepiction: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/sileodepiction/swipedeck/swipedeck.json
@@ -34714,6 +34755,45 @@ Size: 2648564
 MD5sum: 7b0e120c94ecc67d2143b047d05fe6a2
 SHA1: 6865fcd32690663c5a978d1436e606afe12c9fd6
 SHA256: 17b8fbe052b96423847c3b3c5ec345ca0fc97cb8c3563ba7fb6d7b3a3b0ced10
+
+Package: com.zooah.swipedeck
+Name: SwipeDeck - 快捷助手
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Maintainer: zooah212
+Author: zooah212
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 0.6.9-6
+Installed-Size: 8480
+SileoDepiction: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/sileodepiction/swipedeck/swipedeck.json
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/swipedeck.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zooah.swipedeck-0.6.9-6-rootless.deb
+Size: 2708524
+MD5sum: 061c195539bea58b2cab104a8bcc3b5d
+SHA1: ba27a8fbe7d4b162696bc2a5a06532137c3b95a0
+SHA256: 690db63a2a4ab07d1b9fa2e7cce9bac2e14e0dc032c13b39e0e9811e90a11983
+
+Package: com.zooah.swipedeck
+Name: SwipeDeck - 快捷助手
+Description: Quick action panel accessible by swiping up from the bottom-right corner.
+             Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Maintainer: zooah212
+Author: zooah212
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 0.6.9-6
+Installed-Size: 8480
+Pre-Depends: rootless-compat(>= 0.9)
+SileoDepiction: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/sileodepiction/swipedeck/swipedeck.json
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/swipedeck.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zooah.swipedeck-0.6.9-6-roothide.deb
+Size: 2674584
+MD5sum: 9ae6a6f8a7d104cd2f303c436815327c
+SHA1: 00bd90c49a3f3166c18d0c7b3fef0d1f881fbe2b
+SHA256: 3f2851a36e4fc60c800958cf1b42d7f179bd96eb6293e87e3357931ba6e651a3
 
 Package: com.zqbb.savephotos
 Name: Hello Snapper3
@@ -37533,6 +37613,40 @@ Size: 251524
 MD5sum: 09bbfb06869c3379effeaaf374a1183c
 SHA1: 9b3e6f3cbbc8e78d4e035f11caba32ed7645e9e2
 SHA256: 32d0b7019eb30fc1a53f0031c0f7372201abe4ed528a273f206becd12560b849
+
+Package: iya.banana.liquidglass27
+Name: LiquidGlass27
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 1641
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.liquidglass27-1.1.1-rootless.deb
+Size: 257048
+MD5sum: 24daba8c2a4fd87148398fe239ba946e
+SHA1: 1fde9a9399af38bc88a491d73b8d9d9272ab1e3f
+SHA256: 56ec24359b79b504a2c4367a52a0eeaa98d7c21cf973a751dcbcdf764951f08f
+
+Package: iya.banana.liquidglass27
+Name: LiquidGlass27
+Description: 为 ios 15-18 带来可独立调节的液态玻璃界面。Component-based Liquid Glass for iOS 15-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 19.0), preferenceloader
+Conflicts: dylv.liquidass.zh-hans, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Installed-Size: 1642
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.liquidglass27-1.1.1-roothide.deb
+Size: 257432
+MD5sum: 2e2c84212b2077597fe771a13cc156fc
+SHA1: ca6badfc0cef6872f992c4fe64073a7b612de91f
+SHA256: 53b4966e3c366c296d2266ab5a944acdb89b2214b809eccf2421584b2200fc01
 
 Package: iya.banana.multitask
 Name: 一芽分屏 (Iya Split)
