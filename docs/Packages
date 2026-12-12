@@ -9332,48 +9332,6 @@ SHA256: ef6152e622082e81bdb2b0cb908b18618535ee30d190ddaf46c3a3dfd3c63889
 
 Package: com.fluoxetine.luros
 Name: Luros
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
- Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
-Icon: https://1103945342.github.io/Luros/icon.png
-Depiction: https://1103945342.github.io/Luros/
-SileoDepiction: https://1103945342.github.io/Luros/depiction.json
-Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
-Author: Fluoxetine <1103945342@users.noreply.github.com>
-Section: Utilities
-Priority: optional
-Depends: firmware (>= 16.0), launchctl
-Installed-Size: 165780
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.fluoxetine.luros-1.0.1-rootless.deb
-Size: 30590872
-MD5sum: 047c88489ad7140bc1babdf3ea0d8b6b
-SHA1: 7063ce136772ba5807166053931943bef9039129
-SHA256: 994fa8109bf2b8c14244ed405596f21231937c33258b89611b04ef4c26990423
-
-Package: com.fluoxetine.luros
-Name: Luros
-Version: 1.0.1
-Architecture: iphoneos-arm64e
-Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
- Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
-Icon: https://1103945342.github.io/Luros/icon.png
-Depiction: https://1103945342.github.io/Luros/
-SileoDepiction: https://1103945342.github.io/Luros/depiction.json
-Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
-Author: Fluoxetine <1103945342@users.noreply.github.com>
-Section: Utilities
-Priority: optional
-Depends: firmware (>= 16.0), launchctl
-Installed-Size: 165780
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.fluoxetine.luros-1.0.1-roothide.deb
-Size: 30592152
-MD5sum: 4dd208905194322dbcbeb9d46dd5df57
-SHA1: f25e5f33c1a1bbd98832e70dc7d11dd44bae1676
-SHA256: 6d85e3e2cb4549afebc0610801cbd74deae746c886a5793f7adaea99573154b2
-
-Package: com.fluoxetine.luros
-Name: Luros
 Version: 1.0.4
 Architecture: iphoneos-arm64
 Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
@@ -9539,6 +9497,48 @@ Size: 31820192
 MD5sum: 618f4397662805b60fe2b504dfd37635
 SHA1: c3a5b9cde5ea0b2893b925c8a4267ad3a3a31f00
 SHA256: 26f4ce5f5dd2b3be764c3553916700deb033285a463eed96d62ae5c505a7a0b4
+
+Package: com.fluoxetine.luros
+Name: Luros
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for rootless jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+Section: Utilities
+Priority: optional
+Depends: firmware (>= 16.0), launchctl
+Installed-Size: 185624
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.fluoxetine.luros-1.1.1-rootless.deb
+Size: 35222788
+MD5sum: fdcb9030561a4e3151a5b882eee684a0
+SHA1: 1f757d7c56b8b5b15356f6b837456b0d90a29e8a
+SHA256: 247582046943934013fc31ddd8c3f67479b17416e7ae7d1e568939aebe3aa2dc
+
+Package: com.fluoxetine.luros
+Name: Luros
+Version: 1.1.1
+Architecture: iphoneos-arm64e
+Description: An on-device IDE where an agent writes, builds and installs tweaks, for roothide jailbreaks
+ Luros is an on-device IDE for jailbroken iOS: an editor, a terminal and an agent that edits, builds, packages, installs and debugs tweaks on the device itself.
+Icon: https://1103945342.github.io/Luros/icon.png
+Depiction: https://1103945342.github.io/Luros/
+SileoDepiction: https://1103945342.github.io/Luros/depiction.json
+Maintainer: Fluoxetine <1103945342@users.noreply.github.com>
+Author: Fluoxetine <1103945342@users.noreply.github.com>
+Section: Utilities
+Priority: optional
+Depends: firmware (>= 16.0), launchctl
+Installed-Size: 185624
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.fluoxetine.luros-1.1.1-roothide.deb
+Size: 35217656
+MD5sum: db42013ccd4e376d2d28b868429d4f1a
+SHA1: c59da1e28685d737648823847980c7dbaa425704
+SHA256: 6fd1956135ee261535edd6ec6bf37d093dc9ad2d6846709b484f266f5b83b562
 
 Package: com.gdzhujun.sneakycam
 Name: SneakyCam 隐私相机
