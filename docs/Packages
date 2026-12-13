@@ -13434,57 +13434,41 @@ MD5sum: 51dc2baa9065f3146c2b805507cc6142
 SHA1: f644fd1b54b493a9af461e7d8b7f2de23a6eb922
 SHA256: 0cf41c6641d4b14dc78a6f746dc26e795c94828689f865d928dad55a4ba2e326
 
-Package: com.jiboteng.weatherclock
-Name: 时间卡片
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
 Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 15.0)
-Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
 Maintainer: 季伯腾
 Author: 季伯腾
-Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
-  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长。
-  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
-  天气：当前天气、体感温度、未来三天预报与穿衣提醒（按设置填写天气城市查询）。
-  节假日倒计时、自定义纪念日倒计时、卡片最底部「机型 · iOS 版本」一行。
-  交互：轻点卡片收起、点空白处收起、长按卡片直达设置页；呼出方式可选单击/双击/长按。
-  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
-  触发热区可在设置中微调位置尺寸，带红色预览。
-  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Architecture: iphoneos-arm64
-Version: 2.3.3
-Installed-Size: 832
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.weatherclock-2.3.3-rootless.deb
-Size: 107160
-MD5sum: 0740a19e825df6bf975e20d3493d2854
-SHA1: defa27c4ce69c2c545c0c84875508189230f6134
-SHA256: 3d126b30c812fa5928b1712b00f05342675252499f8665c4470c74a91387a333
+Version: 2.0.3
+Installed-Size: 576
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.prefsorganizer-2.0.3-rootless.deb
+Size: 100948
+MD5sum: 882779a1f081ead9cecaa1326bdd7170
+SHA1: 20993bcc11a9e8448fc20f0e5c87f8eda724aac7
+SHA256: 7acd2685430263f5b2c8bbed0e4f982131e37beba2edbdd601ba4ff29b9b1e62
 
-Package: com.jiboteng.weatherclock
-Name: 时间卡片
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
 Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 15.0)
-Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
 Maintainer: 季伯腾
 Author: 季伯腾
-Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
-  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长。
-  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
-  天气：当前天气、体感温度、未来三天预报与穿衣提醒（按设置填写天气城市查询）。
-  节假日倒计时、自定义纪念日倒计时、卡片最底部「机型 · iOS 版本」一行。
-  交互：轻点卡片收起、点空白处收起、长按卡片直达设置页；呼出方式可选单击/双击/长按。
-  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
-  触发热区可在设置中微调位置尺寸，带红色预览。
-  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Architecture: iphoneos-arm64e
-Version: 2.3.3
-Installed-Size: 832
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.weatherclock-2.3.3-roothide.deb
-Size: 107460
-MD5sum: e1378f18283186b158da9d8e24a61335
-SHA1: 38a8cc4056638d82fcfc6770d4131e2c7dcb9ef0
-SHA256: 0e5f7cd3c93cc68bb1479a9e9220bee3fb83fb246c61ca6abd8ed317f35a00a1
+Version: 2.0.3
+Installed-Size: 576
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.prefsorganizer-2.0.3-roothide.deb
+Size: 101060
+MD5sum: 6a89fc6a5694eb9f4abd230fbf592061
+SHA1: cf9c74ebb9f9e7548a105c95c22065f5e4a7524d
+SHA256: 08d8457bc3573259dd87fcb630d68993f9b8d3dd0876dbe69302da25e4941171
 
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
@@ -13701,6 +13685,60 @@ Size: 288388
 MD5sum: 79cfdfa512adfa8b9458e977ce574f2e
 SHA1: f66cd3dd0a7c74b1f548a6bdb788675bd1335f0c
 SHA256: 8ec7d4fbd62215efbd75733dfa37469bdf37730c7a4e415f552f485cdd57d9ad
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64
+Version: 2.3.14
+Installed-Size: 1852
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.weatherclock-2.3.14-rootless.deb
+Size: 356028
+MD5sum: 0222385b9370c05aa33f411afc34679c
+SHA1: cbaa920e210e56b91932962f760bff8a964a8945
+SHA256: 5dec74c170e8254de2e9482cda1fa7c28ef2c5bbca48a647ec082be1a1869e57
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64e
+Version: 2.3.14
+Installed-Size: 1852
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.weatherclock-2.3.14-roothide.deb
+Size: 355536
+MD5sum: 0950016a6c0756a4c0babf3afda671af
+SHA1: 7fab18c78a1fe492a2131142d36cba299d799572
+SHA256: 031625328215fc8886f646752ec9ad18628c12c3c61230f82ec1ba7156de3cea
 
 Package: com.jiuyue.lightisle
 Name: 灵动岛手电筒
@@ -27540,6 +27578,42 @@ MD5sum: 1b0519a702d14fb8883d0131b04e7580
 SHA1: 96eee33e8a984de407eebdcb74e99394a1d4223d
 SHA256: 66fd54001e836a852804c7a55e125cffbcdb27cf131f31b7466a34cb1acddeed
 
+Package: com.sini921.randommagic
+Name: RandomMagic
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+Architecture: iphoneos-arm64
+Version: 0.0.1-4
+Installed-Size: 532
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.randommagic-0.0.1-4-rootless.deb
+Size: 84684
+MD5sum: 44e3f6b4d464cda95bb104c648b3650f
+SHA1: 2e3acc030b6293c03570d767d5b487d20c8e1fd2
+SHA256: c952dc09b22ac9329444f29e6c4c694b4efffd0b8f203e6049e68829afd5d8c5
+
+Package: com.sini921.randommagic
+Name: RandomMagic
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-4
+Installed-Size: 532
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.randommagic-0.0.1-4-roothide.deb
+Size: 82324
+MD5sum: d1e557d3d309a8272b184f7140d9bee2
+SHA1: 5c3d0a957da5860b8cd4be51f7ce33688d0669ca
+SHA256: c83f5b6c006a8d75fc2dffa8f3b753869956dfa63c7273fb6ee0d37433d16dcf
+
 Package: com.sini921.reachplayer
 Name: ReachPlayer 便捷访问
 Description: 在便捷访问模式上方的空白处增加音乐控制器，基于开源优化编译。
@@ -36587,54 +36661,6 @@ Author: junhong
 Maintainer: junhong
 Section: Tweaks
 Architecture: iphoneos-arm
-Version: 3.2.6
-Installed-Size: 2584
-Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.2.6-rootful.deb
-Size: 866192
-MD5sum: bb60ee423d7735ec5c048638cb50c8f8
-SHA1: d1b5748b3c7ff439e22cde5402fdee1ee8604907
-SHA256: 9ab5ef715ada61eb521a2d2f35dc84287e827da155b8e5dbb1971d9795d655a8
-
-Package: im.mjh.xianyuadblock
-Name: 闲鱼助手
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Maintainer: junhong
-Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 3.2.6
-Installed-Size: 2584
-Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.2.6-rootless.deb
-Size: 864680
-MD5sum: 60a734e7d2166f1d034c9f14c3347cee
-SHA1: c85e2289313ce55391d2246e2c12b28a430dcc18
-SHA256: e440fce5a2d43ae766fa2b347e203ba41437dd8484e124d050bcfb9159202622
-
-Package: im.mjh.xianyuadblock
-Name: 闲鱼助手
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Maintainer: junhong
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 3.2.6
-Installed-Size: 2584
-Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.2.6-roothide.deb
-Size: 862308
-MD5sum: 74e3933b20bbca6ff4ffce9070cf5853
-SHA1: 7f57b7db2349b524fc714bf51c848d97f66f41c3
-SHA256: 6c1cab62cb6ee267851fd2e81285cdbb997d4ddca458f3cc9d853245d2017806
-
-Package: im.mjh.xianyuadblock
-Name: 闲鱼助手 Rootful
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Maintainer: junhong
-Section: Tweaks
-Architecture: iphoneos-arm
 Version: 3.2.7
 Installed-Size: 2584
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
@@ -36819,6 +36845,54 @@ Size: 916560
 MD5sum: 4dc9411d3df897eebd35f1eaaa5b3a0c
 SHA1: 0ed256c8ca676118586e949d4199a80e09e1d74f
 SHA256: f3d34135efd8e897f92a3d6d87510778cd12b8a0663fd2cdf3196142f656bd09
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手 Rootful
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 3.3.2
+Installed-Size: 2748
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.3.2-rootful.deb
+Size: 918040
+MD5sum: 72ff1cc66116fb110e7bcb473ef961f6
+SHA1: 80647d4b09aba9640aef9ef9118fc385548f5317
+SHA256: 01bd5505ba5157bd35efb21f9b8e7e24af28219aebc362173290a83906eb528d
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.3.2
+Installed-Size: 2748
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.3.2-rootless.deb
+Size: 915620
+MD5sum: 55d0655c123f9d654963135d34f2b3ec
+SHA1: c2358dd19fd5f644394da187ba066faedb844e14
+SHA256: 5cd6ae6cf560edb0b08ca3ad1c1b62cd71814395e35ea52f7d18e1827086b93d
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.3.2
+Installed-Size: 2748
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.3.2-roothide.deb
+Size: 924352
+MD5sum: 2555d4d335dd38eebeac84859142e4a3
+SHA1: ce5b06876386d14c45d9103e31f8bec999c8e9b8
+SHA256: cb44b6c755c623d209435e77007171e28411bda442b5956cd806fa8682d4c3f3
 
 Architecture: iphoneos-arm64
 Package: im.mjh.xianyuhelper
@@ -38643,62 +38717,6 @@ SHA256: 2596d1a0ffe44ac235346dd3c85af89e29d2001f7285ec3f945337b047863dfc
 
 Package: local.jibo.batteryicon
 Name: 季伯电池图标
-Version: 1.0.13
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
- 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
- .
- 功能一览：
- · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
- · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
- · 显示 100% 时停止晃动，闪电保留
- · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
- · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置，并提供微信赞助码与 QQ 交流群入口
- .
- 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
-Architecture: iphoneos-arm64
-Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/local.jibo.batteryicon-1.0.13-rootless.deb
-Size: 160648
-MD5sum: 25a277406dcde13aac9b1e9a74c60d0f
-SHA1: e00178fd3868083f45e9305ff1aace2f0d78606a
-SHA256: 6107ff0a9993b5f977aae944297cb376318a20db2fbe17a113cdc0d05efb4503
-
-Package: local.jibo.batteryicon
-Name: 季伯电池图标
-Version: 1.0.13
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
- 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
- .
- 功能一览：
- · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
- · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
- · 显示 100% 时停止晃动，闪电保留
- · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
- · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置，并提供微信赞助码与 QQ 交流群入口
- .
- 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
-Architecture: iphoneos-arm64e
-Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/local.jibo.batteryicon-1.0.13-roothide.deb
-Size: 160624
-MD5sum: 344030cb3a8f2de49ea0cadcd02a624f
-SHA1: 4b86ea2186ae5fdfd3812f8448366c0a6f808f9b
-SHA256: 43910a0c1272dedcaf99954fecab054b209b19b57e5863b91d8b10d2bca5cdad
-
-Package: local.jibo.batteryicon
-Name: 季伯电池图标
 Version: 1.0.14
 Maintainer: 季伯腾
 Author: 季伯腾
@@ -38912,6 +38930,52 @@ Size: 453628
 MD5sum: 46ace1dc490168924bb0d267b0c62358
 SHA1: 4141a7070c051e74b627aa0789c86d39b180e5c2
 SHA256: 54a5c684083cc13da88720319d348489a01381cd75b3f9d245272d774a7bca59
+
+Package: local.jibo.batteryicon
+Name: 季伯状态栏
+Version: 1.0.48
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/local.jibo.batteryicon-1.0.48-rootless.deb
+Size: 2067824
+MD5sum: b43df6f21556e29d612d5513b240d087
+SHA1: 409f399a7169c9ce7541f31fd266f28aaf6cfb93
+SHA256: 007786e2d377ad65d0295d400849e8f14fcc347f9091ea38f2df49b20fbfe57a
+
+Package: local.jibo.batteryicon
+Name: 季伯状态栏
+Version: 1.0.48
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/local.jibo.batteryicon-1.0.48-roothide.deb
+Size: 2068984
+MD5sum: cd11d3903afbfd3030df5449ec9e0a5e
+SHA1: a6b9dcc36f3d057b1190c7d62fe1185937a8ed3c
+SHA256: 3136a0b3a953c26e289701565f9442293f4c304c2a84f4121276db5c8eba91af
 
 Package: local.minis.ios27flashlight
 Name: iOS 27 手电筒
@@ -42325,6 +42389,44 @@ Size: 198956
 MD5sum: 9797c379fde8f6757efd3c60c0e078e0
 SHA1: 
 SHA256: 8c4a75c369a4fc93cbb419aa30d6bc6ddcd0cf215df7917a00d65a1c793c9f31
+
+Package: xyz.cypwn.myrtle
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/3694
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3694
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
+Version: 1.5.2k
+Name: Myrtle
+Description: Ultimate control over your device through multitasking. 
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.myrtle-1.5.2k-rootless.deb
+Size: 6311348
+MD5sum: b2ba4754dff0d29da69847950ef122b5
+SHA1: 157df9ae530c79e58a2ab4504ae0ffcc7f7e67a3
+SHA256: d9ebc89a6ffac34f0abc8a516722fcae2508697eafb7b74684a89db5ed63f9da
+
+Package: xyz.cypwn.myrtle
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/3694
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3694
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
+Version: 1.5.2k
+Name: Myrtle
+Description: Ultimate control over your device through multitasking. 
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.myrtle-1.5.2k-roothide.deb
+Size: 6311988
+MD5sum: c23cd868746cc144c7fd734176e65d90
+SHA1: 8eae05613c7deb661a1505dbe191a2ee06e181b0
+SHA256: 60a07ac81ea58bab79d3410154fc6ab8155aac5c8cc978ae23892412af6f0dff
 
 Package: xyz.cypwn.networkmanager
 Maintainer: CyPwn
