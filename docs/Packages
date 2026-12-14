@@ -74,26 +74,6 @@ MD5sum: 9cdf9ab23cde266a0d99325e8d6eaa80
 SHA1: 
 SHA256: 76dbf4c79d2d6f19c67531be302c3f5a09b7d5377cd66ac89be910ba96d40106
 
-Package: ayao.aipowerbutton
-Name: AiPowerButton
-Description: iOS 16 Dopamine rootless 插件：长按关机键启动语音 AI 助手，可在设置中选择豆包或 DeepSeek；豆包模式启动语音输入，DeepSeek 模式长按录音、松开发送，并保留音量键加关机键的系统原始关机/SOS 操作。
-Maintainer: ayao
-Author: ayao
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.ayao.doubaopowerbutton, com.yaofugen.doubaopowerbutton
-Replaces: com.ayao.doubaopowerbutton, com.yaofugen.doubaopowerbutton
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 540
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/AiPowerButton.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/ayao.aipowerbutton_1.0.0_iphoneos-arm64e.deb
-Size: 20368
-MD5sum: 519aa906e0545c8931bdc116a52f25ec
-SHA1: 
-SHA256: 49e807740ca771228bda216086975c2a20d90a70ceed7e5e074c46f6632f90f6
-
 Package: ayao.airpodsautonoise
 Name: AirPodsAutoNoise
 Description: AirPods Pro 系列自动降噪稳定版。仅注入 SpringBoard，识别支持降噪/通透的 AirPods 后自动切主动降噪；播放停止回通透仅在信号可靠时触发。
@@ -128,24 +108,6 @@ MD5sum: fa3320343835c7459a81d481f55bf9b8
 SHA1: 
 SHA256: b832b2ae98bf5fbd41378369be01143497b2f1dc19158aa41c5ee82c517fc493
 
-Package: ayao.hidedoubaopip
-Name: HideDoubaoPiP
-Description: 隐藏豆包/微信输入法画中画悬浮窗。保留正常视频画中画功能。
-Maintainer: ayao
-Author: ayao
-Section: Tweaks
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64e
-Version: 1.0.5
-Installed-Size: 172
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/doubao.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/ayao.hidedoubaopip_1.0.5_iphoneos-arm64e.deb
-Size: 11460
-MD5sum: d595fa3160c5c4a2ff4539450a121bdf
-SHA1: 
-SHA256: d4c60c528ca0f401ba2cd41cb4c9a4adf1576c7776e5877bd67c5c46ec96d063
-
 Package: callshidevoicemailios
 Name: 隐藏语音留言
 Author: z
@@ -162,24 +124,6 @@ Size: 2508
 MD5sum: 54e50f708f6da74f1d2b9eb3165dcb41
 SHA1: 
 SHA256: 2dbfaa43e2ce2afe7619b462594c30276fe7fbd5628224aaf1a04b1056efdd3b
-
-Package: callshidevoicemailios
-Name: 隐藏语音留言
-Author: z
-Description: 隐藏语音留言。微信电话
-Depends: mobilesubstrate
-Maintainer: z
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0
-Installed-Size: 88
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/callshidevoicemailios_1.0_iphoneos-arm64e.deb
-Size: 2540
-MD5sum: 08f7439427a44e1a78758918dcb08863
-SHA1: 
-SHA256: cd29b90ad458db90cd3fc332af1940798571efd6d0797a3b239c92f65b0989dc
 
 Package: claude-code-rootless
 Name: Claude Code
@@ -239,23 +183,6 @@ MD5sum: 09bd5ea9b88d4eaae239d7fb1db54669
 SHA1: 
 SHA256: e6de690e98589822154b06b6e3398111ebd5b444331b803354dce9823d35b046
 
-Package: cn.fkj233.watchfix
-Name: WatchFix
-Description: Fix Apple watch connection issues
-Maintainer: 577FKJ
-Author: 577FKJ
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64e
-Version: 2.0.1
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/watch.jpg
-Installed-Size: 4632
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.fkj233.watchfix_2.0.1_iphoneos-arm64e.deb
-Size: 607264
-MD5sum: 8286f2f73f22ab011364fc805e4ce28a
-SHA1: 
-SHA256: 32da4464c7758241ee7937df7cd6aff1da21af7645b5d4a9bf495a3289df31d1
-
 Package: cn.llld.2playerbj
 Name: 隐藏播放器通知背景2
 Description: Hide player Notification background。半透版本，隐藏播放器通知背景2-rootless
@@ -272,24 +199,6 @@ Size: 3668
 MD5sum: 02ed202d1e5fa712a57c25c7a35af607
 SHA1: 
 SHA256: 15ee1fcd359708952a8f5455ac49fda198f1cf18dd19dc6778c09649eafad355
-
-Package: cn.llld.2playerbj
-Name: 隐藏播放器通知背景2
-Description: Hide player Notification background。半透版本，隐藏播放器通知背景2-rootless
-Maintainer: 来了老弟 h_h_x_t
-Author: 来了老弟 h_h_x_t
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Version: 1.0
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.2playerbj_1.0_iphoneos-arm64e.deb
-Size: 3572
-MD5sum: 3da07e2d4165a9370127d17c158bc0e8
-SHA1: 
-SHA256: 3787bb9ca2989ac6ff5a41169afe32d6235af8feff5887f8e5d2b6ec75302cbf
 
 Package: cn.llld.adshield
 Name: Safari-Ads
@@ -392,24 +301,6 @@ MD5sum: 635d07577682bac4d23eb7bd50491168
 SHA1: 
 SHA256: 1545d2b936ffdc69bf3a24e6a89e294e72cc70d88c5fe250e3ac581d3dbcef69
 
-Package: cn.llld.fixdh
-Name: phonefix
-Description: Solve the problem of phone keyboard shrinking and shifting after changing a large resolution.解决更改很大分辨率后电话键盘缩小和移位的问题。（适用于分辨率高度3050-3350）
-Maintainer: 来了老弟
-Author: 来了老弟 h_h_x_t
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Version: 0.0.2
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/phoneresolutionfix.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.fixdh_0.0.2_iphoneos-arm64e.deb
-Size: 4180
-MD5sum: 3303004f08716f906592eeaec8773e98
-SHA1: 
-SHA256: 450e8446eae526159c4864a122888fa2bf898d415e4b715b10b2d2824bc9e0f6
-
 Package: cn.llld.fixdh1
 Name: phonefix
 Description: Solve the problem of phone keyboard shrinking and shifting after changing a large resolution.解决更改很大分辨率后电话键盘缩小和移位的问题。（适用于分辨率高度2850-3150）
@@ -426,24 +317,6 @@ Size: 4276
 MD5sum: 25a3253c04f9ba86873a285d55d0b4a2
 SHA1: 
 SHA256: f4db1187f52a36ff44159232c8667dd32854543f4436b5e6612a9a9e16d3002a
-
-Package: cn.llld.fixdh1
-Name: phonefix
-Description: Solve the problem of phone keyboard shrinking and shifting after changing a large resolution.解决更改很大分辨率后电话键盘缩小和移位的问题。（适用于分辨率高度2850-3150）
-Maintainer: 来了老弟
-Author: 来了老弟 h_h_x_t
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Version: 0.0.2
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/phoneresolutionfix.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.fixdh1_0.0.2_iphoneos-arm64e.deb
-Size: 4184
-MD5sum: 31763cd274292546b50d3d62fa5b6cd5
-SHA1: 
-SHA256: e1b30003a0d073dcafe05b387c357e19d50d04305cf0f0b631709dff4aa34841
 
 Package: cn.llld.flexcopy
 Name: Flex3Copy
@@ -462,23 +335,6 @@ MD5sum: 45251d616d953c1cf78266686b1465cc
 SHA1: 
 SHA256: c1d8babffbdd5af82bd3c14fb7f08494b3110042ecbe30e77b3445e09ccd722a
 
-Package: cn.llld.flexcopy
-Name: Flex3Copy
-Description: Specifically customized for Flex3, long press to copy the description or popup content, combined with translation tools or software, making it convenient for you to understand languages you don't know.（专门为Flex3定制，长按描述或者弹窗复制内容，配合翻译工具或者软件，方便你去了解不懂的语言）
-Maintainer: 来了老弟
-Author: 来了老弟
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Version: 1.0
-Installed-Size: 168
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/flexcopy.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.flexcopy_1.0_iphoneos-arm64e.deb
-Size: 4700
-MD5sum: f28b2d434c8eeb1ea03f9ea3b4f31625
-SHA1: 
-SHA256: c7e4f64dd075991f2bc309a4125e5920bfbe5f9aad62de0e46e3de0add1d1550
-
 Package: cn.llld.ftt
 Version: 0.1
 Section: Tweaks
@@ -493,22 +349,6 @@ Size: 42940
 MD5sum: a8f716dde02241e716779e77f42e3225
 SHA1: 
 SHA256: eebee98e3d09d344a1938b2c4245f544ee0ad91cd3807d2988c998b3eedbc42e
-
-Package: cn.llld.ftt
-Version: 0.1
-Section: Tweaks
-Maintainer: 来了老弟 h_h_x_t
-Description: This is just the Chinese version of "ftt", the English version in（ https://github.com/randy-420/ftt ）Download。。。。工具作用：把Flex3补丁转换为Theos项目，原版(https://github.com/Randy-420/ftt)，补丁路径：/var/mobile/Library/Application Support/Flex3/patches.plist或前面加/var/jb
-Architecture: iphoneos-arm64e
-Name: ftt中文版
-Author: iPadKid358 Randy420
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.ftt_0.1_iphoneos-arm64e.deb
-Size: 42312
-MD5sum: dd2a00859094fd24b07762139e4c9185
-SHA1: 
-SHA256: c9b8cf53e1dbd1d127872b3c18e55cfdb3f14aefc4d5a672c4773a191ad6de13
 
 Package: cn.llld.litten.rose
 Version: 1.0.9
@@ -545,57 +385,6 @@ MD5sum: c885fc556d24308318cd3f2b8ca37faa
 SHA1: 
 SHA256: 2aabacded9500e783e5f091ff5c0b80f71fa3de612df27bfddb12a7f8ccf9207
 
-Package: cn.llld.playerbj
-Name: 隐藏播放器通知背景
-Description: Hide player Notification background。全透版本，隐藏播放器通知背景-roothide
-Maintainer: 来了老弟 h_h_x_t
-Author: 来了老弟 h_h_x_t
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.playerbj/playerbj-rootless.json
-Architecture: iphoneos-arm64e
-Version: 1.0
-Installed-Size: 168
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.playerbj_1.0_iphoneos-arm64e.deb
-Size: 3684
-MD5sum: bc50b5471b8d0b8ed1d9e8e8b8d2247b
-SHA1: 
-SHA256: 55fa49ab98a7890e0c39b74525ccf414a4b1459b2f0d53a27d25336882952928
-
-Package: cn.llld.sjhx
-Section: Tweaks
-Version: 1.0
-Author: 来了老弟
-Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000)
-Maintainer: 来了老弟
-Name: 双击唤醒
-Architecture: iphoneos-arm64e
-Description: Change single-click to wake to double-click to wake (Settings-Accessibility-Touch-Tap to wake)单击唤醒改为双击唤醒(设置-辅助功能-触控-轻点唤醒)---roothide
-dev: 来了老弟
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.sjhx_1.0_iphoneos-arm64e.deb
-Size: 3132
-MD5sum: 810cfddd9fedb466e96021412e6dbcab
-SHA1: 
-SHA256: 31cdffc86ffb356cc767a216cce7d8f86aea49ea86234c33309704d821b64d29
-
-Package: cn.llld.sjsp
-Version: 1.0
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64e
-Name: 双击锁屏
-Description: Double-click the home screen to lock the device双击锁屏---roothide
-Section: Tweaks
-Maintainer: 来了老弟
-Author: 来了老弟
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.sjsp_1.0_iphoneos-arm64e.deb
-Size: 8620
-MD5sum: 8bbdf9543c288b024ce00a6cf653d896
-SHA1: 
-SHA256: 1363e6a77bf98cea11802e096835179d6d8f3071bbf2001fc686322e9e1cc811
-
 Package: cn.llld.smartnotifications2
 Maintainer: 来了老弟 X：h_h_x_t
 Name: SmartNotifications 2
@@ -612,24 +401,6 @@ Size: 2473732
 MD5sum: 578e2b100f24950d2a8a841c0e68b5bf
 SHA1: 
 SHA256: fca713c03bc5f50fa4769a18ca77fac4d3812d11c6d18f7b626a58b6e3a50e8a
-
-Package: cn.llld.smartnotifications2
-Maintainer: 来了老弟 X：h_h_x_t
-Name: SmartNotifications 2
-Author: Elias Sfeir
-Architecture: iphoneos-arm64e
-Version: 1.7.1
-Depends: mobilesubstrate, com.spark.libsparkapplist, com.cokepokes.libnotifications, cn.llld.hhxt
-Conflicts: com.eliassfeir.SmartNotifications
-Section: Tweaks
-Description: The ultimate tweak to customize your notifications such as adding custom ringtones for apps, enable time frame, snooze notifications, block contacts and much more。（Don't turn on the custom volume level）自定义通知的终极调整，为应用程序添加自定义通知铃声、启用时间框架、暂停某个时间段的通知、阻止联系人，通知闪光灯等。待处理问题：(自定义音量级别不要开，会引发注销，需要等我打个补丁)
-Pre-Depends: rootless-compat(>= 0.9)
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/SmartNotifications.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.smartnotifications2_1.7.1_iphoneos-arm64e.deb
-Size: 2473924
-MD5sum: de19b7054ffbffedf93c8e7a05ce9cf7
-SHA1: 
-SHA256: 93da0a06dd8ad8f83263b52d35968b7a327af04e035059f847e3384692d5e5c4
 
 Package: cn.llld.snapshottool
 Name: STTool
@@ -843,25 +614,6 @@ Size: 1045676
 MD5sum: 63993361c03e43d4a758276563ba2899
 SHA1: 
 SHA256: 4a76806d5657fbd8e744eb78d29701a1dbd7b024732bc98659b1c90c99449760
-
-Package: cn.zqbb.ccatop
-Name: CocoaTop
-Depends: 
-Conflicts: ru.domo.cocoatop, ru.domo.cocoatop64, cn.zqbb.cocoatop64.inject.roothide, zp.cocoatop64.unject, zp.cocoatop64.unject.xina, zp.cocoatop64.inject
-Description: Process Viewer for iOS GUI, updated for iOS 13 by SXX.
-Maintainer: SXX, Domo
-Author: Domo, SXX
-Section: Tweaks
-Icon: https://apt.002599.xyz/web/icon/cn.zqbb.ccatop.png
-SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.ccatop
-Architecture: iphoneos-arm64e
-Version: 2.3
-Installed-Size: 840
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.zqbb.ccatop_2.3_iphoneos-arm64e.deb
-Size: 183572
-MD5sum: 8e97cc70da357ddc09b54b719672a7ba
-SHA1: 
-SHA256: d91b21ef4dc3054988d05a71d330908cb8f9e1a038b7fc8bbc9964d332f3c6cb
 
 Package: cn.zqbb.hello.gradientsound
 Name: Hello GradientSound
@@ -2017,25 +1769,6 @@ MD5sum: 9c0f6a7162599b15647801bcad18f174
 SHA1: 
 SHA256: acb0e4b7fb18506c4f309490b4cdc9f4054d11f97ff1a77c71c9f148484b94fc
 
-Package: com.ayao.doubaopowerbutton
-Name: DoubaoPowerButton-rootless
-Description: 长按关机键触发豆包语音入口，并保留音量键加关机键的系统原始关机操作。
-Maintainer: ayao
-Author: ayao
-Section: Tweaks
-Depends: mobilesubstrate
-Replaces: com.yaofugen.doubaopowerbutton
-Architecture: iphoneos-arm64e
-Version: 0.0.6
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.ayao.doubaopowerbutton_0.0.6_iphoneos-arm64e.deb
-Size: 5164
-MD5sum: 87b2f43b7936332b940e385db38c3ac7
-SHA1: 
-SHA256: d1efba150a6abac289e9ccb2484d5ccce480da55ee0692fa6627c95a45517ea6
-
 Package: com.azzou.rounderls
 Name: RounderLS
 Architecture: iphoneos-arm
@@ -2208,24 +1941,6 @@ MD5sum: b89377e0ed6c14b5f7f88fb9020b9ae3
 SHA1: 
 SHA256: 668dd152a951281096d55c4edb4b1f9dc0fc2b29e4cae7e20db40988ff98f0a3
 
-Package: com.be-huge.custom-notification-sound
-Name: CustomWeChatNotificationSound
-Description: 自定义微信联系人通知声音（似乎对mp3文件不太友好）。使用方式：在对话框中，长按对方头像即可。
-Maintainer: be-huge
-Author: be-huge
-Section: Tweaks
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 540
-Pre-Depends: rootless-compat(>= 0.9)
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/WeChat.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.be-huge.custom-notification-sound_1.0.0_iphoneos-arm64e.deb
-Size: 57112
-MD5sum: 01080ff22248f696b248e28a0118ffd9
-SHA1: 
-SHA256: 11fdb47cdb2fc40bb164bd7352556c19b9d9dc06bf717114a6f9617521ff5ee7
-
 Package: com.be-huge.floating-view
 Name: floatingView
 Description: 分屏，不必太复杂，一切从简即可。
@@ -2346,24 +2061,6 @@ MD5sum: b1618cb5e5ea7af23f496daa08e79af1
 SHA1: 
 SHA256: 740e7cd142ccabee528609a544139acaf1083be48fb56f3e4924d9e6f2f43661
 
-Package: com.boss.wctweak
-Name: 微信手势增强
-Depends: mobilesubstrate | ellekit | libhooker
-Description: 微信手势(左滑自己撤回/对方删除、双击复读) + 小丑改字 + 插件聚合 (基于 CW-5200 移植)
-Maintainer: boss
-Author: boss
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.330-1+debug
-Installed-Size: 4216
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/WeChat.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.boss.wctweak_1.0.330-1+debug_iphoneos-arm64e.deb
-Size: 714868
-MD5sum: 3c025aa3d7018162edabb39640aa1d96
-SHA1: 
-SHA256: 09659d5948bd052cc41c3f184f2af329699a86425d1a73b0f14e73548c0489f9
-
 Package: com.brend0n.nopassafterrespringsafe
 Name: NoPassAfterRespring (Safe)
 Depends: mobilesubstrate
@@ -2380,41 +2077,6 @@ Size: 3472
 MD5sum: cc22d8b83f377ac69c138c98d18123d9
 SHA1: 
 SHA256: 5545bb5442c8f25a20d2605dac81b2a1c9e5cf78b1d77ac6ff3436b186ddd5cc
-
-Package: com.brend0n.nopassafterrespringsafe
-Name: NoPassAfterRespring (Safe)
-Depends: mobilesubstrate
-Description: Disables passcode after a respring. This version does NOT modify system file. It's safe to use. 在注销前是解锁状态的情况下，注销后自动跳过人脸或指纹识别到桌面。
-Maintainer: Brend0n <brendonjkding@126.com>
-Author: Brend0n <brendonjkding@126.com>
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 0.0.3
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.nopassafterrespringsafe_0.0.3_iphoneos-arm64e.deb
-Size: 3404
-MD5sum: 009ac62354e087b0e47e6d901c2a670d
-SHA1: 
-SHA256: b1d05b4dda007a15ecfcd2880c88feaff8dd5957e18e559132b094174a3e5083
-
-Package: com.brend0n.volumemixer
-Architecture: iphoneos-arm64e
-Name: VolumeMixer
-Version: 0.0.7
-Description: Volume control for individual app 1.音量单独控制，可以为每个 App 单独调节音量，不影响系统音量。2.多种呼出面板方式。3.支持音频混音，音频同时播放，音乐App 不会被打断。
-Author: Brend0n <brendonjkding@126.com>
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
-Maintainer: Brend0n <brendonjkding@126.com>
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.volumemixer_0.0.7_iphoneos-arm64e.deb
-Size: 172200
-MD5sum: f312ea23e2b01e980a24f9214814710b
-SHA1: 
-SHA256: 17541e9315b2bc4d362f253c74defe1013da9dcc1ab77d362af8ececdc05fe08
 
 Package: com.brkr1.tweaks.betterccvpn
 Name: BetterCCVPN
@@ -2680,23 +2342,6 @@ MD5sum: b14342ef57a54ae158ee4afa4511a270
 SHA1: 
 SHA256: 5bea8cadb4d33d6bd5f17822993bf15e5f5ee12027b10c0416def608fe815256
 
-Package: com.colorblack.amap.nosplashad
-Name: Gaode-NoAd
-Depends: mobilesubstrate
-Description: 去掉高德开屏广告、去掉中间升级弹窗  QQ群 205928931
-Maintainer: colorblack
-Author: colorblack
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/gaode.jpg
-Version: 1.0.1
-Installed-Size: 172
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.colorblack.amap.nosplashad_1.0.1_iphoneos-arm64e.deb
-Size: 6836
-MD5sum: 58a95ff7870836a08c255fef12deedb0
-SHA1: 
-SHA256: dc4276e4b59558c1e8a165e709b1416ed7b36eda3a6e5d47d2c234ca830df395
-
 Package: com.colorblack.baidumapadblock
 Name: BaiduMapAdBlock
 Depends: mobilesubstrate
@@ -2713,23 +2358,6 @@ Size: 4280
 MD5sum: 5ec99e4f53aee621604d8bfb75b2e9d7
 SHA1: 
 SHA256: 577658c378e3cf2c6e9f9e074f3c5889253d5f331fc5c5b20069cece5562bc82
-
-Package: com.colorblack.baidumapadblock
-Name: BaiduMapAdBlock
-Depends: mobilesubstrate
-Description: Disable Splash Ads in Baidu Map.
-Maintainer: colorblack
-Author: colorblack
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.0-4+debug
-Installed-Size: 168
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.colorblack.baidumapadblock_1.0.0-4+debug_iphoneos-arm64e.deb
-Size: 4224
-MD5sum: de3b8cb1ad1dfa68ef8e505fc0026756
-SHA1: 
-SHA256: 456e496f3019ecd52d78fb44886cef679ddbbea54081b6b2c8ba3da2708fb144
 
 Package: com.colorblack.bottomx
 Name: Bottom-x
@@ -3051,23 +2679,6 @@ SHA1:
 SHA256: f8f78a232342f8b11cc4ff638b3c5770a6a4b61a3dcf11fc0da41bb67aca439f
 
 Package: com.colorblack.dongchedinoad
-Name: 懂车帝去开屏广告
-Depends: mobilesubstrate
-Description: 移除懂车帝启动开屏广告。适配 RootHide 隐根环境。
-Maintainer: colorblack
-Author: colorblack
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.0-3+debug
-Installed-Size: 172
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.colorblack.dongchedinoad_1.0.0-3+debug_iphoneos-arm64e.deb
-Size: 4900
-MD5sum: f1a8f2ef57bb4e5529eed7b6092be421
-SHA1: 
-SHA256: f2e3c6b786d9725e1c38852934d4afff64f18a77b1c612f1dcc3079d4361bd64
-
-Package: com.colorblack.dongchedinoad
 Name: Dongchedi-NoAd
 Depends: mobilesubstrate
 Description: 移除懂车帝启动开屏广告。适配 RootHide 隐根环境。
@@ -3091,23 +2702,6 @@ Description: Disable Splash Ads in Huya.
 Maintainer: colorblack
 Author: colorblack
 Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.0-1+debug
-Installed-Size: 172
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.colorblack.kiwinoad_1.0.0-1+debug_iphoneos-arm64e.deb
-Size: 6208
-MD5sum: 4dbac87186c3a64238ad81dbce0ecf99
-SHA1: 
-SHA256: 977e4631fcd25616c8ac5763c5496e97f989c5ea5099b9ef98c81762e5c2de4c
-
-Package: com.colorblack.kiwinoad
-Name: KiwiNoAd
-Depends: mobilesubstrate
-Description: Disable Splash Ads in Huya.
-Maintainer: colorblack
-Author: colorblack
-Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 1.0.0-2+debug
 Installed-Size: 172
@@ -3117,23 +2711,6 @@ Size: 6268
 MD5sum: 850026d7bd75be9584de3f81012f51f8
 SHA1: 
 SHA256: ca239f44bf026e61dd503d46f693c5a646d2c9e0597fccd8d1feca7c44d3724f
-
-Package: com.colorblack.liantongzhijianoad
-Name: Liantongzhijia-NoAd
-Depends: mobilesubstrate
-Description: 移除联通智家启动开屏广告。适配 RootHide 环境。
-Maintainer: colorblack
-Author: colorblack
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.0-4+debug
-Installed-Size: 172
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.colorblack.liantongzhijianoad_1.0.0-4+debug_iphoneos-arm64e.deb
-Size: 6004
-MD5sum: 31e6cdc4dbcae7b98df8d1340bd111e0
-SHA1: 
-SHA256: cae87711027a435147f0f7a101a59bf76ac4c762c091f2e85ab0fe3a9f1bab41
 
 Package: com.colorblack.liantongzhijianoad
 Name: Liantongzhijia-NoAd
@@ -3201,23 +2778,6 @@ Size: 9820
 MD5sum: fdc181f3222c422e62c7e7d46013b80e
 SHA1: 
 SHA256: ba9f67de5ffd0fb5c35207db848c9bccc02b46f2150cf6dcdfe33b1504c6421f
-
-Package: com.colorblack.tencentguanjia.nosplash
-Name: TencentGuanjia-NoSplash
-Depends: mobilesubstrate
-Description: 去除腾讯手机管家开屏广告
-Maintainer: colorblack
-Author: colorblack
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.3
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/tenxun.jpg
-Installed-Size: 172
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.colorblack.tencentguanjia.nosplash_1.0.3_iphoneos-arm64e.deb
-Size: 9732
-MD5sum: bde12d03656eed74e093236a438f32c1
-SHA1: 
-SHA256: a750adfca910a43cf8404ff3b8cc832127b17207b5a137884f04e1aede2f3d52
 
 Package: com.colorblack.wetypecolorgoogle
 Name: 微信输入法_Google配色
@@ -3917,24 +3477,6 @@ MD5sum: b2ec3f5450ff0d5741dbecdb996e160c
 SHA1: 
 SHA256: 5d07ce002733b03eeb0114a9ac922c0c645d7e5e25eb861bce64d7a14c4640e0
 
-Package: com.crctdd.surgectl
-Name: SurgeCTL
-Description: 终端切换Surge流量模式并附带控制中心组件。终端使用: surgectl [direct|rule|proxy|status]。控制中心: 在设置中添加对应按钮。
-Maintainer: RrrankkK
-Author: RrrankkK
-Section: Tweaks
-Depends: firmware (>= 14.0), com.opa334.ccsupport
-Priority: optional
-Architecture: iphoneos-arm64e
-Version: 0.0.1
-Installed-Size: 720
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/surgectl.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.surgectl_0.0.1_iphoneos-arm64e.deb
-Size: 20744
-MD5sum: 33cb4129b9ed2504000ce10eb237bbe5
-SHA1: 
-SHA256: 33590030a353510a54bba4eb406ea52cac55a73a327d56fe821435d8290f7172
-
 Package: com.crctdd.tailscale-zh
 Name: Tailscale-zh
 Description: Tailscale简体中文补丁
@@ -4003,25 +3545,6 @@ MD5sum: 831c9f672150c9e47d7e94c817aafe73
 SHA1: 
 SHA256: bee0676350eab4ded371435b52d9c7ec65c72b46e37c33b391a9c98d85b76e3b
 
-Package: com.curtin.pkc.rootless
-Name: PKC
-Version: 0.9-8
-Description:AI对话、AI聊天分析、AI朋友圈分析、AI图像生成、AI视频生成、群管理Pro、标签Pro、显示群友真名字、群管标识、艾特提醒、动态群昵称、自定义API(图、文本、视频)、消息统计、加密对话、Bark消息推送、定时问候、JD自动签到、好友分析、会话分析、每天60s新闻快报、防撤回、退群监控、步数定时修改、朋友圈特别关注、自动更新微信状态、长头像、消息二次确认、拍一拍二次确认、艾特列表置顶群管理、按群员查找列表置顶群管理、群性别统计、关键词自动回复、转账自动收款、收款自动回复、批量退群、批量修改群昵称、自动通过好友请求、自动互删好友、id加好友、匿名艾特等 【提示: 本项目旨在学习 iOS 逆向的一点实践，不可使用于商业和个人其他意图。若使用不当，均由个人承担。如有侵权，请联系本人删除。】
-Section: Tweaks
-Depends: firmware (>= 5.0)
-Priority: optional
-Architecture: iphoneos-arm64e
-Author: Curtin
-Homepage: https://github.com/curtinlv
-Maintainer: curtinlv@126.com
-Icon: https://raw.githubusercontent.com/curtinlv/PKCUpdateLog/main/img/pkc_4_135x135.png
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.curtin.pkc.rootless_0.9-8_iphoneos-arm64e.deb
-Size: 1887008
-MD5sum: 96ab8bf96058e41aa7647099132b0325
-SHA1: 
-SHA256: ffa5f4f97dac88e0223dadbe751b44292c6cc9dffb34b04b82f7388106cef4ec
-
 Architecture: iphoneos-arm64
 Author: donk
 Description: 联通首页整页重构，粉红新版面只留话费、流量、语音和常用入口，清爽直达。
@@ -4085,30 +3608,6 @@ Size: 4944
 MD5sum: 02e0fe414ecd462f0069c3f027a65c81
 SHA1: 
 SHA256: 772c5f465541bdf3d26f112234dc97bad37b11f28e938daf03776f5addfcb5be
-
-Name: MoreLinesNotifications
-Package: com.cydiageek.morelinesnotifications
-Priority: optional
-Depends: mobilesubstrate, firmware (>= 8.0)
-Version: 1.0.5
-Architecture: iphoneos-arm64e
-Description: Increase the Lines for the Notifications!为通知增加更多的行，显示更多的通知！
-Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
-Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
-Sponsor: thebigboss.org <http://thebigboss.org>
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Author: CydiaGeek <lucaluca86@aol.com>
-Section: Tweaks
-Tag: purpose::extension
-Installed-Size: 179
-dev: lucaluca86
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.cydiageek.morelinesnotifications_1.0.5_iphoneos-arm64e.deb
-Size: 4660
-MD5sum: fe8caade2db1c73653f92191f2474098
-SHA1: 
-SHA256: 44777d90061c435fd1c98d25214c636e6bec97e5a4a149c839e234b981ed7acd
 
 Package: com.dada.hidedoubaopip
 Name: HideDoubaoPiP
@@ -4344,24 +3843,6 @@ Size: 46104
 MD5sum: c4642e97c20bda75718fce77b2857d0a
 SHA1: 
 SHA256: 9ab2ac2c1aaae6bf00633bf779e8d69283b7c8d329f0042b9095dd5f7e21e395
-
-Package: com.dao.donut
-Name: Donut 图标通知角标
-Description: 桌面图标通知角标变成空心小圆圈，自适应颜色。
-Maintainer: daodao
-Author: daodao
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Conflicts: com.noisyflake.cozybadges, com.yourepo.b4db1r3r3p0.ocd, com.b4db1r3.ocd, com.dao.ocd, com.dao.ocd5lite, com.dao.ocd5, com.sini921.donut
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/Donut.png
-Architecture: iphoneos-arm64e
-Version: 2.0.2
-Installed-Size: 380
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.dao.donut_2.0.2_iphoneos-arm64e.deb
-Size: 44924
-MD5sum: 4f3ba98ef34aba90fcee19d83b3c96bd
-SHA1: 
-SHA256: 23aaa3e5687b61cf7b256e07a4a46483535cf6e8a90c3b5fa4c17b8eb5ea1c58
 
 Package: com.dao.keybar
 Name: KeyBar
@@ -5009,24 +4490,6 @@ Size: 95736
 MD5sum: 2f1d1152f385dc3fbbcf5a5a867b0496
 SHA1: 
 SHA256: 4c9d42b24cd13e614a2ccb4cbc6ff74eaa0381b7ed76c6f29035b76859afb29d
-
-Package: com.eliofeghali.souvenir
-Name: Souvenir
-Description: Lockscreen customization tweak!
-Maintainer: Elio Feghali
-Author: Elio Feghali
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Version: 1.14
-Installed-Size: 596
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.eliofeghali.souvenir_1.14_iphoneos-arm64e.deb
-Size: 92172
-MD5sum: aea7c67d5e7ce523f2f3e893871d03e4
-SHA1: 
-SHA256: 967e9332eefbcacfefe435ac324265917380e3ad22323e9de9770c05e561ef95
 
 Package: com.eolnmsuk.antidarksword
 Name: AntiDarkSword
@@ -6028,25 +5491,6 @@ MD5sum: 01349854b7d6ec121d506c022089854b
 SHA1: 
 SHA256: ce15460ba6fa9a7d1eaf1dab1da8b9acc78f66aed0d7c358c582258be70a691c
 
-Package: com.hoangdus.konban
-Name: KonbanXV
-Depends: mobilesubstrate, ws.hbang.common (>= 1.11), firmware (>= 15.0), com.opa334.altlist, preferenceloader
-Conflicts: me.nepeta.konban, com.nicho1asdev.konban
-Description: An app in "Today" view. Rewritten for iOS 15 and 16 by HoangDus.KonbanxV1插件：主要功能是替换负一屏。桌面首页向右滑动，会打开所选择的App，而不是负一屏的小组件。
-Maintainer: HoangDus
-Author: HoangDus, nicho1asdev, Nepeta
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.1
-Installed-Size: 580
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hoangdus.konban_1.0.1_iphoneos-arm64e.deb
-Size: 43032
-MD5sum: dcf593d35a2d5cce43653e9f8d59b07d
-SHA1: 
-SHA256: b007fb5993b7cb0c089ec2e8129b48846a5188bec551c7ee0639bb5027daa3c1
-
 Package: com.hoangdus.lowpowersleep
 Name: 锁屏自动低电量
 Description: 锁屏时自动打开低电量模式
@@ -6378,22 +5822,6 @@ MD5sum: b3dab9c99bf5583954889d6ece72dc46
 SHA1: 
 SHA256: d482f247dc2209c578725b4f88f202c77404c1abe275dc21adbf3ef7f609cc38
 
-Package: com.huayuarc.floating-view
-Version: 1.0
-Section: Tweaks
-Depends: sudo
-Architecture: iphoneos-arm64e
-Name: Floating-view
-Author: Huayuarc
-Maintainer: Huayuarc
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/Floating-View.jpg
-Description: Floating-view 插件配置，所有的配置文件下载后均在/var/mobile/Documents目录下。
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.huayuarc.floating-view_1.0_iphoneos-arm64e.deb
-Size: 3816
-MD5sum: 083eed459a944f81d8edb9f2f7ca2a61
-SHA1: 
-SHA256: 5c66a64963bbc1fcde29e38d16b60f690bba4987da792d60bc599e0512543f58
-
 Package: com.huayuarc.gtok
 Name: GTok
 Description: GTok for TikTok by t.me/g_tweaks (Rootless)
@@ -6469,23 +5897,6 @@ MD5sum: ca69fe4432f4b7b76e8077d99ef366ea
 SHA1: 
 SHA256: 2f04daf8adf9f9deb80432f7703233227ec2ee89318c88645ea19dd2095f8b03
 
-Package: com.huayuarc.lt-zj-noads
-Name: 联通智家 NoAds
-Author: Huayuarc <xuanhua880@gmail.com>
-Description: 联通智家去除启动广告
-Depends: mobilesubstrate
-Maintainer: Huayuarc <xuanhua880@gmail.com>
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 0.0.1
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/ltzj.jpg
-Installed-Size: 216
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.huayuarc.lt-zj-noads_0.0.1_iphoneos-arm64e.deb
-Size: 4024
-MD5sum: cef0fea99fdd7065b897b0d1475c4c7c
-SHA1: 
-SHA256: 3c7f4b3cedac3fcd328ca09fe672ae927895eefe454f9cdbace43a0315a301ac
-
 Package: com.huayuarc.picturemodule16
 Name: 控制中心图片视频模块
 Description: 适配 iOS 16 的原版风格图片与视频控制中心模块，内置自动互斥注册桥。
@@ -6536,22 +5947,6 @@ Size: 1232
 MD5sum: 937640d45fefb9123ded64911867df18
 SHA1: 
 SHA256: 3f6bd3ce0a16a65573d91d711674398f551e4d60a8fb3704c6a0d68648312cf1
-
-Package: com.huayuarc.swipeextenderx
-Version: 1.0
-Section: Tweaks
-Depends: sudo
-Architecture: iphoneos-arm64e
-Name: Swipeextenderx
-Author: Huayuarc
-Maintainer: Huayuarc
-Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
-Description: Swipeextenderx 插件配置，所有的配置文件下载后均在/var/mobile/Documents目录下。
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.huayuarc.swipeextenderx_1.0_iphoneos-arm64e.deb
-Size: 1236
-MD5sum: 5e5a278cbc52c4b21e38ef6d71eb8fcc
-SHA1: 
-SHA256: a1d40b6a7176c1934414da933b9fc19229e9403a3da8dbbe871dc36333aabb7a
 
 Package: com.huayuarc.systempro
 Name: Systempro
@@ -6636,24 +6031,6 @@ Size: 3296
 MD5sum: 62f685ab7f4de1e0d6925c3baf0a601a
 SHA1: 
 SHA256: 63968f90fbed123a8321751f5143b12145205a48f648acc2e1a3065f4170a870
-
-Package: com.hx.shihua
-Name: SilkCursor 键盘光标
-Depends: mobilesubstrate
-Description: 光标丝滑。qq172942805
-Maintainer: 半生年华
-Author: 半生年华
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/shihua.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hx.shihua_1.0_iphoneos-arm64e.deb
-Size: 3460
-MD5sum: 55533a4bd9fb0bd5f20740cfda0d8676
-SHA1: 
-SHA256: b896ee96ef9922f71c2019f2fcdf5e5c269e7bd05b00cf689bb050771d247aac
 
 Package: com.iamdega.uiscroller
 Name: UIScroller
@@ -6884,23 +6261,6 @@ Size: 39012
 MD5sum: 7f41db7e2531acaa3de04eeea147039c
 SHA1: 
 SHA256: 9d97447fbabcba1504152614b8ad6bfa0a16e7622f13461ac09a4d549e9b4075
-
-Package: com.iosdump.filzacarplugin
-Name: FilzaCarPlugin
-Description: 提取与修改 Assets.car 资源 (Filza 插件)
-Maintainer: iosdump
-Author: iosdump
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 10644
-Pre-Depends: rootless-compat(>= 0.9)
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/Filza.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.iosdump.filzacarplugin_1.0.0_iphoneos-arm64e.deb
-Size: 5324896
-MD5sum: 72eb2e03d3446430c95593c0dfd4f1f3
-SHA1: 
-SHA256: 870249163d893867fc53c77d11017a2b1213ec86f9919a8929bc8f3c9384ab4d
 
 Package: com.iosdump.freegrid
 Name: FreeGrid 桌面图标随意摆放
@@ -8007,23 +7367,6 @@ MD5sum: b532c79963852abf78bae97c56954cec
 SHA1: 
 SHA256: 8dc265a125629b5338ea9067c1e1bf66bc965de7f3f7dac0f9c26e34704a5496
 
-Package: com.jzksnsjswkw.feemcrack
-Name: Feemcrack
-Description: An awesome MobileSubstrate tweak!
-Maintainer: jzksnsjswkw
-Author: jzksnsjswkw
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Version: 0.0.1
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/feem.jpg
-Installed-Size: 136
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jzksnsjswkw.feemcrack_0.0.1_iphoneos-arm64e.deb
-Size: 2868
-MD5sum: 4be4004583bf1453f45c090b508c02f1
-SHA1: 
-SHA256: cac3f4c1d3ee8bbd87353128b29793736294c2f48ecc82e03c8d60fb03f4cdc4
-
 Package: com.kdt.unrestrictmirroring
 Name: UnrestrictMirroring
 Description: Enables iPhone Mirroring while unlocked and Device Hub remote control ios 18.0+ 解锁设备时继续使用 iPhoneMirroring，并启用 Device Hub 远程控制。
@@ -8145,26 +7488,6 @@ MD5sum: 7558a2b16548e4ddb25a38db9b94ab1f
 SHA1: 
 SHA256: c66cf8ce3939af88ffa126ef3cf0a978a50d79038b8175bf908729c109c8e3c7
 
-Package: com.lenglengyu.ghallownetwork
-Name: Allow Network
-Author: lenglengyu
-Description: 国行手机自动允许使用网络。
-Depends: mobilesubstrate
-Maintainer: lenglengyu <lenglengyu@126.com>
-Architecture: iphoneos-arm64e
-Section: Tweaks
-Depiction: https://repo.lenglengyu.top/packageInfo/ghallownetwork.html
-Sileodepiction: https://repo.lenglengyu.top/packageInfo/ghallownetworksileo
-Version: 0.0.1
-Installed-Size: 152
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lenglengyu.ghallownetwork_0.0.1_iphoneos-arm64e.deb
-Size: 7972
-MD5sum: 61e194e670f34229b51875af4d1328c6
-SHA1: 
-SHA256: 34a8f9fc9e3aba8002dc4aae0318546217d480d272bcc2c6b2aee8ed1395b9da
-
 Package: com.liam.chatgbefree
 Name: ChatGBeFree 绕过 GPT
 Description: 让 iOS 16 可以使用旧版 ChatGPT
@@ -8269,24 +7592,6 @@ Size: 143552
 MD5sum: 6d4fba5476a410f8edab1741551e737b
 SHA1: 
 SHA256: 488d802cf42d1d158162a3a05f4a56295d781d9f37ababf71afaca572411f488
-
-Package: com.llld.fugap
-Version: 2.2.4
-Section: Tweaks
-Description: Adjust the blank part of the control center and hide the status bar调节控制中心空白部分以及隐藏状态栏_________仅测试，有问题请卸载
-Maintainer: 来了老弟
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64e
-Installed-Size: 584
-Name: FUGap
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/fugap.jpg
-Author: smokin1337
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.llld.fugap_2.2.4_iphoneos-arm64e.deb
-Size: 180116
-MD5sum: d627e3cf9960486004110be51c3a13ec
-SHA1: 
-SHA256: 22b56dedee7a783429a911260b8bd953a2ff8ace18db7675d5e2d2f944c2b6cb
 
 Author: Local Workspace
 Architecture: iphoneos-arm64
@@ -8427,24 +7732,6 @@ Size: 2644928
 MD5sum: 7826dcfeb5398d67d34810b14c4b6d5d
 SHA1: 
 SHA256: 8d574b1435df2a844b538d7d31c6fd6ccf5b5a4a0ed1024bccc3948ec545ac54
-
-Package: com.lxcloud.WCEhance
-Name: 微信增强
-Version: 2.0-6
-Description: 微信增强,用于优化一些反人类设计和增强功能。
-Section: Tweaks
-Depends: firmware (>= 5.0), mobilesubstrate
-Priority: optional
-Author: huami&Lxcloud
-Maintainer: Lxcloud
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/WeChat.jpg
-Sileodepiction: https://qaq.040207.xyz/sileo.json
-Architecture: iphoneos-arm64e
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lxcloud.wcehance_2.0-6_iphoneos-arm64e.deb
-Size: 2645372
-MD5sum: 317e417883f57c9f48bf74752c6eec4d
-SHA1: 
-SHA256: 66dbe1c0dd833b10842f0cb3339b4190d32326c807d4bb9ef16a83adb3f2d3ea
 
 Package: com.m4fn3.badgecolorfix17
 Name: BadgeColorFix17
@@ -8816,24 +8103,6 @@ Size: 32660
 MD5sum: 9baeec185d9f1ff9a321dd9dda1ac21a
 SHA1: 
 SHA256: e731e32e592a3b1777eed5153ee66fe7a47a226abb7d9ba4676ff8102ff5e5cd
-
-Package: com.mikey820.pleasedontstopthemusic
-Version: 2.2.0
-Architecture: iphoneos-arm64e
-Section: Tweaks
-Maintainer: Mikey <splatmikey@gmail.com>
-Author: Mikey <splatmikey@gmail.com>
-Installed-Size: 191
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
-Name: 请别暂停音乐
-Description: Prevent apps (e.g. Roblox) from pausing your background music 阻止应用程序（例如Roblox）暂停你的背景音乐
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/PleaseDontStopTheMusic.jpg
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.mikey820.pleasedontstopthemusic_2.2.0_iphoneos-arm64e.deb
-Size: 35084
-MD5sum: b14bc10c26aefcb5dd3ec8096d35b280
-SHA1: 
-SHA256: 80bb7a6337b28b8bf870e04294e83b823a6cea453279ccc38faa441b7336ea44
 
 Package: com.mikifp.griddy
 Name: Griddy 图标随意摆
@@ -9610,27 +8879,6 @@ MD5sum: 61c2c1c6a6d714c1fdbf75c3b8861bfe
 SHA1: 
 SHA256: 8c1e9563229f8d9da91a0a68b06f7f9420272b2a301be3e06584a7f4cbbf6bc5
 
-Package: com.mrgcgamer.libgcuniversal
-Name: LibGcUniversal
-Icon: https://sini921.github.io/repo/sileodepiction/icon/libgcuniversal.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/libgcuniversal/js.json
-Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
-Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
-Description: 有些插件需要这个依赖（通过RootHide Patcher转换）
-Maintainer: MrGcGamer
-Author: MrGcGamer
-Section: Tweaks
-Tag: role::developer
-Architecture: iphoneos-arm64e
-Version: 1.7.0
-Installed-Size: 380
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
-Size: 55676
-MD5sum: 5f9cd951d0f7762bafa6ab59f779a901
-SHA1: 
-SHA256: 4ccfa55b8e2e6649f5656590c1dd1903ea5adf800a735960432fd35a0c963aec
-
 Package: com.mrshi.lingdongdao
 Name: 灵动岛自定义
 Depends: mobilesubstrate
@@ -9647,24 +8895,6 @@ Size: 546712
 MD5sum: 4f72adfc77d424a3178095caca58407a
 SHA1: 
 SHA256: f2f11613d68a7eaa397c3a6c472195b4091c98d086b4d74580fe2007b040b8d3
-
-Package: com.mrshi.lingdongdao
-Name: 灵动岛自定义
-Depends: mobilesubstrate
-Description: 给灵动岛的外框内框添加自定义颜色，通知背景颜色等
-Maintainer: MrShi
-Author: MrShi
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.0.0.2-235
-Installed-Size: 2352
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/CCMusic.png
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.mrshi.lingdongdao_1.0.0.2-235_iphoneos-arm64e.deb
-Size: 865222
-MD5sum: 7ce097390d58b31728eb9634ab3c6746
-SHA1: 
-SHA256: 46bd2a37a7e5d10288614f95f1a8ce999cd48ee68c90ec1ecd763f06a63d5577
 
 Package: com.ms.openparticleanimation
 Name: open粒子动画
@@ -9921,26 +9151,6 @@ MD5sum: 04fcc48c0ba7ec3370853b517ec06779
 SHA1: 
 SHA256: 7aaf9250e0828a7f4ceb2d6fa03c84155aa05c6374a01de3540c0f495c8be284
 
-Package: com.nahtedetihw.volvibes
-Name: VolVibes
-Depends: mobilesubstrate, ws.hbang.common, com.spark.libsparkcolourpicker
-Description: Change the Volume Button vibrations, color the Volume HUD, and add volume percent!
-  * VolVibes: Brings customizable haptic feedback to your iPhone’s volume buttons. While not the first tweak to add haptics to the volume keys on modern iPhones, VolVibes packs a solid set of options that greatly enhance configurability and usability.
-  * VolVibes：为 iPhone 音量按钮带来可定制的触觉反馈。VolVibes 并非首个为现代 iPhone 音量按钮添加触觉反馈的插件，但它提供了丰富的自定义选项，大幅提升使用体验与可玩性。
-Maintainer: Ethan Whited
-Author: Ethan Whited
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 3.2
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/VolVibes.jpg
-Installed-Size: 1092
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nahtedetihw.volvibes_3.2_iphoneos-arm64e.deb
-Size: 589736
-MD5sum: a92378519267b509b131487fe41d0bc6
-SHA1: 
-SHA256: fc33586bfa975a331d505aac2cdf6e12f8e627da991c32ef9aa86fb7862e8da3
-
 Package: com.nan.allemand-filza-script
 Name: FilzaScript Allemand
 Section: System
@@ -9957,23 +9167,6 @@ Size: 1084
 MD5sum: 4eb95eb9592913be22c918dc09f29791
 SHA1: 
 SHA256: 14cb3a9719aa4a54024aec370bb720774d06c7ec915de974524b6877c201f757
-
-Package: com.nan.allemand-filza-script
-Name: FilzaScript Allemand
-Section: System
-Maintainer: zhaonan
-Architecture: iphoneos-arm64e
-Version: 0.1.0
-Depends: com.nan.allemand
-Description: 通过 Filza 脚本给旧的 dylib 打补丁，只需选中 dylib 文件然后点击脚本
-Author: zhaonan <invalidunit@icloud.com>
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.allemand/js_f.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.allemand-filza-script_0.1.0_iphoneos-arm64e.deb
-Size: 1084
-MD5sum: ea1a8a03c9ecf7fa976a16ddf39cbe60
-SHA1: 
-SHA256: 1f6a4f0e1b7bdfba9cd9946de59ca7e883d441fe3ffb8bab0eff9f807af375fd
 
 Package: com.nan.bindfs
 Name: mount_bindfs (Dopamine)
@@ -9993,24 +9186,6 @@ MD5sum: 9e2d5d177993138c50fe19af9111342c
 SHA1: 
 SHA256: 1212861b6a57194656ba62938decf98c83d45a75c7aba7c6c77a9d0036f32043
 
-Package: com.nan.bindfs
-Name: mount_bindfs (Dopamine)
-Version: 0.5.5-1
-Section: System
-Architecture: iphoneos-arm64e
-Author: 无尽伤痛都锁进黑夜 & zhaonan
-Maintainer: 无尽伤痛都锁进黑夜 & zhaonan
-Conflicts: mobilesubstrate (= 999)
-Depends: coreutils, sed, plutil, firmware (>> 14.0)
-Description: 以 bindfs 挂载文件夹的 cli 工具
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_terminal.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.bindfs_0.5.5-1_iphoneos-arm64e.deb
-Size: 13104
-MD5sum: 2364ec201f328b6252a83429a977a753
-SHA1: 
-SHA256: 81d87cfba22763e74b110e3c1e08d98ec9b7429bad42e59ad8824c08fa708a8c
-
 Package: com.nan.deb
 Name: deb
 Section: System
@@ -10027,23 +9202,6 @@ Size: 4272
 MD5sum: 7560c1d40502e125f34c312de9dcf5b7
 SHA1: 
 SHA256: 3e54a8d2a90a26cc3d6b469f9c7d8572416ed912f169142883e17ba2904c6374
-
-Package: com.nan.deb
-Name: deb
-Section: System
-Maintainer: zhaonan
-Architecture: iphoneos-arm64e
-Version: 0.3.0
-Depends: coreutils, sed, findutils
-Description: deb 工具，普通解压，普通打包，批量解压，批量打包，提取已安装软件包，deb 信息查看
-Author: zhaonan <invalidunit@icloud.com>
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_terminal.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.deb_0.3.0_iphoneos-arm64e.deb
-Size: 4248
-MD5sum: 0351913d291e4d503e1dc47869351550
-SHA1: 
-SHA256: a2a4606953af9da2660af6e258ccffccb12fb30d6c10acf7135e205b76c093e1
 
 Package: com.nan.deb-filza-script-b
 Name: FilzaScript deb -b
@@ -10062,24 +9220,6 @@ Size: 1152
 MD5sum: 2f047e0c1fe9847f6fa4db145d9c749f
 SHA1: 
 SHA256: ad0aba25a4c3e6eb837253760d7fef4b3d116efd95edc5cf99e240e345abc633
-
-Package: com.nan.deb-filza-script-b
-Name: FilzaScript deb -b
-Section: System
-Maintainer: zhaonan
-Architecture: iphoneos-arm64e
-Version: 0.1.0
-Pre-Depends: com.tigisoftware.filza64bit | com.tigisoftware.filza
-Depends: com.nan.deb
-Description: deb 扩展，Filza 脚本，打包 deb，打包有 deb 的目录
-Author: zhaonan <invalidunit@icloud.com>
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js_b.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.deb-filza-script-b_0.1.0_iphoneos-arm64e.deb
-Size: 1148
-MD5sum: c5e7ec91ce97618a6a0425539ba35848
-SHA1: 
-SHA256: 73707aac8b0fc04a8cc5c6de0d087dbc46162353238c4aeabbfcd6ee2f32d20b
 
 Package: com.nan.deb-filza-script-b-gzip
 Name: FilzaScript deb -b gzip
@@ -10101,26 +9241,6 @@ MD5sum: 618d51c39cb5897ebc238592cf4e136b
 SHA1: 
 SHA256: 51430814715dee5d57be4e1762bd6c1716e276a8bc6d9009a2e002b8bd39ac63
 
-Package: com.nan.deb-filza-script-b-gzip
-Name: FilzaScript deb -b gzip
-Section: System
-Maintainer: zhaonan
-Architecture: iphoneos-arm64e
-Version: 0.1.0
-Pre-Depends: com.tigisoftware.filza64bit | com.tigisoftware.filza
-Depends: com.nan.deb
-Conflicts: com.nan.deb-filza-script-b, com.nan.deb-filza-script-b-xz
-Provides: com.nan.deb-filza-script-b
-Description: deb 扩展，Filza 脚本，打包 deb，打包有 deb 的目录
-Author: zhaonan <invalidunit@icloud.com>
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js_b.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.deb-filza-script-b-gzip_0.1.0_iphoneos-arm64e.deb
-Size: 1188
-MD5sum: 6591480f5e2af758205f3104b275b75d
-SHA1: 
-SHA256: ffe93f5f3fe72ed3fdca31b0c030955d15c7f068d08c011eac247b7ecc3751b2
-
 Package: com.nan.deb-filza-script-b-xz
 Name: FilzaScript deb -b xz
 Section: System
@@ -10141,26 +9261,6 @@ MD5sum: 5411b91eb9c4acf1ce605c9f9035c555
 SHA1: 
 SHA256: 264e54dbabb9d537b8a24fddb5c570cf39183704db5ec1d850ac45a195a7e9de
 
-Package: com.nan.deb-filza-script-b-xz
-Name: FilzaScript deb -b xz
-Section: System
-Maintainer: zhaonan
-Architecture: iphoneos-arm64e
-Version: 0.1.0
-Pre-Depends: com.tigisoftware.filza64bit | com.tigisoftware.filza
-Depends: com.nan.deb
-Conflicts: com.nan.deb-filza-script-b, com.nan.deb-filza-script-b-gzip
-Provides: com.nan.deb-filza-script-b
-Description: deb 扩展，Filza 脚本，打包 deb，打包有 deb 的目录
-Author: zhaonan <invalidunit@icloud.com>
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js_b.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.deb-filza-script-b-xz_0.1.0_iphoneos-arm64e.deb
-Size: 1188
-MD5sum: b5a6eae30dad97b3c43c66dc16f30a22
-SHA1: 
-SHA256: a709303baee25b5fe06dea89860d18874bb5ede8582f5033370e350986b50866
-
 Package: com.nan.deb-filza-script-r
 Name: FilzaScript deb -r
 Section: System
@@ -10179,24 +9279,6 @@ MD5sum: 08e92946ee2a97fe9786686c3bcfd644
 SHA1: 
 SHA256: 5f30bb3237db2227e050d6831eda701828d9ede1e2cefb77046a0357368b0697
 
-Package: com.nan.deb-filza-script-r
-Name: FilzaScript deb -r
-Section: System
-Maintainer: zhaonan
-Architecture: iphoneos-arm64e
-Version: 0.1.0
-Pre-Depends: com.tigisoftware.filza64bit | com.tigisoftware.filza
-Depends: com.nan.deb
-Description: deb 扩展，Filza 脚本，可用于解决 Filza 无法解压无文件的 deb
-Author: zhaonan <invalidunit@icloud.com>
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js_r.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.deb-filza-script-r_0.1.0_iphoneos-arm64e.deb
-Size: 1208
-MD5sum: 53042828c45769fb1c9c6bed02e4e953
-SHA1: 
-SHA256: 4488b76ce6d589e1949221b6f2aafbd745ad4f8738f46be9db8175e46ecf4a77
-
 Package: com.nan.debd
 Name: debd
 Section: System
@@ -10213,23 +9295,6 @@ Size: 4704
 MD5sum: d9ebf3100717e18764df42496191af57
 SHA1: 
 SHA256: 5a415dceeeee8a45d3d0037ebe6d734731eb3d4bd7169e83f3f57cb4ec080f0a
-
-Package: com.nan.debd
-Name: debd
-Section: System
-Version: 0.4.0
-Architecture: iphoneos-arm64e
-Author: zhaonan <invalidunit@icloud.com>
-Maintainer: zhaonan
-Depends: coreutils, sed, gawk, curl, zstd, xz-utils, bzip2, gzip, text-cmds, ncurses-bin, file, jq
-Description: 轻量 deb 下载工具，不支持付费才能下的插件
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.debd/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_terminal.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.debd_0.4.0_iphoneos-arm64e.deb
-Size: 4684
-MD5sum: cf2b99df72486179ccbb25ae48329cd2
-SHA1: 
-SHA256: 4e00939c9de4f3af49801c680b8229a26334e5e6a9e042b7c7a3b7074b107fff
 
 Package: com.nan.disablelowpoweralerts
 Name: Disable LowPower Alerts
@@ -10249,24 +9314,6 @@ MD5sum: bdc14d687e50608df5d0b036bbb09b69
 SHA1: 
 SHA256: b3c36f22c84176cbab3a5729563bb07bbda3b1834e9f6874b89160a5504bf832
 
-Package: com.nan.disablelowpoweralerts
-Name: Disable LowPower Alerts
-Version: 0.1.0
-Section: System
-Architecture: iphoneos-arm64e
-Author: zhaonan
-Maintainer: zhaonan
-Pre-Depends: firmware (>= 9.0)
-Depends: plutil | com.bingner.plutil
-Description: 禁用低电量弹窗
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.disablelowpoweralerts/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.disablelowpoweralerts_0.1.0_iphoneos-arm64e.deb
-Size: 1192
-MD5sum: 2102326cfd0e32b6dbb3eee09b34a824
-SHA1: 
-SHA256: cf47177de8a4f3e8b24b35fcfee50d3288e49492767efe0ef0aed1d1b33ed8d2
-
 Package: com.nan.disablesblockaftercrash
 Name: Disable SB Lock After Crash
 Version: 0.1.0
@@ -10285,24 +9332,6 @@ MD5sum: b867fdb0c07ec47bc005c311cfe6165d
 SHA1: 
 SHA256: e969983e93589fa146b79343a26666db1b1a463859f1d2860dd4401f0b583b28
 
-Package: com.nan.disablesblockaftercrash
-Name: Disable SB Lock After Crash
-Version: 0.1.0
-Section: System
-Architecture: iphoneos-arm64e
-Author: zhaonan
-Maintainer: zhaonan
-Pre-Depends: firmware (>= 7.0)
-Depends: plutil | com.bingner.plutil
-Description: 禁用 SpringBoard 崩溃后自动锁定的策略
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.disablesblockaftercrash/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.disablesblockaftercrash_0.1.0_iphoneos-arm64e.deb
-Size: 1212
-MD5sum: a781c69342f226b5b990ab0763e63a0c
-SHA1: 
-SHA256: 8898e753b91373230845b2fcffe266d0119e4749771aa5db860e8947272792fe
-
 Package: com.nan.disableupdates
 Name: Disable Updates
 Section: System
@@ -10319,23 +9348,6 @@ Size: 1100
 MD5sum: 94f905e2fa0502dcb9a67534e2891cc5
 SHA1: 
 SHA256: 18cae7eaafeb0536c2cb866abdec3a5ab049a6d867c6eba36d43101488692110
-
-Package: com.nan.disableupdates
-Name: Disable Updates
-Section: System
-Author: zhaonan
-Maintainer: zhaonan
-Architecture: iphoneos-arm64e
-Version: 0.1.1
-Pre-Depends: file-cmds
-Description: 通过锁定 /var/MobileSoftwareUpdate/MobileAsset/AssetsV2 来阻止系统更新
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.disableupdates/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.disableupdates_0.1.1_iphoneos-arm64e.deb
-Size: 1108
-MD5sum: 0bb4c96638eddbdfbe915de390a6e4d2
-SHA1: 
-SHA256: 05b87cf2dc52d7c8b48356e6a58d0411ff079f987d9dcbcb08b04987f2c3b54a
 
 Package: com.nan.dpkg-fill-daemon
 Name: dpkg-fill daemon
@@ -10355,24 +9367,6 @@ MD5sum: 1edfa434f258cfca7488c3b93d52e675
 SHA1: 
 SHA256: 1ea5c79b96f85253c927b0e8982fa40e3d9e1fbadf498b88301638e9ded54e41
 
-Package: com.nan.dpkg-fill-daemon
-Name: dpkg-fill daemon
-Version: 0.1.0
-Section: System
-Architecture: iphoneos-arm64e
-Author: zhaonan
-Maintainer: zhaonan
-Conflicts: com.nan.dpkg-fill-triggers
-Pre-Depends: com.nan.dpkg-fill
-Description: 一个自动触发器，可以被多数插件安装时触发，拉起 dpkg-fill 进行自动填充丢失的值
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.dpkg-fill/js_daemon.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.dpkg-fill-daemon_0.1.0_iphoneos-arm64e.deb
-Size: 1904
-MD5sum: ef6fd3293b4d830cd79e9d5bc810797a
-SHA1: 
-SHA256: 7e1010054174d88810c32df67b18226120a10ba82dda700b034502a62f910497
-
 Package: com.nan.enableccmutemodule
 Name: Enable CC MuteModule
 Version: 0.2.0
@@ -10390,23 +9384,6 @@ MD5sum: 0f25eff8d29be6ec664f1edc8d6dabaa
 SHA1: 
 SHA256: 3eb00d0a288172a6bcbf4ce2e8ea200bbfbbfaa98444af7cd3f1c99b3d5aaf45
 
-Package: com.nan.enableccmutemodule
-Name: Enable CC MuteModule
-Version: 0.2.0
-Section: System
-Architecture: iphoneos-arm64e
-Author: zhaonan <invalidunit@icloud.com>
-Maintainer: zhaonan
-Depends: firmware (>> 11.0)
-Description: 激活原生 iPhone 控制中心静音模块
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.enableccmutemodule/js.json
-Icon: https://invalidunit.github.io/sileodepiction/com.nan.enableccmutemodule/image.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.enableccmutemodule_0.2.0_iphoneos-arm64e.deb
-Size: 1236
-MD5sum: a60af7ce011b2951ba0e24740c12d432
-SHA1: 
-SHA256: d4de1127d84aee7fadc402b19333028f5660b256fb7b297b013ac0a6e46e8299
-
 Package: com.nan.givemedeb
 Name: Give me deb
 Version: 0.3.1
@@ -10423,23 +9400,6 @@ Size: 2236
 MD5sum: 449d7197aa22e9116487e5d926d754c4
 SHA1: 
 SHA256: b01f314c4c6da2d342c5154e9661c499075826b26f956b1411bf595724496d54
-
-Package: com.nan.givemedeb
-Name: Give me deb
-Version: 0.3.1
-Section: System
-Architecture: iphoneos-arm64e
-Author: zhaonan <invalidunit@icloud.com>
-Maintainer: zhaonan
-Depends: coreutils, sed, gawk
-Description: 尝试保存 apt 缓存目录下所有 deb
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.givemedeb/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.givemedeb_0.3.1_iphoneos-arm64e.deb
-Size: 2204
-MD5sum: d35aa5776e1aefc49cd9ff25521c088f
-SHA1: 
-SHA256: 096f27e05ceed359406d33534f6e9f150c70b512b450c9662fcb8512a10ad968
 
 Package: com.nan.givemedebx
 Name: Give me deb X
@@ -10459,24 +9419,6 @@ MD5sum: 61023b0f2de9a8554c9793871d1c57c3
 SHA1: 
 SHA256: 7577e98abfcd859cc115d0a7e9f562198f5cc9f4fa4a79aadc767bbcf89d5c14
 
-Package: com.nan.givemedebx
-Name: Give me deb X
-Version: 0.1.0
-Section: System
-Architecture: iphoneos-arm64e
-Author: zhaonan <invalidunit@icloud.com>
-Maintainer: zhaonan
-Conflicts: com.nan.givemedeb
-Depends: coreutils, sed, gawk
-Description: 通过劫持 dpkg 的方式获取每一个途径 dpkg 的 deb
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.givemedeb/js_x.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.givemedebx_0.1.0_iphoneos-arm64e.deb
-Size: 1332
-MD5sum: e73b2f3220c872b7d4481ddc39beac1d
-SHA1: 
-SHA256: b04c392fa0d83e9ea14a5373a17f9f751345704d64a83b0f1ca1b228ec4d6e91
-
 Package: com.nan.localhostssh
 Name: Local SSH
 Version: 0.3.2
@@ -10494,24 +9436,6 @@ Size: 1604
 MD5sum: 7b1d18cb2e4378ed793035a56b761761
 SHA1: 
 SHA256: ab07880f0e3e7a91304a314448c48d6b17e7330d49eaf95bbcd5423ac4fffc8e
-
-Package: com.nan.localhostssh
-Name: Local SSH
-Version: 0.3.2
-Section: System
-Architecture: iphoneos-arm64e
-Author: zhaonan
-Maintainer: zhaonan
-Pre-Depends: sed, openssh-server | openssh
-Depends: plutil | com.bingner.plutil | com.ericasadun.utilities
-Description: 仅为 iOS 本地 SSH 访问启用 2222 端口
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.localhostssh/js.json
-Icon: https://invalidunit.github.io/sileodepiction/com.nan.localhostssh/image.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.localhostssh_0.3.2_iphoneos-arm64e.deb
-Size: 1612
-MD5sum: 30f19f6431d47092ee7e6f8a27f87c32
-SHA1: 
-SHA256: 3a6c221bec6470774dba45b8e88b4bd3d8216289eb84d61c01d1b0ab1b62add7
 
 Package: com.nathan.dynamicnotland
 Name: DynamicNotLand
@@ -10547,23 +9471,6 @@ MD5sum: 9a7e17272aa10e1a165d61bc0f792758
 SHA1: 
 SHA256: 9a39b5f367dfe1bb79654c8267eaa76f5438c14b3abb02677c34312899597eb3
 
-Package: com.necromancy.tweak
-Name: Necromancy
-Description: 增强 iOS 原生墓碑机制。通过 Jetsam 优先级与内存阈值调整，防止系统杀后台应用，减少耗电发热。安全稳定，不干预进程状态。 感兴趣可以加 QQ 群。2059 28931
-Maintainer: colorBlack
-Author: colorBlack
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Version: 1.2.6
-Installed-Size: 1200
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/Necromancy.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.necromancy.tweak_1.2.6_iphoneos-arm64e.deb
-Size: 341636
-MD5sum: 5e895c193af672fd942250a5097cb3fd
-SHA1: 
-SHA256: 357ce4a231665042a807d6ebdb5908e500e5178861e271a1309818ed23ca922e
-
 SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.awemefullscreen
 Package: com.netskao.awemefullscreen
 Name: AwemeFullScreen
@@ -10581,25 +9488,6 @@ Size: 191648
 MD5sum: e6c0a5ad24979c2ef52d79e4f49ec7a0
 SHA1: 
 SHA256: 2c065c1bc8d8218ffc89e3e3ec74e8202545ae316c9208fdeeb0c0e84ab5e2e0
-
-SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.awemefullscreen
-Package: com.netskao.awemefullscreen
-Name: AwemeFullScreen
-Depends: firmware (>= 12.0), mobilesubstrate
-Description: Aweme HomePage Full Screen. Supported only for version 35.0.0 and above
-Maintainer: Nets
-Author: Netskao
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.3-7
-Installed-Size: 448
-Pre-Depends: rootless-compat(>= 0.9)
-Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/douyin.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.netskao.awemefullscreen_1.3-7_iphoneos-arm64e.deb
-Size: 192060
-MD5sum: 1a72872f58f14e2828e7c1949281965e
-SHA1: 
-SHA256: f9c255322d35acd60da7dd95fb94b37a5fc5d541bfbe11782b01e103952f07ae
 
 Package: com.netskao.batterycycletime
 Name: 电池周期
@@ -10735,25 +9623,6 @@ MD5sum: ee1a6f1021c2dab4bceecfb4dfe03d1d
 SHA1: 
 SHA256: fe03b04cf0227cd289db6a9fd8bd68f527c3cbba820959ff1671f113cb0cfb06
 
-SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.cclifttowake
-Package: com.netskao.cclifttowake
-Name: CCLiftToWake
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
-Description: Quickly enable or disable Wake on Lift from Control Center, Support iOS15+
-Maintainer: Nets
-Author: Netskao
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.1-1
-Installed-Size: 172
-Pre-Depends: rootless-compat(>= 0.9)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.netskao.cclifttowake_1.1-1_iphoneos-arm64e.deb
-Size: 16536
-MD5sum: 1223af01b812481cd7d701e7f745fbd9
-SHA1: 
-SHA256: f6eb0587da019e8d843875da9d5702b419638679cfe457550c5e0934711408df
-
 SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.ccquantumultxswitch
 Package: com.netskao.ccquantumultxswitch
 Name: CCQuantumultXSwitch
@@ -10772,44 +9641,4 @@ Size: 703744
 MD5sum: 4c51781c36486846fd4638ba3537f10b
 SHA1: 
 SHA256: 7eae7a1d1b74fe0f3de02a4789444569516aec36a55f5fad5eaf5dfa863c22d1
-
-Package: com.opa334.ccsupport
-Name: CCSupport
-Depends: mobilesubstrate, firmware (>=11.0)
-Provides: com.ioscreatix.silo
-Replaces: com.ioscreatix.silo
-Conflicts: com.ioscreatix.silo
-Description: Support tweak for CC modules!
-Maintainer: opa334
-Author: opa334
-Section: Tweaks
-Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
-Architecture: iphoneos-arm64e
-Version: 1.3.13-2-15+debug
-Installed-Size: 716
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/CCSupport-1.3.13-2-15+debug-iphoneos-arm64e.deb
-Size: 78138
-MD5sum: c08c9a3794e51d9d6ec64434f812b2ce
-SHA1: 
-SHA256: 51ff0060cb88235b1e098b8c5a550ed6280313ed29b42d5d4c809109b0e498bc
-
-Package: com.tsangbaby.randomiconsflip
-Name: Random Icon Flip
-Depends: firmware (>= 15.0), mobilesubstrate
-Description: Randomly flips visible Home Screen icons. Swift-core rewrite for iOS 15 and later.
-Maintainer: Tsangbaby
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/RandomIconFlip.png
-SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.randomiconsflip/depiction.json
-Conflicts: net.limneos.randomiconsflip
-Replaces: net.limneos.randomiconsflip
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 0.0.7
-Installed-Size: 156
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/Random Icon Flip-0.0.7-iphoneos-arm64e.deb
-Size: 29688
-MD5sum: 45b2d45d71fbc4f179070da46cab3772
-SHA1: 
-SHA256: fc8c156266220d1514ad09801926c0c2c35d75deecf24cb0e16c93b17ff8cf6b
 
