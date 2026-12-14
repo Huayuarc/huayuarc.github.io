@@ -6619,6 +6619,44 @@ MD5sum: a54f731fdf57480f2970555f49303b35
 SHA1: 1b900c263e07c5627aeebbe578b0ac0f6ef63d5b
 SHA256: 8b93f722a9472b044f97154407da75e92da46b0e6bd93c414432ca3bf3881117
 
+Package: com.crctdd.pyvideo
+Name: PyVideo
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Architecture: iphoneos-arm64
+Version: 0.0.7
+Installed-Size: 6532
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.pyvideo-0.0.7-rootless.deb
+Size: 1667916
+MD5sum: b09f3fa43df32bd3b07a7018fa5c7323
+SHA1: e47095ef88f1c704825912cc628eeff39897b657
+SHA256: ecfd80379adf017b6533c0b32fb8d7c0c110c43f7c117530d9b1516fd914d2bb
+
+Package: com.crctdd.pyvideo
+Name: PyVideo
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Architecture: iphoneos-arm64e
+Version: 0.0.7
+Installed-Size: 6528
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.pyvideo-0.0.7-roothide.deb
+Size: 1667004
+MD5sum: 67ac74cb373a6881eb31705aafac0953
+SHA1: 546a4f06770584ef773cb922dd33b53cd454c2c6
+SHA256: 4c03b78267f16bb6945d73172ce540ef22647c89289bbf6add77e650cb0fc121
+
 Package: com.crctdd.sharingx
 Name: SharingX
 Description: iOS17接收隔空投送弹出系统分享面板 (照片/视频 除外)，不直接跳转；无设置项。(仅iOS 17.0+使用)
@@ -6686,6 +6724,38 @@ Size: 88264
 MD5sum: 84822d92de4b344ae0fe3c676acb96e2
 SHA1: 
 SHA256: bbbe440a5a00822b7138f21b102878da98a0dfc6283d8e2a635f6554291a58bc
+
+Package: com.crctdd.shorbar
+Name: ShortBar
+Depends: mobilesubstrate, preferenceloader
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Installed-Size: 684
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.shorbar-1.0.3-rootless.deb
+Size: 114336
+MD5sum: 4ad9a6d3ba3e7ce99d8ee0c8aaaf3ed9
+SHA1: cf8839445c770923d6b25775461e462ad8b53e1f
+SHA256: d69072c4dd0401a92e1f99ad36b7df8abdbfd7b9c762ebd1f97874c43a299451
+
+Package: com.crctdd.shorbar
+Name: ShortBar
+Depends: mobilesubstrate, preferenceloader
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Installed-Size: 684
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.shorbar-1.0.3-roothide.deb
+Size: 114572
+MD5sum: bfef8a70b8b29299728f800709db4bec
+SHA1: df71145cce26cbd2ea298ccb350f8f746e89c546
+SHA256: fabb65c606d5c7b5345e7c07857232d26bf44b7643758d9a6e0ec08dba8cfd35
 
 Package: com.crctdd.stayalivelite
 Name: StayAlive Lite
@@ -16657,6 +16727,42 @@ Size: 816660
 MD5sum: a70866b716e15643167fc6e29d44c0f7
 SHA1: db6ca800c8bd371229503e0f9c15b354971495f1
 SHA256: 9a9771d2ed8930d69e9de21599c88dfe225010027b709d0baf6c1e1b3ec6b9c6
+
+Package: com.mlgm.clippa
+Name: Clippa
+Description: 截图与悬浮贴图工具。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Priority: optional
+Author: mlgm
+Maintainer: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Architecture: iphoneos-arm64
+Version: 1.2.1
+Installed-Size: 5368
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.mlgm.clippa-1.2.1-rootless.deb
+Size: 807012
+MD5sum: 34207dd2b8e4502821e50898dd44b9cf
+SHA1: f569e5c0b8ee05c3dc77a91bf03c10366c7174a0
+SHA256: fd3d5e159317a67ce625c20f49c7fadbbc7d13a6c9d5eb639d6b4d85cc39f6f5
+
+Package: com.mlgm.clippa
+Name: Clippa
+Description: 截图与悬浮贴图工具。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Priority: optional
+Author: mlgm
+Maintainer: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Installed-Size: 5372
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.mlgm.clippa-1.2.1-roothide.deb
+Size: 809348
+MD5sum: ee5fda241554e41ca04f1ae3464ceadd
+SHA1: 785f3849e76e8d61c07af30a2d3fd3c71e134626
+SHA256: 785f9068e8f2c94ab810767a4c373b17486f86ef792232fd285016f3cd3c8d37
 
 Package: com.mlgm.clippa.shells
 Name: Clippa 图片资源包
@@ -31329,42 +31435,6 @@ Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 Depends: firmware (>= 15.0), preferenceloader
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 Architecture: iphoneos-arm64
-Version: 0.7.0
-Installed-Size: 2976
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.galaxy-0.7.0-rootless.deb
-Size: 664892
-MD5sum: 59096ad9af7ebe4d153a9cf3fb221e10
-SHA1: edbd326a154a47dbe727ec2fa86c0f488d6aab2c
-SHA256: b46487471101956cb6a9220b9c98aead601314a9bf7277f3b9af38e84e4b6aed
-
-Package: com.tsangbaby.galaxy
-Name: Galaxy
-Description: Independent circular app launcher for iOS 15 and later.
-Maintainer: Tsangbaby
-Author: Tsangbaby
-Section: Tweaks
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Depends: firmware (>= 15.0), preferenceloader
-SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-Architecture: iphoneos-arm64e
-Version: 0.7.0
-Installed-Size: 2976
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.galaxy-0.7.0-roothide.deb
-Size: 663752
-MD5sum: d4121116a2a7e1fee9f65e25bb050250
-SHA1: 3f9b17fcd98b7d6d6451e0b8c6851d9fe26ea6e4
-SHA256: 6bb9fa270b675b93f407cbba784c06102500058d45388fc54cfaac9b41f96011
-
-Package: com.tsangbaby.galaxy
-Name: Galaxy
-Description: Independent circular app launcher for iOS 15 and later.
-Maintainer: Tsangbaby
-Author: Tsangbaby
-Section: Tweaks
-Icon: https://tsangbaby.github.io/Icon/Galaxy.png
-Depends: firmware (>= 15.0), preferenceloader
-SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
-Architecture: iphoneos-arm64
 Version: 0.9.6
 Installed-Size: 3260
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.galaxy-0.9.6-rootless.deb
@@ -31498,6 +31568,42 @@ Size: 772260
 MD5sum: 6524bda85ffdd01cd3f15489dd0c581f
 SHA1: 2cc5f4b929df7408fcfb805be926275ecffeea73
 SHA256: 89a3f7bbccb4fac6e521669608573ac017431e02556558deeff616ab2a23888e
+
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 3212
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.galaxy-1.2.0-rootless.deb
+Size: 796980
+MD5sum: bbf0aff3e6d499b257b429c66999961a
+SHA1: 61b85b589f5796ca1e1b9d1600f609d7e470a4fc
+SHA256: d96081df1faedf7fdf73d987b8c419a505e1aae1b03aa14a5ea26cc4ff33bc60
+
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Installed-Size: 3212
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.galaxy-1.2.0-roothide.deb
+Size: 796992
+MD5sum: 93f4464655c863a5c5b9840448d768fd
+SHA1: 0d1f9978e469d08077bb7292f0e677fd01bec0b9
+SHA256: 72368081d27e0e2328798274f22f44a0a4da4adfdd6cdbd6cc0e83a73975fa41
 
 Package: com.tsangbaby.kayoko
 Name: Kayoko
@@ -31699,6 +31805,44 @@ Size: 105464
 MD5sum: da9ce9cc806f2f4e2c1099ce3424dbf6
 SHA1: 24e065989176e9d9c831677a43ecbda29dc1df4b
 SHA256: c027162fad812aa896a05a518c35281811430733820df4f18312a398ce43e12a
+
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64
+Version: 1.1.8
+Installed-Size: 556
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pp-1.1.8-rootless.deb
+Size: 107188
+MD5sum: b708d7a0545eeea75c446bdd5ff750a7
+SHA1: 7d9a214b33410d3922d93cdb904d96273743c857
+SHA256: 3bd156eee774dd6ef3512f08c22a8a43fa496489007d4c9a53eeb1f9ce03d408
+
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Installed-Size: 556
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pp-1.1.8-roothide.deb
+Size: 105476
+MD5sum: 566e55e76af4c8a6858ff582e0015205
+SHA1: 5df0e192664c2da9031cf4fea16fdd9ce9c2effb
+SHA256: 9b2c572adfae0ed77b94bcd00ca86d602753cf5d4e3d8e782ec5d2e824e6401c
 
 Package: com.tsangbaby.pulloverx
 Name: PullOver X
@@ -36655,54 +36799,6 @@ SHA1:
 SHA256: 8eeded9b2173f12940479286f6a581219673372634179e2576c8aed0d1326af8
 
 Package: im.mjh.xianyuadblock
-Name: 闲鱼助手 Rootful
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Maintainer: junhong
-Section: Tweaks
-Architecture: iphoneos-arm
-Version: 3.2.7
-Installed-Size: 2584
-Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.2.7-rootful.deb
-Size: 861252
-MD5sum: cec38b6164f16e33abc75b6f4405d23f
-SHA1: 6be28f1ce7f4fb5ca73c7d733b11db43bd9d171c
-SHA256: dcf91550a6e6a10b3c5505b19d1a8459b43350deda066a367ae66478b205b445
-
-Package: im.mjh.xianyuadblock
-Name: 闲鱼助手
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Maintainer: junhong
-Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 3.2.7
-Installed-Size: 2584
-Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.2.7-rootless.deb
-Size: 864500
-MD5sum: 54cf51d1329833d56d6323f157fdcb8c
-SHA1: 73337a24727cd0d1f77696af21a6051f0439300a
-SHA256: 2943888cc2e9faf1e3fcfc2def6ba74bdc522c975f188dc1190f49af005cfa46
-
-Package: im.mjh.xianyuadblock
-Name: 闲鱼助手
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Maintainer: junhong
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 3.2.7
-Installed-Size: 2584
-Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.2.7-roothide.deb
-Size: 864500
-MD5sum: 66a968cef8f0a292261a4f7f960a3967
-SHA1: ca2a590904b647fcac986c4f74cdef53af0abd60
-SHA256: 136bc75792f74398b2b0dc07e3fb30275cbcdaafa96518653fd35ad211174cac
-
-Package: im.mjh.xianyuadblock
 Name: 闲鱼助手
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
@@ -36893,6 +36989,54 @@ Size: 924352
 MD5sum: 2555d4d335dd38eebeac84859142e4a3
 SHA1: ce5b06876386d14c45d9103e31f8bec999c8e9b8
 SHA256: cb44b6c755c623d209435e77007171e28411bda442b5956cd806fa8682d4c3f3
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手 Rootful
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 3.3.3
+Installed-Size: 2764
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.3.3-rootful.deb
+Size: 928536
+MD5sum: ea81d9891f5200471c3f5eefd954e73e
+SHA1: 598520c65d0e1ad8526d461e3ffeb18361007983
+SHA256: 3372b16edd4665443ee668bccb1333e3c53fae32d66d6484c61036d916eefb70
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.3.3
+Installed-Size: 2764
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.3.3-rootless.deb
+Size: 925704
+MD5sum: e97767141d7e3cdc6ac0f22cfb774fe1
+SHA1: 89e0c6836cdc55c0f4791b939e298da760a02cf7
+SHA256: 58ab8929dd22659d03f345d36c8cf262b998861462fc430aeb0f1a348300d1f3
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.3.3
+Installed-Size: 2764
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.3.3-roothide.deb
+Size: 927768
+MD5sum: 23479bcfd8a81266768859207e2d16de
+SHA1: b1e70c4cfc24e251a8362824c1299553338c798c
+SHA256: 807b49591b1c55030f1c43af530c4cd68f0d382a47df5927f6fee7420f3239f1
 
 Architecture: iphoneos-arm64
 Package: im.mjh.xianyuhelper
