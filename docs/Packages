@@ -542,6 +542,25 @@ MD5sum: b39c2907df5421bbf05c593921538247
 SHA1: 
 SHA256: 6badcdbe7dfe726fe6a1af0cbd475b409dc36216a79ca006c00fdc91efd0f03c
 
+Package: cn.octoforce.squidextender
+Name: SquidExtender(激活码版)
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
+Conflicts: com.squidforce.squidextender
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
+Architecture: iphoneos-arm64e
+Version: 3.7.4
+Installed-Size: 9988
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/SquidExtender@2x.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.octoforce.squidextender_3.7.4_iphoneos-arm64e.deb
+Size: 2237480
+MD5sum: 975bf95905d33495033c78032bb38b89
+SHA1: b8fff311a6fd65c7fc6af6bd7190954003ecac2e
+SHA256: 06bfded037c2ffc1b877c79b4832d6b1f31cc1d761a819d0973bbf883d036ba7
+
 Package: cn.octoforce.squidgesturepro
 Name: SquidGesturePro(激活码)
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
@@ -1958,6 +1977,22 @@ Size: 661332
 MD5sum: b615fa0bceba7103e3a16bcfc8b587a2
 SHA1: 
 SHA256: 52799dfaa6ab8c7ad1e2aa1f22129e7555d4d4c867500452848dc474243074d0
+
+Package: com.be-huge.floating-view
+Name: floatingView
+Description: 分屏，不必太复杂，一切从简即可。
+Maintainer: be-huge
+Author: be-huge
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Architecture: iphoneos-arm64e
+Version: 1.6.0-6
+Installed-Size: 3360
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64e.deb
+Size: 648904
+MD5sum: 43570eb4c29b38aa95efb6f5f33c84d1
+SHA1: 379fd14c3f2b522730c9b69de3ccd16225eb43c5
+SHA256: f645c3c8f5a381fdee1f265cb7f9b1de9e2c63c2d08fb0897d6ddfc77302f993
 
 Package: com.be-huge.insulation
 Name: insulation
@@ -9641,4 +9676,45 @@ Size: 703744
 MD5sum: 4c51781c36486846fd4638ba3537f10b
 SHA1: 
 SHA256: 7eae7a1d1b74fe0f3de02a4789444569516aec36a55f5fad5eaf5dfa863c22d1
+
+Package: com.squidforce.copyvault
+Name: CopyVault
+Description: Your Copy Vault, Your Pasteboard
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64e
+Version: 1.9.0
+Installed-Size: 6304
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.copyvault_1.9.0_iphoneos-arm64e.deb
+Size: 1668052
+MD5sum: ca4fc0b1e920f7d9abe8f139086abb0e
+SHA1: 5b5f91c23f429742f419ea99057e9131fcf60e94
+SHA256: a5926e0a2674d3452563ae0404e41c2d6030a01c8aa569b088fd7041fbb38cca
+
+Package: local.qqallinone.control
+Name: QQ彩虹糖
+Version: 9.3.78-1.86
+Architecture: iphoneos-arm64e
+Maintainer: Hao
+Author: Hao
+Section: Tweaks
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.86：修复一些已知问题。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/local.qqallinone.control_9.3.78-1.86_iphoneos-arm64e.deb
+Size: 1334284
+MD5sum: 6975639fde8ec39f87da5078819fd856
+SHA1: 511011ebe3e192b57fe08c3316761ef5cde6106c
+SHA256: 94c7e4df1eca93318b53b237baa89d0001be53489cdb01356e421c0052573f31
 
