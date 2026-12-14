@@ -518,10 +518,10 @@ Version: 1.9.0
 Installed-Size: 6220
 icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/CopyVault@2x.png
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.octoforce.copyvault-1.9.0-rootless.deb
-Size: 1668684
-MD5sum: 5cf2692950c4a200c0afdd255f981c8b
-SHA1: 
-SHA256: 7a36ee951ff3222dd61e9bc603edbc58b796fdc19e0cd96390e36e7cd71a5471
+Size: 1669552
+MD5sum: 8645a0c444ae8358ea94d96aab587d5e
+SHA1: fd0a6230f3583dd048fafde1eb9e99844c960212
+SHA256: b9996fdbbb120fd7b573f0712351985626377c179c8581ea4098e774d5fcdd01
 
 Package: cn.octoforce.squidextender
 Name: SquidExtender(激活码版)
@@ -1380,6 +1380,26 @@ MD5sum: d8f2aaafa4c7b32e55b91cf0f0b736a8
 SHA1: 
 SHA256: 03b81732e4491ec8e95d76e38795cb83f0eb378d6a127d963bab3ca2520f1dd5
 
+Package: com.amywhile.aemulo
+Name: Aemulo
+Description: NFC Frickery
+Maintainer: Amy While <support@anamy.gay>
+Author: Amy While <support@anamy.gay>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Conflicts: com.amywhile.aemulotrial
+Icon: https://elihwyma.github.io/Aemulo/assets/Icon.png
+Header: https://elihwyma.github.io/Aemulo/assets/Depiction-Header.png
+Native-Depiction: https://elihwyma.github.io/Aemulo/NativeDepiction.json
+Architecture: iphoneos-arm64e
+Version: 1.2.5
+Installed-Size: 2224
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.amywhile.aemulo_1.2.5_iphoneos-arm64e.deb
+Size: 616312
+MD5sum: dd3336ad4fcb958393ae1a0b17be1299
+SHA1: 86519ab4a0f01f753ad1b336a0a750ad2d924d1d
+SHA256: 3226bd122b255b5580f627d02fd3c60461fb3d70e24fbe40f979ec55540a2fd7
+
 Architecture: iphoneos-arm64
 Package: com.anthopak.powercuts-rootless
 Name: Powercuts
@@ -1970,13 +1990,11 @@ Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64
 Version: 1.6.0-6
 Installed-Size: 3360
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/floating-view.jpg
-SileoDepiction:https://raw.githubusercontent.com/Wkkyy00/SileoDepiction/refs/heads/main/floatingView.json
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.be-huge.floating-view-1.6.0-6-rootless.deb
-Size: 661332
-MD5sum: b615fa0bceba7103e3a16bcfc8b587a2
-SHA1: 
-SHA256: 52799dfaa6ab8c7ad1e2aa1f22129e7555d4d4c867500452848dc474243074d0
+Size: 661300
+MD5sum: e5c53480348e373e31c3a000eaac6216
+SHA1: 1031aeb68149d6bb950968813a29aa603b178d8f
+SHA256: afde39baa1bb19cf52c4ffef241b8ac5b80bec15b1cce789282d818212f56861
 
 Package: com.be-huge.floating-view
 Name: floatingView
@@ -3410,6 +3428,25 @@ MD5sum: b09f3fa43df32bd3b07a7018fa5c7323
 SHA1: e47095ef88f1c704825912cc628eeff39897b657
 SHA256: ecfd80379adf017b6533c0b32fb8d7c0c110c43f7c117530d9b1516fd914d2bb
 
+Package: com.crctdd.pyvideo
+Name: PyVideo
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Architecture: iphoneos-arm64e
+Version: 0.0.7
+Installed-Size: 6528
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.pyvideo-0.0.7-roothide.deb
+Size: 1668536
+MD5sum: ec116c90f939d174409c8b522573cccb
+SHA1: 5fdcf846968ac7a2d10d56591cc4b26fba91a88d
+SHA256: 2b02ccaaa342960dd1c4c380eb43da7ef652e3cfa1d8bff4cc28c0721a3bfa2d
+
 Package: com.crctdd.sharingx
 Name: SharingX
 Description: iOS17接收隔空投送弹出系统分享面板 (照片/视频 除外)，不直接跳转；无设置项。(仅iOS 17.0+使用)
@@ -3459,6 +3496,22 @@ Size: 114336
 MD5sum: 4ad9a6d3ba3e7ce99d8ee0c8aaaf3ed9
 SHA1: cf8839445c770923d6b25775461e462ad8b53e1f
 SHA256: d69072c4dd0401a92e1f99ad36b7df8abdbfd7b9c762ebd1f97874c43a299451
+
+Package: com.crctdd.shorbar
+Name: ShortBar
+Depends: mobilesubstrate, preferenceloader
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Installed-Size: 684
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.shorbar-1.0.3-roothide.deb
+Size: 114544
+MD5sum: 9051d6fade19e7af07b5aed628c86fb9
+SHA1: bcc6f3ccf3bd15077083eb3afa3263b05268062c
+SHA256: aa091f73d8250f5ea2371ce40d1d7e4fac06320bf0a1ad4ff676a7b7ac066e17
 
 Package: com.crctdd.stayalivelite
 Name: StayAlive Lite
@@ -3544,6 +3597,38 @@ Size: 146540
 MD5sum: 049c3d9a1d45f48e0fafb12d5f514534
 SHA1: 
 SHA256: 463a85e55b202828e092c6d355fb92f941dda2f35ae0cfd7392cd3d4ef421f67
+
+Package: com.crctdd.taplink
+Name: TapLink
+Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 0.0.9
+Installed-Size: 1112
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.taplink-0.0.9-rootless.deb
+Size: 195072
+MD5sum: fe0a7c6dd192d0993e5cb38a331602f3
+SHA1: 69af96abcb3faf51c7a5782fb767808cddb99186
+SHA256: 7805163c556254656980e23d4f7d0f4d1b7f3e42a7f12fe096c47aa32ed120a9
+
+Package: com.crctdd.taplink
+Name: TapLink
+Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 0.0.9
+Installed-Size: 1112
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.crctdd.taplink-0.0.9-roothide.deb
+Size: 196684
+MD5sum: 730832b435741ec25fbba2d94a1ee58d
+SHA1: fb7ac412ff87377779c32a5595d9757d5b2aa3ae
+SHA256: 0c1a0484c92c8ad36e6625c4aa0c8d5c543f8ea28bf6c26119af0e27a768764d
 
 Author: CreatureSurvive <support@creaturecoding.com>
 Architecture: iphoneos-arm64
@@ -4173,6 +4258,26 @@ MD5sum: 037468e9b8389cf1053b01eaf854e31d
 SHA1: d0fe7f73c0ee03bb4328f3c2ecfb0ee17eea5bfc
 SHA256: 38d1c0a58561ae50d74eabcc91329ac478fea38f0210dfbd3429546fbc22a812
 
+Package: com.doimty.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 968
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.insulation-1.0.0-roothide.deb
+Size: 116784
+MD5sum: ebd73e61d15c215fb9b79fdd3917cad5
+SHA1: 2a0a9c1d8c64debdd24b12babc7f828bf223d480
+SHA256: 579427dcc2041c93e1f39b46fbda71a0c7d6e7f424bb219064428eef69ace08b
+
 Package: com.doimty.nrmanager
 Name: NR Manager
 Depends: mobilesubstrate, com.opa334.ccsupport
@@ -4241,6 +4346,23 @@ MD5sum: fedb7e29aac0c95a762031c9902e147b
 SHA1: d9455a8a76544e7d8916bc856d6a4c9865745032
 SHA256: 8bfc053a947855d3381c13e55f60e18c60c1fcd60a476054dd62cfebc2664505
 
+Package: com.doimty.urlschemeguard
+Name: URL Scheme Guard Core
+Description: Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery.
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Tag: purpose::uikit, compatible::ios14
+Architecture: iphoneos-arm64e
+Version: 0.6.3.1
+Installed-Size: 1704
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.urlschemeguard-0.6.3.1-roothide.deb
+Size: 312776
+MD5sum: 6fa64b4bdb655fab3125fe59af87956c
+SHA1: b4747311f8eb548c3f79fcab487face81f294f90
+SHA256: 7aed687d1b0334dc2b8863a37373ff1d2309e000e23877750363dd40d3068c60
+
 Package: com.doimty.vedette
 Name: Vedette
 Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
@@ -4300,6 +4422,26 @@ Size: 402804
 MD5sum: 16e4b16ac7ec58d7522cf4f1b77113c1
 SHA1: 323cdbf6a40225dc8fd07b77507032a1c9e179b0
 SHA256: 04e79fd8159b4eb0ea4626fa1725d112240becba8be94151505f79743f14ffab
+
+Package: com.doimty.vedette
+Name: Vedette
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Architecture: iphoneos-arm64e
+Version: 1.2.3
+Installed-Size: 1976
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.vedette-1.2.3-roothide.deb
+Size: 394680
+MD5sum: 4306bd62b79d5934e933c7e31c4711e4
+SHA1: 7db9a7f064b2c73fe9d4f1b1a46eb96e8ce61ff8
+SHA256: 1b6fcadf758c3563f8ff4556c7f6e7f3a3a903945154df28af1ede57d8ebf1ba
 
 Package: com.Doki.wxkeyboarduihook
 Name: 微信输入法自定义
@@ -5154,6 +5296,24 @@ Size: 14308
 MD5sum: 255d477085eb764cc969e21fa967fae8
 SHA1: 
 SHA256: 20e6285cb4ef1b5930c87e04250e74125be717b9aa640fcc73037494ecc6167f
+
+Package: com.hang.squidgesturepro-ios17fix
+Name: 乌贼手势 iOS 17 补丁
+Description: 修复SquidGesturePro在iOS17状态栏不生效与启动快捷指令时导致的安全模式。
+ 不生效就把手势内总开关跟小开关重新开启一下，有问题请卸载。
+Maintainer: 航
+Author: 航
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
+Conflicts: com.codex.squidgesture17fix
+Architecture: iphoneos-arm64e
+Version: 2.3
+Installed-Size: 92
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hang.squidgesturepro-ios17fix-2.3-roothide.deb
+Size: 15004
+MD5sum: 8d16db9be0e049338b70ca714af74cb4
+SHA1: 0518e8015ebce02e24447a9ce16be96501721aa1
+SHA256: 71e13485078bfc3dc046c33fd953330315212f4fbda32066bbf5bf3c330e78cf
 
 Package: com.hang.tubiao
 Name: 锁屏时间自定义
@@ -6899,32 +7059,73 @@ MD5sum: 882779a1f081ead9cecaa1326bdd7170
 SHA1: 20993bcc11a9e8448fc20f0e5c87f8eda724aac7
 SHA256: 7acd2685430263f5b2c8bbed0e4f982131e37beba2edbdd601ba4ff29b9b1e62
 
-Package: com.jiboteng.weatherclock
-Name: 时间卡片
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
 Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 15.0)
-Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
 Maintainer: 季伯腾
 Author: 季伯腾
-Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
-  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
-  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
-  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
-  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
-  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
-  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
-  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
-  触发热区可在设置中微调位置尺寸，带红色预览。
-  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Architecture: iphoneos-arm64
-Version: 2.3.4
-Installed-Size: 1020
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.weatherclock-2.3.4-rootless.deb
-Size: 212660
-MD5sum: e1af611565be8fc4e74fa52ae59648e5
-SHA1: 50c07dc7979bc9112d17ab0ca0172dd5b05a47a9
-SHA256: dcda0fee737c189aba729f8a23eb53e427fa21c0c79dfbbb6971c4ef7eb0fb7b
+Version: 2.0.4
+Installed-Size: 576
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.prefsorganizer-2.0.4-rootless.deb
+Size: 102740
+MD5sum: 4052967f8de1ad7572683cf0e0e26bd7
+SHA1: c33db739981516d773dbb6bf28d27d9147e6b744
+SHA256: 1e096f12d7b017c1b77533bce6fbcfb87aa3fb9a25a25a685f0f07bcef50d1d4
+
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Architecture: iphoneos-arm64e
+Version: 2.0.4
+Installed-Size: 576
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.prefsorganizer-2.0.4-roothide.deb
+Size: 102828
+MD5sum: 47bbce1ff8533b1545a90f6d90d9be95
+SHA1: bd82466e8e752a663d1ab7c2bbbea5d0a68ebe9d
+SHA256: 5d505e19d9c46a361ec1d4de75ee1ec723cd88fbe57bf9aa9860b83fc0e3e992
+
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Description: 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.screenshot-1.0.6-rootless.deb
+Size: 73224
+MD5sum: 960917a4bfafce41dc4cb368f540bed2
+SHA1: 73708d39a84be0b8683310e50b816db95507d7e1
+SHA256: d5cf8d28446aeab71924d99f0a8991805f5cb06f1c411f6700899291c9c07935
+
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Description: 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.screenshot-1.0.6-roothide.deb
+Size: 73200
+MD5sum: cc175b537dc88cb214fbfe3797ad8dea
+SHA1: 23fa85ec3b0253f6d044396aa888762030b3c788
+SHA256: d2f921a4f476834e143057c808724d0183dd8d5138e07050b241ea33903ac64a
 
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
@@ -7033,6 +7234,60 @@ Size: 356028
 MD5sum: 0222385b9370c05aa33f411afc34679c
 SHA1: cbaa920e210e56b91932962f760bff8a964a8945
 SHA256: 5dec74c170e8254de2e9482cda1fa7c28ef2c5bbca48a647ec082be1a1869e57
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64
+Version: 2.3.17
+Installed-Size: 1852
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.weatherclock-2.3.17-rootless.deb
+Size: 357988
+MD5sum: 6d2639ce13f27257aace155a839ccb10
+SHA1: 18e0fee5988bac468f32575e0c6b3ae8689a8475
+SHA256: 5799ac3a3cfcec83df1e2811df9cd586ddb4e520fc9f2a94b992e53f769f271a
+
+Package: com.jiboteng.weatherclock
+Name: 时间卡片
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+SileoDepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+Maintainer: 季伯腾
+Author: 季伯腾
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Architecture: iphoneos-arm64e
+Version: 2.3.17
+Installed-Size: 1852
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.weatherclock-2.3.17-roothide.deb
+Size: 357688
+MD5sum: 07ab8b4a4d6ff87971d37ff82e5c4adc
+SHA1: ae1f8127c94e7810278bc109e012975429e6735e
+SHA256: 6916d30bd621756905706b640d8280472a20c1daa887e97c8fc1a7bbc42fdf38
 
 Package: com.jiuyue.lightisle
 Name: 灵动岛手电筒
@@ -8469,6 +8724,24 @@ MD5sum: 34207dd2b8e4502821e50898dd44b9cf
 SHA1: f569e5c0b8ee05c3dc77a91bf03c10366c7174a0
 SHA256: fd3d5e159317a67ce625c20f49c7fadbbc7d13a6c9d5eb639d6b4d85cc39f6f5
 
+Package: com.mlgm.clippa
+Name: Clippa
+Description: 截图与悬浮贴图工具。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Priority: optional
+Author: mlgm
+Maintainer: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Installed-Size: 5372
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.mlgm.clippa-1.2.1-roothide.deb
+Size: 808048
+MD5sum: 1fea1c81244b15948467b66f01c08904
+SHA1: 99795b17d20c2ecbb03e43e03201a258d4d10d95
+SHA256: 72639be464f84b8f3502e29cac525bcbc8aca9901aed652cd95a75a90fd50d84
+
 Package: com.mlgm.clippa.shells
 Name: Clippa 图片资源包
 Description: Clippa 带壳截图所使用的机壳图片
@@ -9677,6 +9950,40 @@ MD5sum: 4c51781c36486846fd4638ba3537f10b
 SHA1: 
 SHA256: 7eae7a1d1b74fe0f3de02a4789444569516aec36a55f5fad5eaf5dfa863c22d1
 
+Package: com.sbcpu.floating
+Name: 灵动监测
+Maintainer: MoWang
+Author: MoWang
+Description: 灵动监测：CPU、帧率、电池和系统状态浮窗；长按查看详细数据，支持充电管理、插件注入规则扫描与功能分类。保留系统与硬件热安全保护。（移除温控）
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 6.6.9
+Installed-Size: 2936
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sbcpu.floating-6.6.9-roothide.deb
+Size: 478104
+MD5sum: 378aa669e69c4cc4e3f1e60ac09c2e01
+SHA1: 26989bb413b310257975053b70ae8225834c3bc6
+SHA256: 39eee3dbd4e830a7d5fefa5ba40d198bad6c962b06b29a559949663c769edeb0
+
+Package: com.sini921.randommagic
+Name: RandomMagic
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-4
+Installed-Size: 532
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.randommagic-0.0.1-4-roothide.deb
+Size: 82616
+MD5sum: 42da199f7dcc4373a1df24973a97ea9c
+SHA1: 6913bb0cd8d15dced84288e092ad7d66a0fba882
+SHA256: 437ff8cffe801b853d5567d08aac144341b2b6bcfe88507646c8069de6987b04
+
 Package: com.squidforce.copyvault
 Name: CopyVault
 Description: Your Copy Vault, Your Pasteboard
@@ -9688,10 +9995,112 @@ Architecture: iphoneos-arm64e
 Version: 1.9.0
 Installed-Size: 6304
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.copyvault_1.9.0_iphoneos-arm64e.deb
-Size: 1668052
-MD5sum: ca4fc0b1e920f7d9abe8f139086abb0e
-SHA1: 5b5f91c23f429742f419ea99057e9131fcf60e94
-SHA256: a5926e0a2674d3452563ae0404e41c2d6030a01c8aa569b088fd7041fbb38cca
+Size: 1665512
+MD5sum: cf3b55029008f81116e7d7838799cf6a
+SHA1: ad3d4cf407052002ebde6529d8502b6c38fe825a
+SHA256: 33e21f9cd5ce4ba3af826fb5d7dad7767ab572e703e8a009eb2a6984e1d059d1
+
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64
+Version: 1.1.8
+Installed-Size: 556
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pp-1.1.8-rootless.deb
+Size: 107068
+MD5sum: 21c75a44c9f193968d6a92ee382673ba
+SHA1: 66bbfcf7220d20061fc07114a299c719c1b733f2
+SHA256: 5069a602d2f023d4cfd1dc7d764506c24b13c2574f5007355d0ce079de17d4b4
+
+Package: com.tsangbaby.pp
+Name: PP Battery
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Description: Beautiful battery but pp.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Installed-Size: 556
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pp-1.1.8-roothide.deb
+Size: 105424
+MD5sum: 821b6760e8c2942ecff964860f3a7f01
+SHA1: 60b416681dcf722bcc7cb1d0d29bfc4c383dc881
+SHA256: 2f1874808147cf2f2e9ded9a2ba219de8da3a031faed97301a8d601131ce97ce
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.3.3
+Installed-Size: 2764
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xianyuadblock-3.3.3-roothide.deb
+Size: 925908
+MD5sum: 70f9e71a0be3c41fdba96d17ad6043a5
+SHA1: e97ca0d2c0e069312af35de3bfc4160889f03cc7
+SHA256: d631d7a2f4f1a5c3be2be4babc4b9b7cd11311e23d1341de14e8b141dbeb6384
+
+Package: local.qqallinone.control
+Name: QQ彩虹糖
+Version: 9.3.78-1.74
+Architecture: iphoneos-arm64e
+Maintainer: Hao
+Author: Hao
+Section: Tweaks
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/local.qqallinone.control-9.3.78-1.74-roothide.deb
+Size: 1310964
+MD5sum: 6c4ee4011d71d5c1f69e2a23a25e6a6c
+SHA1: 0388125378b53136666b20fb698956e4ab603c62
+SHA256: 341bd111990104ab6b678e0be54391de1778503158a6fcac529061c96cf07fa8
+
+Package: local.qqallinone.control
+Name: QQ彩虹糖
+Version: 9.3.78-1.86
+Architecture: iphoneos-arm64
+Maintainer: Hao
+Author: Hao
+Section: Tweaks
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.86：修复一些已知问题。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/local.qqallinone.control-9.3.78-1.86-rootless.deb
+Size: 1334388
+MD5sum: 11fb878c4b1a60480e470aa872274487
+SHA1: 4d0ad2573ad01d5d5348e6f88b9f54fae659c5d1
+SHA256: 77b232799a2e1cb5377a4766d02d01a966dd785b9451909b004569f0edfbe7ca
 
 Package: local.qqallinone.control
 Name: QQ彩虹糖
