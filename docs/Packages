@@ -4222,6 +4222,22 @@ Maintainer: doimty
 Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
 Depends: firmware (>= 15.0)
 Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.4-3
+Installed-Size: 304
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.fiona-0.4-3-roothide.deb
+Size: 5688
+MD5sum: c85daa8826071069d7a6b4f78ffce07c
+SHA1: be6f9d104956a07b23a925a685556e6c794f6923
+SHA256: 1120d23f96255e683de5d5d44c106f254bf6e1ae735f4891afca8c5e088fa3ea
+
+Package: com.doimty.fiona
+Name: Fiona
+Author: doimty
+Maintainer: doimty
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Depends: firmware (>= 15.0)
+Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 0.4-4
 Installed-Size: 304
@@ -4230,6 +4246,92 @@ Size: 5268
 MD5sum: 0c5e8cb11145c5f3f52185cd435bc884
 SHA1: 6357e67e8b23a43c573fde67c72ae7f5e1930fb8
 SHA256: 4323ed900695c07cf0782269a082399929ce3481e7eb6f5306541eab24344cf2
+
+Package: com.doimty.fiona
+Name: Fiona
+Author: doimty
+Maintainer: doimty
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Depends: firmware (>= 15.0)
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.4-4
+Installed-Size: 304
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.fiona-0.4-4-roothide.deb
+Size: 5212
+MD5sum: bc43b99e860d07cbbdd3786ebaa82916
+SHA1: 484f15baf6eb17f378a35fcd2e16fb194eba77ea
+SHA256: 91a2cdc089b7dfd0926b83c48fd8a7c131d639db56f33a980843ca07cd7a452c
+
+Package: com.doimty.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 968
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.insulation-1.0.0-roothide.deb
+Size: 117136
+MD5sum: 7671d80a6bcda1e9d2a128f1e2aade11
+SHA1: 36c9fd9863dcc67b2987f33d3e980b993dfe112b
+SHA256: b4c9c08535d156a153c08376ca83b390586c5c8e75d971c172be7d82251832eb
+
+Package: com.doimty.norecentsdock
+Name: NoRecentsDock
+Description: 开启 iPad 风格浮动 Dock、关闭最近应用（Recents）、应用内不呼出 Dock。iOS 15-16 roothide，安装即生效。
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Maintainer: 灰灰
+Author: 灰灰
+Section: Tweaks
+Tag: supports::roothide
+Architecture: iphoneos-arm64e
+Version: 1.3.0
+Installed-Size: 72
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.norecentsdock-1.3.0-roothide.deb
+Size: 4296
+MD5sum: 79fad068f26d6b3d7405a0e94df27b87
+SHA1: ba4552c794c6133fc6e1cd677cc82211aa35cf69
+SHA256: 24f737081ad752525ae7d6e36f1b234fe76da88149c694e5887650fcf6a86457
+
+Package: com.doimty.norecentsdock
+Name: NoRecentsDock
+Description: 开启 iPad 风格浮动 Dock、关闭最近应用（Recents）、应用内不呼出 Dock。iOS 15-16 roothide，安装即生效。
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Tag: supports::roothide
+Architecture: iphoneos-arm64e
+Version: 1.3.1
+Installed-Size: 72
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.norecentsdock-1.3.1-roothide.deb
+Size: 4296
+MD5sum: b01e22d576a004df872d64ea5bbec1d7
+SHA1: b02066c59e5a9297f761263b766a58930b89a68d
+SHA256: 83da62f20b983a75e0f7d11627a5d933f6377b11cd75e6827a3defc4bcfeebe6
+
+Package: com.doimty.nrmanager
+Name: NR Manager
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: Select NR bands and view live serving status in Control Center
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.7.5
+Installed-Size: 1688
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.nrmanager-1.7.5-roothide.deb
+Size: 273692
+MD5sum: bad0a3484a9513bfc3e4be47dee479bc
+SHA1: e565268bcda01361a8e999f2a2cbc78e62cfa818
+SHA256: 9fc86052765df1779cc906a23a23697da8e835165a44494443cd43341fc4fc3b
 
 Package: com.doimty.nrmanager
 Name: NR Manager
@@ -4253,6 +4355,22 @@ Depends: mobilesubstrate, com.opa334.ccsupport
 Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
 Maintainer: doimty
 Author: doimty
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.0.8
+Installed-Size: 1484
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.nrmanager-2.0.8-roothide.deb
+Size: 220600
+MD5sum: 87527c4283b48492eae1d2a4f4fe8044
+SHA1: 66ae601c32df2733dde7985f23882b1e1b4c6a0a
+SHA256: e7cffb559ded93bc0869b6107aae5cefb61bfc90bdaa3fec12d723e6f5c280a3
+
+Package: com.doimty.nrmanager
+Name: NR Manager
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Maintainer: doimty
+Author: doimty
 Section: Control Center (Modules)
 Architecture: iphoneos-arm64
 Version: 2.0.9
@@ -4262,6 +4380,56 @@ Size: 229212
 MD5sum: 3554b955b73af090cdaf825c4d00a932
 SHA1: 90cbe3356b8fb3b2cd849c3de00b553d7a455d97
 SHA256: 14e4cebaf485c6aa2f84b1fae13af0ee794fa141558e80f0cefe585ff53976ca
+
+Package: com.doimty.nrmanager
+Name: NR Manager
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.0.9
+Installed-Size: 1548
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.nrmanager-2.0.9-roothide.deb
+Size: 237248
+MD5sum: 43e0396d41519ecb0cae74739b76acee
+SHA1: 2e2305a7c5601579ce5070e771d4beae3b0ee830
+SHA256: 2ec86b6e3145f7981bd124eee3feceaec0b5226b1ed3244335e5c9a1424720dc
+
+Package: com.doimty.promotion
+Name: ProMotion 120Hz
+Author: doimty
+Description: Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13 Pro and above only.
+Depends: mobilesubstrate
+Maintainer: doimty
+Section: Tweaks
+Tag: supports::roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.7
+Installed-Size: 236
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.promotion-1.0.7-roothide.deb
+Size: 25912
+MD5sum: b94bfe05a6f45bb22435622c97622c80
+SHA1: 51f2e35526e8f2932d75c0031cd4c23bc4b1364f
+SHA256: a54df666d5e949abf942a3fa9766e140f7330af4b6b0382e2dc280660291b9ae
+
+Package: com.doimty.promotion
+Name: ProMotion 120Hz
+Author: doimty
+Description: Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13 Pro and above only.
+Depends: mobilesubstrate
+Maintainer: doimty
+Section: Tweaks
+Tag: supports::roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Installed-Size: 236
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.promotion-1.0.8-roothide.deb
+Size: 26052
+MD5sum: c5ea70e79ac3c6b7c11fa13a5f866f9a
+SHA1: af7a2dd35d69925edfad26ba8cbc33cb118963b3
+SHA256: 9d5edf70d42ed703eba03f2db887802b5db03ce34af3fc41db26145e1a7c4dfc
 
 Package: com.doimty.promotion
 Name: ProMotion 120Hz
@@ -4308,13 +4476,30 @@ Section: Tweaks
 Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
 Tag: purpose::uikit, compatible::ios14
 Architecture: iphoneos-arm64e
+Version: 0.6.2
+Installed-Size: 1216
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.urlschemeguard-0.6.2-roothide.deb
+Size: 195200
+MD5sum: 7aaa382468051f81ca479789c691ef66
+SHA1: 35891fb0ba9e5ddecd3ee0fc53cd2c5c9a921a92
+SHA256: 982054e420ab0d79815e855c8bc806ad9d248c570b8b6aa1e8b9af280dbb999c
+
+Package: com.doimty.urlschemeguard
+Name: URL Scheme Guard Core
+Description: Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery.
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Tag: purpose::uikit, compatible::ios14
+Architecture: iphoneos-arm64e
 Version: 0.6.3.1
 Installed-Size: 1704
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.urlschemeguard-0.6.3.1-roothide.deb
-Size: 312776
-MD5sum: 6fa64b4bdb655fab3125fe59af87956c
-SHA1: b4747311f8eb548c3f79fcab487face81f294f90
-SHA256: 7aed687d1b0334dc2b8863a37373ff1d2309e000e23877750363dd40d3068c60
+Size: 313120
+MD5sum: c5d2a53623f36ab3021190df10bae90c
+SHA1: 47d1bcd302e7c741bbc2ad635dde5b9bcb290abc
+SHA256: 1bf6f558ac089f81cc6b105c9b5aa7af73e7deda841a7a5cef1d6bef560248c4
 
 Package: com.doimty.vedette
 Name: Vedette
@@ -4391,10 +4576,10 @@ Architecture: iphoneos-arm64e
 Version: 1.2.3
 Installed-Size: 1976
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.vedette-1.2.3-roothide.deb
-Size: 394680
-MD5sum: 4306bd62b79d5934e933c7e31c4711e4
-SHA1: 7db9a7f064b2c73fe9d4f1b1a46eb96e8ce61ff8
-SHA256: 1b6fcadf758c3563f8ff4556c7f6e7f3a3a903945154df28af1ede57d8ebf1ba
+Size: 394316
+MD5sum: 67377d59a8ae7a4a607f606e3a003cb2
+SHA1: d83f3258f44cfc27510523a7edbd7dc006741e2e
+SHA256: f1ec1c8a433074f6d15a1db786a4b631ac40978acf0f25b629e26914095a5cec
 
 Package: com.Doki.wxkeyboarduihook
 Name: 微信输入法自定义
@@ -6372,6 +6557,24 @@ Size: 5928
 MD5sum: 8e22574c60fc449a36615e37542079b6
 SHA1: 
 SHA256: c1fec6984b12e0e6454d4c14e54578203a02a70342110642efd5ad92e6bbb70d
+
+Package: com.imkpatil.homebarsizer
+Name: HomeBarSizer
+Description: 调节 iOS 底部 HomeBar 的宽度、高度和圆角。iOS 15+ roothide 适配版，设置即时生效。
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Tag: supports::roothide
+Icon: https://doimty.github.io/icons/com.imkpatil.homebarsizer-1.3.2.png
+Architecture: iphoneos-arm64e
+Version: 1.3.3
+Installed-Size: 172
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.imkpatil.homebarsizer-1.3.3-roothide.deb
+Size: 16068
+MD5sum: b66343401d570e714b62ba4ce18cea5d
+SHA1: 29cf9152dbc5fc527ea0b99ab5858b5999fc89aa
+SHA256: 57c746aa4de3499db455153f1a72914f2c064b8a46aaf1827700fd52c2a3fa61
 
 SileoDepiction: https://jailrepo.initnil.com/api?Package=com.initnil.flreadercrack
 Package: com.initnil.flreadercrack
@@ -10085,6 +10288,22 @@ MD5sum: 4c51781c36486846fd4638ba3537f10b
 SHA1: 
 SHA256: 7eae7a1d1b74fe0f3de02a4789444569516aec36a55f5fad5eaf5dfa863c22d1
 
+Package: com.root.noicisland
+Name: NoIsland
+Description: 富佬装穷专用插件，假装自己是没岛的穷逼15系统。ps：仅供16+富佬用，15的穷逼别用，否则用了穷上加穷。
+Maintainer: root
+Author: root
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 0.15
+Installed-Size: 76
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.root.noicisland-0.15-roothide.deb
+Size: 6992
+MD5sum: e11aa821a86ae200e0fbd0e5ba11a099
+SHA1: 53a7fc1cd645368976b6751c20bb6f8135fbfed4
+SHA256: 3bb9797572799c90e234933eb8eab89edc75c506fded3ff6c1bcf040df55cab9
+
 Package: com.sbcpu.floating
 Name: 灵动监测
 Maintainer: MoWang
@@ -10100,6 +10319,44 @@ Size: 478104
 MD5sum: 378aa669e69c4cc4e3f1e60ac09c2e01
 SHA1: 26989bb413b310257975053b70ae8225834c3bc6
 SHA256: 39eee3dbd4e830a7d5fefa5ba40d198bad6c962b06b29a559949663c769edeb0
+
+Package: com.sharehotspotvpn.tweak
+Name: VPN热点共享
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+Architecture: iphoneos-arm64e
+Version: 1.4.8
+Installed-Size: 1200
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sharehotspotvpn.tweak-1.4.8-roothide.deb
+Size: 120680
+MD5sum: 13d38d281ed2431476143dd9e9ec1581
+SHA1: 48ba1195b786d8565576d12cecbc26227b76bce9
+SHA256: bc2bda4582385e283fb829cee34750e15b9502ce79239e2d1a0753986d4a5622
+
+Package: com.sharehotspotvpn.tweak
+Name: VPN热点共享
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+Architecture: iphoneos-arm64e
+Version: 1.4.9
+Installed-Size: 1200
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sharehotspotvpn.tweak-1.4.9-roothide.deb
+Size: 122428
+MD5sum: 93db37e76233a637751e1852deeba488
+SHA1: 5b6705050e9e02d9598392416f7543e40a593494
+SHA256: d193fcd81b8afb60b7813370efc8d7f1950e48dbdbcd6cd7c3a26623f4dad482
 
 Package: com.sini921.randommagic
 Name: RandomMagic
@@ -10134,6 +10391,24 @@ Size: 1665512
 MD5sum: cf3b55029008f81116e7d7838799cf6a
 SHA1: ad3d4cf407052002ebde6529d8502b6c38fe825a
 SHA256: 33e21f9cd5ce4ba3af826fb5d7dad7767ab572e703e8a009eb2a6984e1d059d1
+
+Package: com.tsangbaby.notchhome
+Name: NotchHome
+Description: Notch Suction Polish For iOS15+
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.notchhome.tweak
+Replaces: com.notchhome.tweak
+Architecture: iphoneos-arm64e
+Version: 0.5.0
+Installed-Size: 296
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.notchhome-0.5.0-roothide.deb
+Size: 43268
+MD5sum: dca1026cb061024cb4593bb4a75c7e71
+SHA1: 7ec7482f36f4b4c79d2eef0aeebef6c0ddbbb086
+SHA256: 0f33168d884f838c1e2c8aef90411ca76051fda4cf3d225b703eb03652af72dc
 
 Package: com.tsangbaby.pp
 Name: PP Battery
@@ -10172,6 +10447,98 @@ Size: 105424
 MD5sum: 821b6760e8c2942ecff964860f3a7f01
 SHA1: 60b416681dcf722bcc7cb1d0d29bfc4c383dc881
 SHA256: 2f1874808147cf2f2e9ded9a2ba219de8da3a031faed97301a8d601131ce97ce
+
+Package: com.xhwy.cellcorner
+Name: 页面圆角
+Description: 微信页面圆角
+Maintainer: 学海无涯
+Author: 剑来
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.2.10
+Installed-Size: 544
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.xhwy.cellcorner-1.2.10-roothide.deb
+Size: 149936
+MD5sum: ec178f5e3bd02f286056354c150aee8b
+SHA1: 9750f994bd039191a3a95f4ad27788eab089b49f
+SHA256: 66d9b51155edd41e4c780c0e1edebfb80dd738471b2039685a1cbf5b9b4bef0a
+
+Package: com.zhuifeng.allowringinmute
+Name: 静音响铃
+Description: 静音模式下接到电话依然正常响铃，其他通知与系统提示音保持静音
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate | ellekit, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 404
+Icon: https://temple002.github.io/zhuifeng/depictions/allowringinmute/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/allowringinmute.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/allowringinmute.html
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zhuifeng.allowringinmute-1.0.0-roothide.deb
+Size: 29268
+MD5sum: 3ee1dd88869e0bb0518f73abb7568299
+SHA1: 8537fbe6d4fb73263a9f1e68beac504cfe3203b9
+SHA256: c271d543ae44ce6f528772e981f40e19acfef8423ddbed8984ac1b6fc0b8adfd
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.5.6
+Installed-Size: 1688
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zhuifeng.dateinfo-1.5.6-roothide.deb
+Size: 284008
+MD5sum: d698d18b165a726304103a0d81a26cb2
+SHA1: 5424677ffbb8f72d29caad6019b42c7056c06724
+SHA256: 0f7b0f5ff651e00efbfa8234209f6a9a0d39b5348e8ed6befd78e393cb116a36
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.5.7
+Installed-Size: 1888
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zhuifeng.dateinfo-1.5.7-roothide.deb
+Size: 301820
+MD5sum: fa8b7bcbb56e1518e09cc229d7bc76a8
+SHA1: da89d79cba1eff3861587f0d52309ab3c30648b5
+SHA256: 78a576fb3bc6d46f4753a7ea1a71a16eb490cfca2a497c1fa1dda72a508d66c6
+
+Package: com.zhuifeng.nobgalbumaccess
+Name: 禁止后台读取相册
+Description: 禁止指定 App 在后台读取相册
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate | ellekit, preferenceloader, com.opa334.altlist
+Icon: https://temple002.github.io/zhuifeng/depictions/icon-nba.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/nobgalbum.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/nobgalbum.html
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 472
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zhuifeng.nobgalbumaccess-1.0.2-roothide.deb
+Size: 48448
+MD5sum: 3c5c79a4945331078a81a11ecd950a74
+SHA1: 8c58bdd92a9d03eacb3bdf8cd1824e411d8ec4d6
+SHA256: 47c4b76b51c5bd2a173578b2d812aff5c1bc2c444d0cb6aada38f51773de7f03
 
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手
@@ -10261,4 +10628,136 @@ Size: 1334284
 MD5sum: 6975639fde8ec39f87da5078819fd856
 SHA1: 511011ebe3e192b57fe08c3316761ef5cde6106c
 SHA256: 94c7e4df1eca93318b53b237baa89d0001be53489cdb01356e421c0052573f31
+
+Package: me.nixuge.networkmanager
+Name: NetworkManagerReborn Roothide
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: Force 2G/3G/4G/5G connection from the Control Center (Roothide build)
+Maintainer: Nixuge, 灰灰
+Author: NoisyFlake, Nixuge, 灰灰
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.4.3
+Installed-Size: 396
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/me.nixuge.networkmanager-1.4.3-roothide.deb
+Size: 35592
+MD5sum: ea3dbbfb43ffa89e0551a4f14f341e68
+SHA1: 022e82f3be393b693bc0e2a0e8088749dce72e18
+SHA256: eab4718fb2d1888313a88f92386789da61f53e34ad2cfbdb8adf994612309151
+
+Package: org.coolstar.libhooker
+Name: libhooker
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Maintainer: Doimty
+Author: CoolStar (libhooker), Doimty (roothide port)
+Section: Tweak Injection
+Priority: optional
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+Architecture: iphoneos-arm64e
+Version: 1.6.9-35
+Installed-Size: 648
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/org.coolstar.libhooker-1.6.9-35-roothide.deb
+Size: 54620
+MD5sum: f72c5ea5219a883c0beab9b6111a9508
+SHA1: 35645058a276a2d63374444abe399755448fc71c
+SHA256: 1b8f6dbe165e7cb0ec35f82fc1f90ec7b97a699b9695cd3260c2283167ae8bd1
+
+Package: org.coolstar.libhooker
+Name: libhooker
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Maintainer: Doimty
+Author: CoolStar (libhooker), Doimty (roothide port)
+Section: Tweak Injection
+Priority: optional
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+Architecture: iphoneos-arm64e
+Version: 1.6.9-36
+Installed-Size: 648
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/org.coolstar.libhooker-1.6.9-36-roothide.deb
+Size: 54944
+MD5sum: c41551522ae033495a852e5df1df3c53
+SHA1: 0fd568e433ad9a5f6b00c409b49f5db0ad1c56b8
+SHA256: e321c9df967ec2979f3934ad1ae991ec7ca5a6fad35e5395619a91a3dab7185b
+
+Package: org.coolstar.libhooker-configurator
+Name: libhooker Configurator
+Version: 1.5.9
+Architecture: iphoneos-arm64e
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/org.coolstar.libhooker-configurator-1.5.9-roothide.deb
+Size: 401844
+MD5sum: e0cb10addff6bd7fc1aa293fce121ed3
+SHA1: 27a1877afe3f668b7b700b534023756abd7e5406
+SHA256: 97092a8c6844a03d1a90a2d048c5295826337763d263e968b9e3c0fbc29a00a1
+
+Package: org.coolstar.libhooker-configurator
+Name: libhooker Configurator
+Version: 1.6.0
+Architecture: iphoneos-arm64e
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/org.coolstar.libhooker-configurator-1.6.0-roothide.deb
+Size: 548644
+MD5sum: 6640a943b8d8d637d52f24f8b2263ba3
+SHA1: 80220d68e28846860ac4e69f351a27537db05848
+SHA256: e609ead10ae5db6b48e5b23d74c8df897147d14a86466e323a8e1ec0d184f4d6
+
+Package: re.frida.server
+Name: Frida
+Version: 16.1.4
+Priority: optional
+Installed-Size: 60104
+Architecture: iphoneos-arm64e
+Description: Observe and reprogram running programs.
+Homepage: https://frida.re/
+Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
+Author: Frida Developers <oleavr@nowsecure.com>
+Section: Tweaks
+Conflicts: re.frida.server64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/re.frida.server-16.1.4-roothide.deb
+Size: 16343764
+MD5sum: a2f227f875e3b36fba85b0b4e834db84
+SHA1: 95a32cd36dffcf2a9499806cddec95a62e3fbb86
+SHA256: ea6c2705b11186998e8818a7d49dd7bfdd0ba2091405f27cb2b2fe9334e71032
+
+Package: re.frida.server
+Name: Frida
+Version: 17.25.1
+Priority: optional
+Installed-Size: 78466
+Architecture: iphoneos-arm64e
+Description: Observe and reprogram running programs.
+Homepage: https://frida.re/
+Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
+Author: Frida Developers <oleavr@nowsecure.com>
+Section: Tweaks
+Conflicts: re.frida.server64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/re.frida.server-17.25.1-roothide.deb
+Size: 23533256
+MD5sum: 129dbc15fc0165442aaab540487794ea
+SHA1: 127e80cd7c6e95816ebf9c1c1c0fcc048275f2f0
+SHA256: 4d8ed8e06c04597ee4ebec917fa589541c2fbdb8d9163fbca4f275dffbe24bfd
 
