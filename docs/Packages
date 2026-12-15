@@ -4616,6 +4616,40 @@ MD5sum: e7dd5d9d660eeb621aafe00f695f4f76
 SHA1: 79310cae3b87e1b034538344bdb93348461ea235
 SHA256: 747b94d54abcd136e01cf3c7cd75dcb6ebc2216297e492178bcb51bbc84b6744
 
+Package: com.dvntm.cc18
+Name: CC18
+Description: Round CC modules replication, like in iOS 18
+Maintainer: dvntm
+Author: dvntm
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (< 18.0)
+Icon: https://raw.githubusercontent.com/dayanch96/CC18/refs/heads/main/Sileo/icon.png
+SileoDepiction: https://raw.githubusercontent.com/dayanch96/CC18/main/Sileo/depiction.json
+Architecture: iphoneos-arm64e
+Version: 0.0.3
+Installed-Size: 152
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.dvntm.cc18-0.0.3-roothide.deb
+Size: 4536
+MD5sum: 3f35120c824ecef5d086724e715acf51
+SHA1: 32ef50c156562b3e905483056b15614a4ab300ac
+SHA256: 399853d1a77d7ea3a2c5fa0abcec0b9da0cb9957ed74f5af09725c9e70d32b9a
+
+Package: com.dvntm.fbo
+Name: FilesBrowsingOnly
+Description: Displays only the Browse tab and hides the tab bar
+Maintainer: dvntm
+Author: dvntm
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.dvntm.fbo-0.0.1-roothide.deb
+Size: 3212
+MD5sum: 3e9dff88477bca8dec26d7509a4448b3
+SHA1: ae8a6576060857a3db7f807be6e0f337a593a160
+SHA256: 0b9a4dbe26fe44506cb3d9c9de3805f61502941eeadf25eaa2f2ca46028e170a
+
 Package: com.dvntm.infuseplus
 Name: Infuse Plus
 Author: dvntm
@@ -6566,6 +6600,24 @@ Maintainer: doimty
 Author: doimty
 Section: Tweaks
 Tag: supports::roothide
+Icon: https://doimty.github.io/icons/com.imkpatil.homebarsizer.png
+Architecture: iphoneos-arm64e
+Version: 1.3
+Installed-Size: 164
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.imkpatil.homebarsizer-1.3-roothide.deb
+Size: 9736
+MD5sum: ccb3140ae33a948354b029da0e662b8d
+SHA1: 0c47c3b1e99eb82a9abc4090c35299d10b7b4373
+SHA256: 8d29e03ba55e12cba30b60aac9b211e73e30010df87616c4ae14cacb9f72746f
+
+Package: com.imkpatil.homebarsizer
+Name: HomeBarSizer
+Description: 调节 iOS 底部 HomeBar 的宽度、高度和圆角。iOS 15+ roothide 适配版，设置即时生效。
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
+Tag: supports::roothide
 Icon: https://doimty.github.io/icons/com.imkpatil.homebarsizer-1.3.2.png
 Architecture: iphoneos-arm64e
 Version: 1.3.3
@@ -8036,6 +8088,21 @@ Size: 978324
 MD5sum: 6397282156615bacc2d65f923a86c3db
 SHA1: 
 SHA256: 85bb64ba81266567442e8a7209153debb2e6ad073d6bd209afedac2081d2f897
+
+Package: com.lclrc.recordanywhere
+Name: RecordAnywhere
+Depends: mobilesubstrate
+Description: enable screen recorder always work even on lock screen
+Maintainer: Muirey03 & lclrc
+Author: Muirey03 & lclrc
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1.0-1
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lclrc.recordanywhere-1.1.0-1-roothide.deb
+Size: 4168
+MD5sum: 7143fb85dac144769c08343439f65829
+SHA1: 0b519ccebb10fd2dae6771f2e0d5cfaa04299618
+SHA256: 07a45b3a7028d74941647d3ee6400d720f5d0a75ec2a8b1dd1b5343c79f8a81c
 
 Package: com.lenglengyu.ghallownetwork
 Name: Allow Network
@@ -10288,6 +10355,89 @@ MD5sum: 4c51781c36486846fd4638ba3537f10b
 SHA1: 
 SHA256: 7eae7a1d1b74fe0f3de02a4789444569516aec36a55f5fad5eaf5dfa863c22d1
 
+Package: com.pantsthief.flexing
+Name: FLEXing
+Pre-Depends: firmware (>= 8.0)
+Depends: libflex, mobilesubstrate
+Description: Open FLEX anywhere!  aka FLEXTool/FLEXList
+  .
+  Usage:
+  - long press status bar on home screen
+  - three-finger long press on app views
+  .
+Maintainer: Tanner Bennett <thepantsthief@me.com>
+Author: Tanner Bennett <thepantsthief@me.com>
+Section: Tweaks
+Conflicts: com.dgh0st.flexall, gg.gh0stbyte.flexivator, com.shmoopillic.flexible, applebetas.ios.tweak.devtools.flexgesture, com.creaturecoding.flexer, com.lacertosusrepo.flex4me, me.nepeta.flexxx, com.ipadkid.flexit, com.qiop1379.flexbar, com.leftyfl1p.reflex
+Depiction: https://nscake.github.io/package.html?package=com.pantsthief.flexing
+SileoDepiction-unused: https://nscake.github.io/depictions/com.pantsthief.flexing.sileo.json
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Installed-Size: 284
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.pantsthief.flexing-1.5.2-roothide.deb
+Size: 19824
+MD5sum: ee198f7561fadc1b6fef42e17d58e75e
+SHA1: f0c790a301b22c074643ac143a926a9d2a9edc91
+SHA256: aa9cfee18506ca8605dee2b644e81d5eb1156b71a9f59283633f3193768877b6
+
+Package: com.ps.recordpause
+Name: RecordPause
+Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 18.0)
+Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
+Provides: org.thebigboss.recordpause, com.spicat.recordpause
+Replaces: org.thebigboss.recordpause, com.spicat.recordpause
+Description: Pauses/resumes video recording in iOS Camera app.
+Maintainer: PoomSmart
+Author: PoomSmart
+Section: Tweaks
+Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
+Architecture: iphoneos-arm64e
+Version: 2.0.7
+Installed-Size: 184
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.ps.recordpause-2.0.7-roothide.deb
+Size: 11628
+MD5sum: 429d2798d4cc6f38bea51ebcd6dac250
+SHA1: d495a8a38ec3299c7acf3fb2871b259328618906
+SHA256: 473f5631285bcc1f74eda0c1a5bac9ec8a55f86c8d9a12ab530f87b9f0d44db5
+
+Package: com.ps.smoothcursorios13
+Name: SmoothCursor (iOS 13+)
+Depends: mobilesubstrate, firmware (>= 6.0)
+Conflicts: org.thebigboss.smoothcursor
+Description: Office 2013-styled cursor animation.
+Maintainer: PoomSmart
+Author: PoomSmart
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.ps.smoothcursorios13-0.0.1-roothide.deb
+Size: 3052
+MD5sum: b9d9ae902c43089abceeda6eb7e04763
+SHA1: 4a137406b18f2fa8457d573f1b9ba7f624266cf0
+SHA256: feef51b10ecaeb9da658c20c13e95fb24b21e20f38ee3e49dc48b893b256290e
+
+Package: com.qq391160.cpucore
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Maintainer: qq391160
+Section: Tweaks
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry
+Priority: optional
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+Depends: firmware (>= 16.0)
+Architecture: iphoneos-arm64e
+Version: 2.1.2
+Installed-Size: 4716
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.qq391160.cpucore-2.1.2-roothide.deb
+Size: 751076
+MD5sum: a2e3967d5b4ae3c32fb952f8dea1a07c
+SHA1: 61fa47d136496ba888e3f248f3334682e7c92f1e
+SHA256: 3ac23f12f30d0f08b99d1469c1ab4f805d48cf3a717cbffe27eb9e72a44779c0
+
 Package: com.root.noicisland
 Name: NoIsland
 Description: 富佬装穷专用插件，假装自己是没岛的穷逼15系统。ps：仅供16+富佬用，15的穷逼别用，否则用了穷上加穷。
@@ -10392,6 +10542,111 @@ MD5sum: cf3b55029008f81116e7d7838799cf6a
 SHA1: ad3d4cf407052002ebde6529d8502b6c38fe825a
 SHA256: 33e21f9cd5ce4ba3af826fb5d7dad7767ab572e703e8a009eb2a6984e1d059d1
 
+Package: com.subdiox.storeswitcher2
+Name: StoreSwitcher 2
+Depends: firmware (>= 11), mobilesubstrate
+Description: Adds a button to switch account in App Store account page on iOS 11+.
+Maintainer: iosdump
+Author: subdiox
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 216
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.subdiox.storeswitcher2-1.0.1-rootless.deb
+Size: 22968
+MD5sum: babca64a394be45704792f5f7b5cb171
+SHA1: 2a09154a37e6ffcaa1cb84d6806f4e9aca379465
+SHA256: ad92a5fa1398d7b30634f21268ee5eb9df83dbb4b108154cd0e9714a8f911133
+
+Package: com.subdiox.storeswitcher2
+Name: StoreSwitcher 2
+Depends: firmware (>= 11), mobilesubstrate
+Description: Adds a button to switch account in App Store account page on iOS 11+.
+Maintainer: iosdump
+Author: subdiox
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 216
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.subdiox.storeswitcher2-1.0.1-roothide.deb
+Size: 22620
+MD5sum: d42ce60498b96c0319b4eb9ed4aaa392
+SHA1: 4d9cee3909bd34e56bc87f656d22b348cd6271cc
+SHA256: 356220f6ee696a0b6fce55f50a09d3b37608569af3c0a883cd92a9e3ef78c327
+
+Package: com.tsangbaby.arcx
+Name: Arc-X
+Description: Independent Arc-X fullscreen app launcher.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Arc-X.png
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Conflicts: com.arcx.launcher
+Replaces: com.arcx.launcher
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Installed-Size: 1716
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.arcx-1.1.3-roothide.deb
+Size: 293568
+MD5sum: 003c8d923ab8b4b4d8ffe312fd21df92
+SHA1: 228ba61a944e56f958da7ca9906961415cebf58b
+SHA256: 12a3ba6bbbbeae7a14a63b2099add1457bca559d934734e03df56ac748eb8960
+
+Package: com.tsangbaby.copylite
+Name: CopyLite
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.libsandy
+Conflicts: me.tomt000.copylog, com.newbie.ioscopy
+Replaces: me.tomt000.copylog, com.newbie.ioscopy
+Provides: me.tomt000.copylog
+Description: CopyLite clipboard history manager for iOS with text, image, search, and paste support.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Icon:file:///Library/PreferenceBundles/CopyLitePrefs.bundle/icon.png
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.8.6
+Installed-Size: 1800
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.copylite-1.8.6-roothide.deb
+Size: 242720
+MD5sum: 64026c305ad1ab50984c29cdc8edb1ab
+SHA1: 45c20b179b6c664a558bc65f2b116c5b424669b6
+SHA256: da3d8f00446ef04ea3bb811ebc1b3f8b810a096294c85ce2f560bd028f40711c
+
+Package: com.tsangbaby.galaxy
+Name: Galaxy
+Description: Independent circular app launcher for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+Depends: firmware (>= 15.0), preferenceloader
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.2.3
+Installed-Size: 3228
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.galaxy-1.2.3-roothide.deb
+Size: 804028
+MD5sum: b5aeeac4f6800c45c36380a28fa373a9
+SHA1: 12b040311f1991469bc4c60c5e9ca6a0ef66f149
+SHA256: 00e48bbfe50c705b385479661dda6d662b885775aeb91ed8dcf8084d81f1fa3a
+
+Package: com.tsangbaby.kbrc
+Name: GlassBoard
+Description: 调整系统键盘按键圆角与键盘面板顶部圆角，并为键盘背景加入磨砂玻璃质感。需要 iOS 15 或更高版本。
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.3.13
+Installed-Size: 208
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.kbrc-1.3.13-roothide.deb
+Size: 22408
+MD5sum: d16a7a74da18a93589c3eb360880cdf9
+SHA1: 0105da897e2a999e04ec96574d3fa85cd58fad27
+SHA256: 6bfbf353b4a226fcb13e58e9a47c2d50063ee82f19997d678289490469015ec8
+
 Package: com.tsangbaby.notchhome
 Name: NotchHome
 Description: Notch Suction Polish For iOS15+
@@ -10409,6 +10664,26 @@ Size: 43268
 MD5sum: dca1026cb061024cb4593bb4a75c7e71
 SHA1: 7ec7482f36f4b4c79d2eef0aeebef6c0ddbbb086
 SHA256: 0f33168d884f838c1e2c8aef90411ca76051fda4cf3d225b703eb03652af72dc
+
+Package: com.tsangbaby.ntfy
+Name: Ntfy
+Description: Rewritten through reverse engineering, with bug fixes, detail refinements, RootHide support, and Chinese localization. Minimal, customisable notification dots for Home Screen icons and folders.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Tag: compatible_min::ios15.0
+Conflicts: com.witu.ntfy
+Replaces: com.witu.ntfy
+Provides: com.witu.ntfy
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Installed-Size: 528
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.ntfy-1.0.5-roothide.deb
+Size: 82604
+MD5sum: 93c43a9b50726e5393f155559d571a9c
+SHA1: 073d45ecf912da9e3324e4ca9a3d57def616434f
+SHA256: 26a3fddfb9d9d0b77d75b06f95aaeefb15fac0ae373eaafd8a59894c6c73e2b1
 
 Package: com.tsangbaby.pp
 Name: PP Battery
@@ -10443,10 +10718,162 @@ Architecture: iphoneos-arm64e
 Version: 1.1.8
 Installed-Size: 556
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pp-1.1.8-roothide.deb
-Size: 105424
-MD5sum: 821b6760e8c2942ecff964860f3a7f01
-SHA1: 60b416681dcf722bcc7cb1d0d29bfc4c383dc881
-SHA256: 2f1874808147cf2f2e9ded9a2ba219de8da3a031faed97301a8d601131ce97ce
+Size: 105528
+MD5sum: 166bbe4bc57bf7d062aacba2b580f0fc
+SHA1: edfda74f3c7d38fd892ddafa03c3a896aa4244d8
+SHA256: 84de803bb139e0dc48a43563b08de3da0757aaaf7418d8a9a3664bebf27ebd54
+
+Package: com.tsangbaby.pulloverx
+Name: PullOver X
+Version: 2.5.8
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Priority: optional
+Architecture: iphoneos-arm64e
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Maintainer: Tsangbaby
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pulloverx-2.5.8-roothide.deb
+Size: 744024
+MD5sum: f220bf45b39f8eb15839d4c7abaa875c
+SHA1: bcdccbc6ac1fab89d54586fb86ca93da2d5f7919
+SHA256: d0462b3e2c8b764cb36db33f4443eb3ee33ecde0ae9550ade6671c7764345978
+
+Package: com.tsangbaby.pulloverx
+Name: PullOver X
+Version: 2.5.9
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Priority: optional
+Architecture: iphoneos-arm64e
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Maintainer: Tsangbaby
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.pulloverx-2.5.9-roothide.deb
+Size: 744164
+MD5sum: 57b14fb81958029cf5f218a5b2f49a9d
+SHA1: 7ae9ad2ff5fdca56240aaaf9e5149a2cd31f1034
+SHA256: 4fa5ff80a35e50bfadb39d17eae2766ad569c62fc982a225d8aa0ccd5c2661af
+
+Package: com.tsangbaby.randomiconsflip
+Name: Random Icon Flip
+Depends: firmware (>= 15.0), mobilesubstrate
+Description: Randomly animates one to three visible Home Screen icons per batch, including Rocket Launch and Slingshot. Swift-core rewrite for iOS 15 and later.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/RandomIconFlip.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.randomiconsflip/depiction.json
+Conflicts: net.limneos.randomiconsflip
+Replaces: net.limneos.randomiconsflip
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Installed-Size: 172
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.randomiconsflip-0.1.1-roothide.deb
+Size: 33992
+MD5sum: 42236f7a0d5e136c14c9b7d95ef28fdd
+SHA1: a145f139a928e3c9c8dddcc18dd0a1f37994be26
+SHA256: 79569530da476a506921fe4b2b9a8fa1ab1859f3858ef1a73f1c94a1f36e8871
+
+Package: com.tsangbaby.recorddot
+Name: RecordDot
+Description: Make your screen recording pill a dot.
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nightwind.recorddot
+Replaces: com.nightwind.recorddot
+Provides: com.nightwind.recorddot
+Icon: https://github.com/Tsangbaby/RecordDot/blob/main/recorddotprefs/Resources/icon@3.png?raw=true
+Architecture: iphoneos-arm64e
+Version: 0.3.5
+Installed-Size: 672
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.recorddot-0.3.5-roothide.deb
+Size: 248688
+MD5sum: ed48d931ba1b75658ba93101ceb291bb
+SHA1: 05a09fe5a6029ee3acf673d84383e4e9e231252d
+SHA256: b4465022120aa8ff6307fa2b29e0dc9ebb436b48f714bf4986a7bb42c5f12010
+
+Package: com.tsangbaby.springanimation
+Name: SpringAnimation
+Description: 神奇的交互动画
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: 插件
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.springanimation-0.0.2-roothide.deb
+Size: 2996
+MD5sum: dae60a766bcd78cc10c36791d31325c0
+SHA1: faaaac74dfabfb2c1e7f8bc0e45016f137c0f372
+SHA256: f6d678079f3b92eb23dd9a922c28ed098f371e226a0325a8df56bb60041240bf
+
+Package: com.tsangbaby.springdance
+Name: SpringDance
+Version: 2.4.0
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Depends: mobilesubstrate, firmware (>= 15.0)
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Description: 主屏蹦迪：让主屏图标站起来打篮球、跳椅子舞和电臀舞。
+ 主屏空白处双指双击开始，跳舞时单击停止，长按打开设置。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.springdance-2.4.0-roothide.deb
+Size: 114192
+MD5sum: 7b8ec18aafcb707f8bfe8fbb9325a40e
+SHA1: 010806cdc370758dd79f635b888e346b1458455c
+SHA256: 2fc6a36d2829cb0baa0981d4a6f02bfaa244d403764d951f4b05d0017627cdb2
+
+Package: com.tsangbaby.statusbarspeed
+Name: StatusBarSpeed
+Icon: https://tsangbaby.github.io/Icon/StatusBarSpeed.png
+Depends: mobilesubstrate, preferenceloader
+Description: 状态栏网速，根据SquidForce的“状态栏网速/Status BarSpeed”逆向重写，适配ios15- ios17 系统。
+Maintainer: Tsangbaby
+Author: Tsangbaby
+Section: Tweaks
+Replaces: com.squidforce.statusbarspeed
+Conflicts: com.squidforce.statusbarspeed
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Installed-Size: 524
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.statusbarspeed-1.1.8-roothide.deb
+Size: 102696
+MD5sum: b850c745c652ff4059f8be927b737165
+SHA1: eb6dd367427dd9c695e01f0853038673317b0da1
+SHA256: b8da69e9261f342578845dc56989bba57011c47f0e74e22832238f27c9199b73
+
+Package: com.tsangbaby.storeid
+Name: StoreID
+Description: Display and copy Bundle IDs on App Store product pages.
+Author: Tsangbaby
+Maintainer: Tsangbaby
+Section: Tweaks
+Icon: https://tsangbaby.github.io/Icon/StoreID.png
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 0.3.2
+Installed-Size: 396
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.tsangbaby.storeid-0.3.2-roothide.deb
+Size: 65100
+MD5sum: 804d6dad2fad05b1fc5282abb0cdd454
+SHA1: abd098c3752a19f5a6a421292067a4763ec73256
+SHA256: d02bcd0cfd7ec877d8de18c03767b61f8ebd8ce9dd0608ab0fa29ef2e58c91d2
 
 Package: com.xhwy.cellcorner
 Name: 页面圆角
@@ -10463,6 +10890,24 @@ Size: 149936
 MD5sum: ec178f5e3bd02f286056354c150aee8b
 SHA1: 9750f994bd039191a3a95f4ad27788eab089b49f
 SHA256: 66d9b51155edd41e4c780c0e1edebfb80dd738471b2039685a1cbf5b9b4bef0a
+
+Package: com.xybp888.noapplemobilerepair
+Version: 0.0.1-104
+Section: Tweaks
+Maintainer: xybp888
+Description: No Apple MobileRepair
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Installed-Size: 152
+Name: No Apple MobileRepair(RootHide)
+Author: xybp888
+Depiction: https://apt.htv123.com/view/185
+SileoDepiction: https://apt.htv123.com/sileo/185
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.xybp888.noapplemobilerepair-0.0.1-104-roothide.deb
+Size: 10748
+MD5sum: 52f0a7b3383c05f5e7630fca089d39b0
+SHA1: 35238befd28d086e8f803b96ed427f3433942be5
+SHA256: 7c0e2376e1d596f121b6b7a993f3a2c85f5625582352a56e59d0975e7f5f9502
 
 Package: com.zhuifeng.allowringinmute
 Name: 静音响铃
@@ -10555,6 +11000,25 @@ Size: 925908
 MD5sum: 70f9e71a0be3c41fdba96d17ad6043a5
 SHA1: e97ca0d2c0e069312af35de3bfc4160889f03cc7
 SHA256: d631d7a2f4f1a5c3be2be4babc4b9b7cd11311e23d1341de14e8b141dbeb6384
+
+Package: libflex
+Name: libFLEX
+Pre-Depends: firmware (>= 9.0)
+Depends: 
+Description: A library for Flipboard Explorer.
+Maintainer: Tanner Bennett <tannerbennett@me.com>
+Author: Tanner Bennett <tannerbennett@me.com>
+Section: Tweaks
+Depiction: https://nscake.github.io/package.html?package=libflex
+SileoDepiction: https://nscake.github.io/depictions/libflex.sileo.json
+Architecture: iphoneos-arm64e
+Version: 4.7.1
+Installed-Size: 5412
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/libflex-4.7.1-roothide.deb
+Size: 1317060
+MD5sum: 9ae210fd3642708664d3c5190fe166d7
+SHA1: 67f05898aa04c5911ff762703fe9e75ecd1c4fb8
+SHA256: c8e24c6853ce9a953a69d71aa836740817198c98f65316be498ef76ce7956f3b
 
 Package: local.qqallinone.control
 Name: QQ彩虹糖
