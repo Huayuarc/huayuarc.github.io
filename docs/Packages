@@ -4186,6 +4186,22 @@ Package: com.doimty.fiona
 Name: Fiona
 Author: doimty
 Maintainer: doimty
+Description: 锁屏时保持 WiFi 连接。无开关，安装即生效；
+Depends: firmware (>= 15.0)
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.2
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.doimty.fiona-0.2-roothide.deb
+Size: 2972
+MD5sum: c7d5c8e7fa965215146c116d55655d88
+SHA1: d4ee85ab9eaf9d667420fcd748d7611d752563cf
+SHA256: 141313acb826b4ffc32a93c2a4691c4222246932ceda83156c3070bd5c3d8ee8
+
+Package: com.doimty.fiona
+Name: Fiona
+Author: doimty
+Maintainer: doimty
 Description: 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭。无开关，安装即生效；
 Depends: firmware (>= 15.0)
 Section: Tweaks
@@ -5115,6 +5131,22 @@ MD5sum: 1412fd08a35889991748bfc0d673ee7e
 SHA1: 
 SHA256: 7be36b95a9edcb83c3189f95f457d0d85667cf09908262707e582ee3db056b0c
 
+Package: com.hang.cmccad
+Name: 航の中国移动去广告
+Description: 测试版本；12.5.2
+Maintainer: 航
+Author: 航
+Section: 广告
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 92
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hang.cmccad-1.0-roothide.deb
+Size: 8432
+MD5sum: 3bae7d392788f11278a708bbfb91a9a0
+SHA1: 9305839fa8379c04e28244936119ebffe818cf73
+SHA256: a5d0c80b4369f51545a6d21856d198f3b314f2f362861d905435dd54d4583269
+
 Package: com.hang.douyinclockdock
 Name: 抖音Pro
 Description: dyyy魔改版
@@ -5132,6 +5164,23 @@ MD5sum: c238295d82290e5c83bedfefa77fe024
 SHA1: 
 SHA256: 5aad0215362e812d9e5f095b6c566a7e80bc8a9afe0b9e2fe553b02e919f5488
 
+Package: com.hang.douyinclockdock
+Name: 抖音Pro
+Description: dyyy魔改版
+Maintainer: 航
+Author: 航
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 1.2
+Installed-Size: 2760
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/douyin.jpg
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hang.douyinclockdock-1.2-roothide.deb
+Size: 610532
+MD5sum: d35e3b2300ed05898ceb4807d54a684e
+SHA1: 0bb2bb9e3eb1755c415465638571d54b15e613a5
+SHA256: 463afa368ad2cfe823852c75d85ee746c9f7e0f6417ce7099225f53491a97a23
+
 Package: com.hang.douyinsearchfix
 Name: 抖音搜索禁止刷新
 Description: 抖音搜索下方禁止猜你想看刷新。
@@ -5148,6 +5197,23 @@ Size: 8520
 MD5sum: d863ece4bd858b9058117c219a86fc90
 SHA1: 
 SHA256: 466c7221a8e9b14c6c7f25401fcd54919c570eb81926d85a1411bf69bb962ba5
+
+Package: com.hang.douyinsearchfix
+Name: 抖音搜索禁止刷新
+Description: 抖音搜索下方禁止猜你想看刷新。
+Maintainer: 航
+Author: 航
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 172
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/douyin.jpg
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hang.douyinsearchfix-1.0-roothide.deb
+Size: 8456
+MD5sum: 77f0a8f30d7a7e339fe65c11a04c6bf5
+SHA1: 16611963682e4460731e6400b57fb459a2aef1d6
+SHA256: b11476f8be5b0d6a801830be3d4a9d9e5da2fd4e92ff92610bbf4331041f957e
 
 Package: com.hang.gdqj
 Name: 航の缺德地图净化
@@ -5203,6 +5269,24 @@ MD5sum: 3c9ed764f73dafe0fe8ec1b4095628d2
 SHA1: 4685581bbf1b23868b9133f04864389bdc691ea4
 SHA256: f33a85fbdd87f1f606b9bda0ecc4307cbb76d47bf683deb20e711f76a5d850d0
 
+Package: com.hang.kayoko
+Name: Kayoko
+Description: 感谢kayoko开源，魔改自用
+Maintainer: 航
+Author: 航
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools
+Conflicts: codes.aurora.kayoko, dev.traurige.kayoko
+Replaces: codes.aurora.kayoko, dev.traurige.kayoko
+Architecture: iphoneos-arm64e
+Version: 4.7.3
+Installed-Size: 1824
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hang.kayoko-4.7.3-roothide.deb
+Size: 476532
+MD5sum: 39e22493ff0b8cb7979049a621eaa745
+SHA1: b912f9489ae3f54f83bdb2ae9dbae85c27fee2da
+SHA256: ad57d89a46f252d2f82cfbba5cafd7d795222d46f5942f629b107799dc88e1d3
+
 Package: com.hang.keyboardeffects
 Name: 键盘特效
 Description: 原生键盘圆角与沿圆角轮廓的彩色发光点击特效
@@ -5220,6 +5304,23 @@ Size: 148608
 MD5sum: 0ad47471555913949799aca3628c354b
 SHA1: 
 SHA256: 904cf57e7bd12be5b2b861a2d45470c614a01ff6a3afc83ee7c60a5ca081ce55
+
+Package: com.hang.keyboardeffects
+Name: 键盘特效
+Description: 原生键盘圆角与沿圆角轮廓的彩色发光点击特效
+Maintainer: 航
+Author: 航
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Sileodepiction: https://hang1888.github.io/depictions/com.hang.keyboardeffects/depiction.json?v=1.7-ui
+Architecture: iphoneos-arm64e
+Version: 1.7
+Installed-Size: 856
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hang.keyboardeffects-1.7-roothide.deb
+Size: 149220
+MD5sum: f8717004f4d9ce85a181e8b8b25c5c50
+SHA1: dbfbda07ad36ead34d47ca86fd51357ca71df8d2
+SHA256: 16338a6286dd041a841041a452d17718c213b062de9ff9a8e0feb7dfe0aa5ad7
 
 Package: com.hang.liquiddock
 Name: 液态Dock
@@ -5255,6 +5356,22 @@ MD5sum: 255d477085eb764cc969e21fa967fae8
 SHA1: 
 SHA256: 20e6285cb4ef1b5930c87e04250e74125be717b9aa640fcc73037494ecc6167f
 
+Package: com.hang.noti
+Name: 通知验证码复制
+Description: 双指长按通知取通知中的验证码。
+Maintainer: 航
+Author: 航
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 92
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hang.noti-1.0-roothide.deb
+Size: 10728
+MD5sum: e839d04457f188a6e1c8292917b11e20
+SHA1: c9b6703beaacf48e279d5fb3067055e6640c806d
+SHA256: d40c0de8f981d68f8561cebed9ab2dbf8026fecd92ff468c4e6af87ef9c1037a
+
 Package: com.hang.squidgesturepro-ios17fix
 Name: 乌贼手势 iOS 17 补丁
 Description: 修复SquidGesturePro在iOS17状态栏不生效与启动快捷指令时导致的安全模式。
@@ -5289,6 +5406,22 @@ Size: 31376
 MD5sum: c655807dcf860c5e1077766a46b9584f
 SHA1: 
 SHA256: a4086f30961618289c22540cc315dd39b3fc1eda8b80a0373fd43ead3cfed117
+
+Package: com.hang.tubiao
+Name: 锁屏时间自定义
+Description: 自定义锁屏时间/日期位置与大小
+Maintainer: 航
+Author: 航
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.2
+Installed-Size: 204
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hang.tubiao-1.2-roothide.deb
+Size: 25004
+MD5sum: 297c3e3587dfe78a7836b0bf19522be8
+SHA1: fc1769c61ea775faa2187ddfd1e38a518a74aedc
+SHA256: 1d37da3d1782fac6b01196cf035f5ad83c18b497b11e9006cfbd1901934d5a78
 
 Package: com.hang.wechatnoads
 Name: 航の微信去广告
@@ -9145,6 +9278,23 @@ MD5sum: 61c2c1c6a6d714c1fdbf75c3b8861bfe
 SHA1: 
 SHA256: 8c1e9563229f8d9da91a0a68b06f7f9420272b2a301be3e06584a7f4cbbf6bc5
 
+Package: com.Mr.Zhang.lookinloader
+Name: LookinLoader
+Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
+Description: Lookin UI调试工具
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.2.8-2
+Installed-Size: 4332
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/LookinLoader.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.Mr.Zhang.lookinloader-1.2.8-2-roothide.deb
+Size: 525116
+MD5sum: cadae70bec32ba546bb1fd7adef1dc75
+SHA1: 111a91c718d98dbc7cec6c6e56b97b83f236a08c
+SHA256: d156c05918289a4765f59f5b9b8b6614ddfc411f3c88414c1ef74875934d5932
+
 Package: com.mrshi.lingdongdao
 Name: 灵动岛自定义
 Depends: mobilesubstrate
@@ -9451,6 +9601,32 @@ Size: 13120
 MD5sum: 9e2d5d177993138c50fe19af9111342c
 SHA1: 
 SHA256: 1212861b6a57194656ba62938decf98c83d45a75c7aba7c6c77a9d0036f32043
+
+Package: com.nan.ccpower
+Version: 1.9-4p21
+Architecture: iphoneos-arm64e
+Maintainer: local <local@localhost>
+Author: netskao
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport (>= 1.3)
+Replaces: netskao.ccpower, netskao.ccpower-rootless, com.ccpower.probe, com.ccpower.jbfix
+Conflicts: netskao.ccpower, com.ccpower.probe, com.ccpower.jbfix
+Installed-Size: 2790
+Description: CC Power for Control Center (clean baseline build)
+ Stock 1.9-4 binary, byte for byte. Nothing is patched, no helper, no shim.
+ The only changes are environmental: /var/jb is restored to the roothide
+ default (a symlink to /), leftovers from earlier repair builds are removed,
+ and the postinst records what mobile can and cannot do on this device:
+   - whether launchctl asuser 501 works
+   - whether the kernel honours setuid on a jailbreak binary
+   - whether killall can enumerate processes as mobile
+ That log decides the next step, if one is still needed.
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.nan.ccpower-1.9-4p21-roothide.deb
+Size: 955996
+MD5sum: d3b06a71a8b70cc018eec34a87ae1a0c
+SHA1: 5df94e4401aebd585b3708f17e72906a3746dfc6
+SHA256: 18c2f50dac9b154fcf0f996fe07d584ee8528d44d26917ee05b59f175960aa91
 
 Package: com.nan.deb
 Name: deb
