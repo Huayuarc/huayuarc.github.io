@@ -2355,40 +2355,6 @@ MD5sum: 52af048b8bd7bf259e8afb06f1a65828
 SHA1: 
 SHA256: f597483d84419e609e114e90bfb7fb873122b19421eb5a061808258347830f64
 
-Package: com.binglan.kongzhidiy
-Name: CCPrimeX
-Section: Tweaks
-Maintainer: binglan
-Author: binglan
-Description: 控制中心中心美化？
-Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/binglanKongzhi.png
-Architecture: iphoneos-arm64
-Version: 2.3.6-end
-Installed-Size: 8024
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.binglan.kongzhidiy-2.3.6-end-rootless.deb
-Size: 3739616
-MD5sum: 08a71c77d5c704436e811c0e2b48f356
-SHA1: 
-SHA256: 6610555adbb206f8cf6cbab512932eebbdd52c34ceb93a3f4365cd95e6907523
-
-Package: com.binglan.kongzhidiy
-Name: CCPrimeX
-Section: Tweaks
-Maintainer: binglan
-Author: binglan
-Description: 控制中心免挂载纯净无授权版
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Architecture: iphoneos-arm64
-Version: 9.9.9
-Installed-Size: 3780
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/binglanKongzhi.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.binglan.kongzhidiy-9.9.9-rootless.deb
-Size: 511440
-MD5sum: feddf22082e4f245fb54a2f13447d1ef
-SHA1: e013e56f43b41470f82432a4f49027fb29b490e1
-SHA256: 19fb31e67cc807707b11343349593ca2714a78d5fec452337ff48c2f74d81b3a
-
 Package: com.binglanqjsy.deb
 Name: 全局水印 Pro
 Description: 添加全局水印相关功能，支持截图水印，录屏水印，套壳截图，套壳录屏。
@@ -14011,46 +13977,12 @@ Author: Snail
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.snail.airdrop16.global
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.airdrop16-1.0.4k-rootless.deb
-Size: 191136
-MD5sum: 859d1465d0f18db3e9f4da8afc655964
-SHA1: bf1008f7d172f684fe9c1e00131678951d3cc310
-SHA256: 9d287e415101aa1553929b7bca7caee482afd7d8228a86a10bd3ec5838a29128
-
-Package: xyz.cypwn.airdrop16
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/AirDrop16-Rootless/icon.png
-Version: 1.0.4k
-Name: AirDrop16
-Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible.
-Author: Snail
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.snail.airdrop16.global
 Architecture: iphoneos-arm64e
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.airdrop16-1.0.4k-roothide.deb
 Size: 191032
 MD5sum: e8f1da97b3aeda27815c1ba9bec7b58d
 SHA1: 50ac844c1de2f8dddab8910b1fbc24df8aa51d06
 SHA256: b39e4742896ee905ce635b731cdf53b3478f3902605115a8a94b66b169b0425a
-
-Package: xyz.cypwn.always120
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/Always120-Rootless/icon.png
-Version: 1.2.0k
-Name: Always120
-Description: iOS 15/16 / 120HZ 让 iOS 15/16 ProMotion 设备自动适应/达到 120Hz。iOS 15/16 / 120HZ Make iOS 15/16 ProMotion Devices auto-adpat/reach to 120Hz.
-Author: Snail
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000),preferenceloader,com.opa334.altlist
-Conflicts: com.snail.always120.global
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.always120-1.2.0k-rootless.deb
-Size: 243228
-MD5sum: 15ee38e6a2c80a07912ba5f2d744ba2b
-SHA1: 5998a9380470d1c286a7ade25ea0c72f01572660
-SHA256: cb9cb82639e8c1676931f3795d69a5eb3f908e2f8fcd001b6a9f529344f48281
 
 Package: xyz.cypwn.always120
 Maintainer: CyPwn
@@ -14123,95 +14055,12 @@ Author: Snail
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.snail.callsilent.global
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.callsilent-1.0.5k-rootless.deb
-Size: 190528
-MD5sum: be0a651ab5d3cf58854cd4c0c9226340
-SHA1: 00fe9f9e3c9e265cb09f3759d04385f1f7376e90
-SHA256: 59d8354ab7e9374487a653be1951eb106ac79aa19300f0046239da9aee91d9e8
-
-Package: xyz.cypwn.callsilent
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/CallSilent-Rootless/icon.png
-Version: 1.0.5k
-Name: CallSilent
-Description: 使用翻转/轻拍设备静音和拒绝通话。Mute & Decline Call with Flip/Tap Device.
-Author: Snail
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.snail.callsilent.global
 Architecture: iphoneos-arm64e
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.callsilent-1.0.5k-roothide.deb
 Size: 190672
 MD5sum: 4421f54071de11fb66581ebff80b8325
 SHA1: 933b56d9d43bfe5f1f080b3641f4b41cf4bd37be
 SHA256: 0637541a83709c8e7ec028d068ed8e101a1d4b1320784843cb9315fce1fcaee1
-
-Package: xyz.cypwn.eqex
-Maintainer: CyPwn
-Author: Reed Weichler
-Name: EQE X
-Depends: firmware (>= 15.0), mobilesubstrate, coreutils, xyz.cypwn.xinam1ne
-Section: Tweaks
-Version: 2.2.2.2
-Architecture: iphoneos-arm64
-Description: 全系统参数均衡器。由Sudo为Rootless修改。System-wide parametric equalizer. Modded by Sudo for Rootless.
-Icon: https://repo.cypwn.xyz/assets/repo/Featured/eqe.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.eqex-2.2.2.2-rootless.deb
-Size: 5553480
-MD5sum: 74c0f1df6fddf9456e0cbd4787b892ef
-SHA1: 0310a07916ef6422445eaf72c8c946378ee64d88
-SHA256: 4dbb94ee76f0f99706c8768bf8cbc24d9540eecdc0283ab02e8c76d1b8b5a5c0
-
-Package: xyz.cypwn.eqex
-Maintainer: CyPwn
-Author: Reed Weichler
-Name: EQE X
-Depends: firmware (>= 15.0), mobilesubstrate, coreutils, xyz.cypwn.xinam1ne
-Section: Tweaks
-Version: 2.2.2.2
-Architecture: iphoneos-arm64e
-Description: 全系统参数均衡器。由Sudo为Rootless修改。System-wide parametric equalizer. Modded by Sudo for Rootless.
-Icon: https://repo.cypwn.xyz/assets/repo/Featured/eqe.png
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.eqex-2.2.2.2-roothide.deb
-Size: 5550848
-MD5sum: 6a6d598f94b23a504b4cc797e29f1999
-SHA1: 73b3c99b6597afd6fadb49d5fc7a96af7bb2720b
-SHA256: 12208b8a987a88fd4cb988ccfef379c03dbee3c39f51f8bd701c2e01cb4c7288
-
-Package: xyz.cypwn.nextalarmsx
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/NextAlarmSX-Rootless/icon.png
-Version: 2.0.0
-Name: NextAlarmSX
-Description: SleeperX的附加组件将在锁定屏幕上显示下一个闹钟，以及闹钟在时钟应用程序中触发的时间。An add-on to SleeperX that will display the next alarm on the lock screen and the time until an alarm will fire within the Clock application.
-Author: Joshua Seltzer
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0), xyz.cypwn.sleeperx (>= 4.0.0), preferenceloader
-Conflicts: com.joshuaseltzer.nextalarmsx
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.nextalarmsx-2.0.0-rootless.deb
-Size: 81960
-MD5sum: 9a80bf653f765fbba60294f4f6c54fb1
-SHA1: 945d9f6f36a9c340d8e5e50b4728966ca4060c08
-SHA256: 6d412891a16723b0bb4d700cfeac5f3f9300b1f924f7dcc87e33e062aad0ab56
-
-Package: xyz.cypwn.nextalarmsx
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/NextAlarmSX-Rootless/icon.png
-Version: 2.0.0
-Name: NextAlarmSX
-Description: SleeperX的附加组件将在锁定屏幕上显示下一个闹钟，以及闹钟在时钟应用程序中触发的时间。An add-on to SleeperX that will display the next alarm on the lock screen and the time until an alarm will fire within the Clock application.
-Author: Joshua Seltzer
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0), xyz.cypwn.sleeperx (>= 4.0.0), preferenceloader
-Conflicts: com.joshuaseltzer.nextalarmsx
-Architecture: iphoneos-arm64e
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.nextalarmsx-2.0.0-roothide.deb
-Size: 80632
-MD5sum: 8290820c11f038bc9e753fab00892aad
-SHA1: 5288a5315880b44d3b3ab0d9782913ebf9bf656c
-SHA256: b7864c4ff0da6e7d8d56883d49ff131b59754a543ac8f57c39790e1cd097b4e3
 
 Package: xyz.cypwn.settingsrevamp
 Maintainer: CyPwn
@@ -14246,106 +14095,4 @@ Size: 210108
 MD5sum: 8a623d8904efb51772d7f1b6f2ee2586
 SHA1: ce43c1858ca8c46015b3d1758bdaf16e1fc3f75d
 SHA256: 040894b41b2d0dc34b7410e25c3718e4855a2777c414098793045c49e32c81a2
-
-Package: xyz.cypwn.sidedock
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/SideDock-Rootless/icon.png
-Version: 1.0.1k
-Name: SideDock
-Description: 右边缘的Dock。向右滑动以隐藏，从右侧边缘向内滑动以将其带回。Vertical Dock on the right edge. Swipe it right to hide, swipe in from the right edge to bring it back.
-Author: koh
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Conflicts: com.koh.sidedock
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.sidedock-1.0.1k-rootless.deb
-Size: 74212
-MD5sum: ff43a2b092598bd5b73378aefc470922
-SHA1: 729f02b3256978fec9e2d3b26da234eb5c246298
-SHA256: 06bcb5db78d1bafac7374747189ab027203e36eb529eb01371308cee7e17a086
-
-Package: xyz.cypwn.sidedock
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/SideDock-Rootless/icon.png
-Version: 1.0.1k
-Name: SideDock
-Description: 右边缘的Dock。向右滑动以隐藏，从右侧边缘向内滑动以将其带回。Vertical Dock on the right edge. Swipe it right to hide, swipe in from the right edge to bring it back.
-Author: koh
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Conflicts: com.koh.sidedock
-Architecture: iphoneos-arm64e
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.sidedock-1.0.1k-roothide.deb
-Size: 74092
-MD5sum: c7b99dc94df226dc32c3629350df44c1
-SHA1: 0ab7f3b6df8713543a82d4372fe3cf7da9aa591f
-SHA256: c849d11aba3d1688dd39a0e6e9aee58f64874484240e758c6eaf223031adb7fc
-
-Package: xyz.cypwn.sleeperx
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/SleeperX-Rootless/icon.png
-Version: 4.0.0
-Name: SleeperX
-Description: 使用SleeperX设置自定义打盹时间、跳过闹钟等。Set custom snooze times, skip alarms, and more with SleeperX.
-Author: Joshua Seltzer
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0)
-Conflicts: org.thebigboss.sleeper, com.joshuaseltzer.sleeper, com.joshuaseltzer.sleeperx
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.sleeperx-4.0.0-rootless.deb
-Size: 154456
-MD5sum: cd93a6bd16f80e2cc29d92ff4640d233
-SHA1: a099f5aa3b5bc9f01de2c437783058d74f879320
-SHA256: 4cefaca46eff2a25ca954075b813db9063e260652422aa3863f8c89d4afe114d
-
-Package: xyz.cypwn.sleeperx
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/SleeperX-Rootless/icon.png
-Version: 4.0.0
-Name: SleeperX
-Description: 使用SleeperX设置自定义打盹时间、跳过闹钟等。Set custom snooze times, skip alarms, and more with SleeperX.
-Author: Joshua Seltzer
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0)
-Conflicts: org.thebigboss.sleeper, com.joshuaseltzer.sleeper, com.joshuaseltzer.sleeperx
-Architecture: iphoneos-arm64e
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.sleeperx-4.0.0-roothide.deb
-Size: 151320
-MD5sum: dac5ef64418b3b136d8c5e4bad3d57d5
-SHA1: 16563db4ace5091771f15202a9ccb886f4a2b3c6
-SHA256: 385e7b12402dea2cc99b79e55245f8ee7f4435acc5733f352bf7d9a531965b34
-
-Package: xyz.cypwn.stella
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/Stella-Rootless/icon.png
-Version: 1.2
-Name: Stella
-Description: 让它在你的设备上下雪吧！Let it snow on your device!
-Author: yan
-Section: Tweaks
-Depends: firmware (>= 12.2), com.ginsu.comet
-Conflicts: com.yan.stella
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.stella-1.2-rootless.deb
-Size: 320164
-MD5sum: 9dc7bac987aa6c00f01ab7279d34f700
-SHA1: 9d6fa0d87cdac86796b1922c40c2e98fbf1f8591
-SHA256: 3d437db5e033437485750f43380d1c1526868182c237b540cffcbd96bca65101
-
-Package: xyz.cypwn.stella
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/Stella-Rootless/icon.png
-Version: 1.2
-Name: Stella
-Description: 让它在你的设备上下雪吧！Let it snow on your device!
-Author: yan
-Section: Tweaks
-Depends: firmware (>= 12.2), com.ginsu.comet
-Conflicts: com.yan.stella
-Architecture: iphoneos-arm64e
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.stella-1.2-roothide.deb
-Size: 320044
-MD5sum: 89c93508a867ad9d5a9741d315b7adac
-SHA1: bee7a608142240066601705fb6ee36a537175ba7
-SHA256: 88f5baee239bbc22337ec15dda9eed2d7c1d99ed67393fe267106255dec2d333
 
