@@ -10172,6 +10172,42 @@ MD5sum: cadae70bec32ba546bb1fd7adef1dc75
 SHA1: 111a91c718d98dbc7cec6c6e56b97b83f236a08c
 SHA256: d156c05918289a4765f59f5b9b8b6614ddfc411f3c88414c1ef74875934d5932
 
+Package: com.mrgcgamer.libgcuniversal
+Name: LibGcUniversal
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Description: An awesome library of some sort!!
+Maintainer: MrGcGamer
+Author: MrGcGamer
+Section: Development
+Tag: role::developer
+Architecture: iphoneos-arm64
+Version: 1.7.0
+Installed-Size: 380
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.mrgcgamer.libgcuniversal-1.7.0-rootless.deb
+Size: 54276
+MD5sum: 5a1630d867b58189feda6b42cb95ff41
+SHA1: 2767fdf1ddbd2dc7039909ac3c994c8b44fb8083
+SHA256: b19eb3bec35ccdca6741d0c8406ef95daee1ceb722d4e3730675f4b92118e7ac
+
+Package: com.mrgcgamer.libgcuniversal
+Name: LibGcUniversal
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Description: An awesome library of some sort!!
+Maintainer: MrGcGamer
+Author: MrGcGamer
+Section: Tweaks
+Tag: role::developer
+Architecture: iphoneos-arm64e
+Version: 1.7.0
+Installed-Size: 380
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.mrgcgamer.libgcuniversal_1.7.0-roothide.deb
+Size: 53116
+MD5sum: 950668600ced5647abcc7825dfede5e4
+SHA1: c1fa1d39b05eb3ed5cf8ed4727a897dbd620cc78
+SHA256: a2138c744d097e00a1eb1a5ca56e2dfe42b06dec8645dc01bc68a5fcd42df2b6
+
 Package: com.mrshi.lingdongdao
 Name: 灵动岛自定义
 Depends: mobilesubstrate
@@ -11346,6 +11382,726 @@ MD5sum: 93db37e76233a637751e1852deeba488
 SHA1: 5b6705050e9e02d9598392416f7543e40a593494
 SHA256: d193fcd81b8afb60b7813370efc8d7f1950e48dbdbcd6cd7c3a26623f4dad482
 
+Package: com.sini.ccautobrightness
+Name: CCAutoBrightness
+Icon: https://sini921.github.io/repo/sileodepiction/icon/ccautobrightness.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/ccautobrightness/js.json
+Depends: com.opa334.ccsupport
+Description: 控制中心自动亮度模块
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0-1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.ccautobrightness_1.0.0-1-roothide.deb
+Size: 18016
+MD5sum: 4c8d81e34be773dffd8340ef834d62eb
+SHA1: 6f2da0d96b4ca58aa2247210dcb694a5aaeef83d
+SHA256: 86e3608d50b94875d08690bab7be9f67452e062cb4fc3080ce8a45dc27e4e09a
+
+Package: com.sini.cclocation
+Name: CCLocation
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cclocation.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/cclocation/js.json
+Depends: com.opa334.ccsupport
+Description: 控制中心定位开关模块
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1.0-1
+Installed-Size: 164
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.cclocation_1.1.0-1-roothide.deb
+Size: 14184
+MD5sum: 618158c28b0109c16b5c713423da86ba
+SHA1: d818e487a992fe7f112594ca1737900181099526
+SHA256: 9322493f3b3da803189c666ae762286916f460cc046bd4fc8d112b84f1a0e906
+
+Package: com.sini.cclockscreen
+Name: CCLockScreen
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cclockscreen.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/cclockscreen/js.json
+Depends: com.opa334.ccsupport
+Description: 控制中心锁屏模块
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1.0-1
+Installed-Size: 176
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.cclockscreen_1.1.0-1-roothide.deb
+Size: 24816
+MD5sum: 7de00457b62035795bc12941458fc6f4
+SHA1: 8ad84836585e958e2e321cac2b42d20b013a89b0
+SHA256: 4fa69623ee0fc16b85aad81b2437b8453784d4102deacf3cf8767c525a1c582d
+
+Package: com.sini.ccrespring
+Name: CCRespring
+Icon: https://sini921.github.io/repo/sileodepiction/icon/ccrespring.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/ccrespring/js.json
+Depends: com.opa334.ccsupport
+Description: 控制中心注销模块
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.0.0-1
+Installed-Size: 192
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.ccrespring_2.0.0-1-roothide.deb
+Size: 19180
+MD5sum: bac775d453c067ad07757430088ffe61
+SHA1: 1e8e5d7d0584c0253a049780c1512f868cf13d05
+SHA256: ee4f5d1bcd107102dd852e4344ffc4f756e6268ed4ab134303161c23f8486626
+
+Package: com.sini.ccscreenshot
+Name: CCScreenShot
+Icon: https://sini921.github.io/repo/sileodepiction/icon/ccscreenshot.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/ccscreenshot/js.json
+Depends: com.opa334.ccsupport
+Description: 控制中心截图模块
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.1-1
+Installed-Size: 164
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.ccscreenshot_1.0.1-1-roothide.deb
+Size: 13308
+MD5sum: 6ee7092d9799c604aa4cbc26da8bd7c9
+SHA1: a4024c3b94cad74b6b00c682ee9dd069cdbd2e84
+SHA256: 99ccaf151595a34c748b312fc9c006820b22d4a298e4b07679d4debc9dbcb343
+
+Package: com.sini.ccsettrings
+Name: CCSettrings
+Icon: https://sini921.github.io/repo/sileodepiction/icon/ccsettrings.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/ccsettrings/js.json
+Depends: com.opa334.ccsupport
+Description: 控制中心设置快捷入口模块
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1.0-1
+Installed-Size: 184
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.ccsettrings_1.1.0-1-roothide.deb
+Size: 33144
+MD5sum: 4e530ebf8c40247a9347fe76d5938aad
+SHA1: a46fd9813fbfdd68fc1f5b8efc64c026c9a455de
+SHA256: da175149e45bc579c938d4192a7aba0c7e38d0afdc0e66e982c8c4c33fd08b25
+
+Package: com.sini.daynightswitch
+Name: DayNightSwitch
+Depends: firmware (>= 14.0), mobilesubstrate
+Description: 为您的开关添加一些风格
+Icon: https://sini921.github.io/repo/sileodepiction/icon/daynightswitch.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/daynightswitch/js.json
+Maintainer: Finn Gaida
+Author: Finn Gaida
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.2
+Installed-Size: 584
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.daynightswitch_1.2-roothide.deb
+Size: 67528
+MD5sum: e2eea875511f2d4bf2af1166f5ef2090
+SHA1: 5946dab08affc78d7b94b8bd3ba4278443bfac1c
+SHA256: 3d71e15f71937a46b2c9cbd07b9c3fbf7d7b3f68af182e843dd873e28dbbb741
+
+Package: com.sini.dyyy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/dyyy.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/dyyy/js.json
+Name: DYYY
+Description: 仅供学习交流，请在 24 小时内自觉删除。
+Homepage: https://github.com/huami1314/DYYY
+Section: Tweaks
+Depends: firmware (>= 5.0), mobilesubstrate
+Priority: optional
+Maintainer: huami
+Author: huami
+Architecture: iphoneos-arm64e
+Version: 2.2-9-build1653
+Installed-Size: 2184
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.dyyy_2.2-9-build1653-roothide.deb
+Size: 460148
+MD5sum: e62aa7d05d20b36a926fa926b4f14302
+SHA1: 6e742951af84fd073b1d79ff4acc6339c3874bed
+SHA256: 9e049273b82426a036891d93086906b6998c57696369c2830019728d86ac5191
+
+Package: com.sini.fixset
+Version: 1.1
+Icon: https://sini921.github.io/repo/sileodepiction/icon/fixset.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/fixset/js.json
+Description: 修复部分插件转roothide配置不保存问题
+Maintainer: gblw
+Installed-Size: 123
+Depends: mobilesubstrate (>= 0.9.5000)
+Author: @bswbw
+Name: FixSet
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.fixset_1.1-roothide.deb
+Size: 36736
+MD5sum: 9441e67d782530d530ec1fbed2cd8467
+SHA1: b163e22ab6cd7ac89c656701cfb10ee00780aa7b
+SHA256: f8365b52d1e440ebf53750db311f0d56153f6b5e996f62d159452187c8de3b97
+
+Package: com.sini.flexloader
+Icon: https://sini921.github.io/repo/sileodepiction/icon/flexloader.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/flexloader/js.json
+Name: FlexLoader
+Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
+Description: Flex 用于 iOS 开发调试工具
+Maintainer: Mr.Zhang <mr_zhang_00@163.com>
+Author: Mr.Zhang <mr_zhang_00@163.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 5.25.19-1
+Installed-Size: 3080
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.flexloader_5.25.19-1-roothide.deb
+Size: 669832
+MD5sum: d1c1659e4443924170b52c2fe0da655f
+SHA1: cdaaacf6f4102df44245a56f14fe13914a4d1f5f
+SHA256: 862535aa6d3d7361fd264e559177557897d3c8224960437b5679c70968c2ebef
+
+Package: com.sini.noredirect
+Icon: https://sini921.github.io/repo/sileodepiction/icon/noredirect.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/noredirect/js.json
+Name: NoRedirect
+Description: 停止指定的应用程序重定向到App Store、Safari或其他应用程序。
+Maintainer: Lessica <82flex@gmail.com>
+Author: Lessica <82flex@gmail.com>
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.libsandy
+Architecture: iphoneos-arm64e
+Version: 2.1
+Installed-Size: 832
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.noredirect_2.1-roothide.deb
+Size: 91416
+MD5sum: 2eb42cdae42404caa3095c27acbe6284
+SHA1: 3bbfb6c7f24f4ab053adf2ded50323e29af4bf82
+SHA256: 1585507565dd1e30089735a99e87d3ab3ff11cac24d22731c8540f0338184c08
+
+Package: com.sini.singlevpn
+Icon: https://sini921.github.io/repo/sileodepiction/icon/singlevpn.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/singlevpn/js.json
+Name: SingleVPN
+Description: 将 VPN 状态和无线状态合并到一个图标中。
+Maintainer: 82Flex <82flex@gmail.com>
+Author: 82Flex <82flex@gmail.com>
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 2.1-2
+Installed-Size: 420
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.singlevpn_2.1-2-roothide.deb
+Size: 35308
+MD5sum: 3642bbd5e4bfd0136c05f2cf7897de04
+SHA1: e857b4ca8e5cedc50bfeafaa36039f2952dbb9af
+SHA256: fcf1536c74c6eb1530aa1e0ac69fd6c0a5a72740f84320de6e773c8e12f1db6a
+
+Package: com.sini.tgextra
+Name: TGExtraFE
+Icon: https://sini921.github.io/repo/sileodepiction/icon/tgextra.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/tgextra/js.json
+Description: 支持Telegram、Swiftgram等的多功能插件，能保存频道限制下载文件、禁用广告等；三指长按（建议在“设置”页面）手势打开设置；或底部「设置」—>长按倒数第三个按钮打开插件；如果打不开，先把语言切换自带的英文或者香港中文等—>再长按倒数第三个按钮。
+Maintainer: choco/waruhachi/TheWinner02/thewinner0217/daodao
+Author: choco/waruhachi/TheWinner02/thewinner0217/daodao
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.3-3
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini.tgextra_1.3-3-roothide.deb
+Size: 6124136
+MD5sum: f5754ec9a06054e4920b7a53442c00a4
+SHA1: d243518c71181ab354eacdbdc86ba5e7ec60767e
+SHA256: 79802f5b5ac031cd7cdc518c1111088e3cb91e6bb6c0f1e92dbbec516e5d586c
+
+Package: com.sini921.appstoretroller
+Name: AppStoreTroller
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/appstoretroller/js.json
+Architecture: iphoneos-arm64e
+Version: 0.1.2-13
+Installed-Size: 1764
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.appstoretroller_0.1.2-13-roothide.deb
+Size: 283444
+MD5sum: fe8c0521a8cb21f18d22194f661cd59a
+SHA1: 0718cfcb1eb98a6bc6d6e967789f9c78cc103e65
+SHA256: c5ecf1dbab983970d20127ac2617fde7dd801a0174a0c220c7d0fecc1f6aec45
+
+Author: ren7995 & SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/atria.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/atria/js.json
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Description: 适用于iOS 13-16的主屏幕布局编辑器，基于开源修改编译的中文版，去掉了Alderis Color Picker依赖，编译支持roothide。
+Maintainer: ren7995 & SINI
+Name: Atria
+Package: com.sini921.atria
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.4.1-8
+Installed-Size: 992
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.atria_1.4.1-8-roothide.deb
+Size: 215312
+MD5sum: 42ee46d623f941d0c473d8420007a399
+SHA1: f081ce0dd591b879de519690cbb89386a79f294b
+SHA256: 830549bdd9b91bf0628803739095f032228db94f59886be303067a0fd6f157d3
+
+Package: com.sini921.batterybuddy
+Name: BatteryBuddy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/batterybuddy.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/batterybuddy/js.json
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: love.litten.batterybuddy
+Description: 一个可爱的电池，基于开源修改编译。新增自定义颜色。
+Maintainer: Traurige & neilsardesai & SINI
+Author: Traurige & neilsardesai & SINI
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.3.5-14
+Installed-Size: 656
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.batterybuddy_1.3.5-14-roothide.deb
+Size: 243728
+MD5sum: 9aba5fadeff569d7d5d16324c51c6367
+SHA1: 728e3bbc4378993f359a58a696b0fd4387abbb32
+SHA256: 2a265d7ab5e1a66579fb7e15260e20158a264a58ca410e19a44f4e4bb8d933d1
+
+Package: com.sini921.ccborder
+Name: CCBorder
+Description: 控制中心调整，基于开源修改编译，去掉了AlderisColorPicker依赖
+Maintainer: fiore & p2kdev & SINI
+Author: fiore & p2kdev & SINI
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/ccborder.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/ccborder/js.json
+Architecture: iphoneos-arm64e
+Version: 1.1.2-42
+Installed-Size: 1008
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.ccborder_1.1.2-42-roothide.deb
+Size: 207256
+MD5sum: ff23ed12f6cbe0b040bdfedba898302e
+SHA1: 0937dabe68580d980c534ffbab00710bf99a342e
+SHA256: 20b03c60c480e887b62c9397a48f92218684ce67e3db460a46352bd6166b418f
+
+Package: com.sini921.ccborder
+Name: CCBorder
+Description: 控制中心调整，基于开源修改编译，去掉了AlderisColorPicker依赖
+Maintainer: fiore & p2kdev & SINI
+Author: fiore & p2kdev & SINI
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/ccborder.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/ccborder/js.json
+Architecture: iphoneos-arm64e
+Version: 1.1.2-44
+Installed-Size: 1028
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.ccborder_1.1.2-44-roothide.deb
+Size: 213756
+MD5sum: a726f8ab424792480733894af5a64c65
+SHA1: e3a95a238f009ab1a74e9f13ed4daf1d0521bc10
+SHA256: a9b9349ceab6ccfea9f58fad87fa684a976e600b3a99a25ff6235b4dced3c655
+
+Package: com.sini921.chromahomebarx
+Name: ChromaHomeBarX
+Icon: https://sini921.github.io/repo/sileodepiction/icon/chromahomebarx.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/chromahomebarx/js.json
+Depends: mobilesubstrate
+Description: 底部横条动态颜色，基于开源代码重新编译，修复支持iOS15+无根/隐根越狱，去掉了Alderis Color Picker依赖。
+Maintainer: Afnan Ahmad & SINI
+Author: Afnan Ahmad & SINI
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.3-3
+Installed-Size: 516
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.chromahomebarx_1.3-3-roothide.deb
+Size: 82008
+MD5sum: 3f9dd015a22fdec5154fa380059b9d3e
+SHA1: f16c2a67391d29a0267ece5292c8e18e03b9ca2e
+SHA256: a3522078a88762afb80a50cb09c938a8caaadf509064b2396d472a2da5fcb38f
+
+Package: com.sini921.classicfolders3
+Name: ClassicFolders3
+icon: https://sini921.github.io/repo/sileodepiction/icon/classicfolders3.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/classicfolders3/js.json
+Depends: mobilesubstrate, preferenceloader, firmware(>=15.0)
+Description: 经典文件夹，基于开源代码优化编译。
+Maintainer: CoolStar & Lizynz & SINI
+Author: CoolStar & Lizynz & SINI
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.0.6-12
+Installed-Size: 4272
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.classicfolders3_3.0.6-12-roothide.deb
+Size: 3231016
+MD5sum: 4835c6bed027b0b4656251b5b1ba50a0
+SHA1: d268e84c370de1430ccf410b1015781790230851
+SHA256: 7601c68060a8eaab762aecabe740cfb54876590c2a982f3b10eedf97c75a191c
+
+Package: com.sini921.cozybadges
+Name: CozyBadges
+Depends: firmware (>= 13.0), mobilesubstrate
+Description: App的名字变成通知数量，基于开源优化编译适配roothide。去掉了Alderis Color Picker依赖
+Maintainer: NoisyFlake & SINI
+Author: NoisyFlake & SINI
+Section: Tweaks
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cozybadges.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/cozybadges/js.json
+Architecture: iphoneos-arm64e
+Version: 2.2-4
+Installed-Size: 496
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.cozybadges_2.2-4-roothide.deb
+Size: 49064
+MD5sum: 11eab505deed4d9f8ca5c2597041840c
+SHA1: 0b32bef0cf9f8fc12d7bd27522fcfc42d9239b91
+SHA256: c2387649e140764e96f02336f498c05cadde43452d3a77c911daaef6bb4cd8ed
+
+Package: com.sini921.cursorpro
+Name: CursorPro
+Description: 光标简单优化
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cursorpro.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/cursorpro/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-4
+Installed-Size: 460
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.cursorpro_0.0.1-4-roothide.deb
+Size: 53684
+MD5sum: 09d7eab228945ee82772a9d225985115
+SHA1: d795b9f48d6a311e3924067675df126c3b81d13f
+SHA256: 45ea15290a8f3e4909ce8aeb84b6db396426dffe314c8d1d3414e85a15fa168a
+
+Package: com.sini921.cylinderreborn
+Name: CylinderReborn
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.6011), preferenceloader
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cylinderreborn.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/cylinderreborn/js.json
+Description: 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。
+Maintainer: Ryan Nair & SINI
+Author: Ryan Nair & SINI
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.2.0-1
+Installed-Size: 1840
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.cylinderreborn_1.2.0-1-roothide.deb
+Size: 337288
+MD5sum: 78abdbcd0427b596fd8a824b3add1a2c
+SHA1: 6fc2bef27678afe709dd161abc931ce430d2e0d3
+SHA256: 0450128f57473c0e862ddce18a94c8d3282c11ed5f53cd2f50181ab7bfba5e2c
+
+Package: com.sini921.disabledwarning
+Name: DisabledWarning
+Description: RootHide(黑名单)与RootHideInject(白名单)每次打开都让我卸载openssh，卸载是不可能卸载的，所以去掉这个警告弹窗
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/disabledwarning.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/disabledwarning/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-2
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.disabledwarning_0.0.1-2-roothide.deb
+Size: 3508
+MD5sum: cd6269e2d5f8ee7f026879968684d8b7
+SHA1: f6cb786eb45c7aae1646226fda8b7455bd654bae
+SHA256: 37d289f04f6836b978d52b3d2dcaec80c983e2a890f1422dd5e069c57581e914
+
+Package: com.sini921.donut
+Name: Donut
+Description: 桌面图标通知角标变成空心小圆圈
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/donut.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/donut/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-2
+Installed-Size: 396
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.donut_0.0.1-2-roothide.deb
+Size: 34964
+MD5sum: 65e0cc9997b25682d96eeea54a490aed
+SHA1: 0c7940d265cf92bb1191dd275ef2ad748eaf8789
+SHA256: a9d22037a81f954ec5007ea15ac49dc9511a12157b85f8686fc70c7479496989
+
+Package: com.sini921.eneko
+Name: Eneko
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Description: 使用自定义视频为锁屏与桌面壁纸，基于开源重新编译，去除LibGcUniversal依赖，编译适配roothide。
+Maintainer: Traurige & SINI
+Author: Traurige & SINI
+Section: Tweaks
+Icon: https://sini921.github.io/repo/sileodepiction/icon/eneko.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/eneko/js.json
+Architecture: iphoneos-arm64e
+Version: 1.4-5
+Installed-Size: 628
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.eneko_1.4-5-roothide.deb
+Size: 208520
+MD5sum: 846c5f825a4eb36fdb1972db7b82dd69
+SHA1: c9e1d995ce76f36da991723a69b273aced525183
+SHA256: 13157b87824c355fe38eb91969a931fc424cd7c21e3240e1d50e698dec699b8a
+
+Package: com.sini921.ersatz
+Name: Ersatz
+Depends: mobilesubstrate, preferenceloader
+Description: 替换系统范围内的任何文本！基于开源直接编译适配roothide。
+Icon: https://sini921.github.io/repo/sileodepiction/icon/ersatz.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/ersatz/js.json
+Maintainer: Skitty & SINI
+Author: Skitty & SINI
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.1-2
+Installed-Size: 408
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.ersatz_1.0.1-2-roothide.deb
+Size: 32500
+MD5sum: 033a1c844968bb854d79127e1583f618
+SHA1: b48339080789254c1801d58d140a9a6cbe6a1735
+SHA256: 50b1f46999ad116abdd47ad3c806826b57a437827801c2c2744aad080190d30b
+
+Package: com.sini921.fakesignalbar
+Name: FakeSignalBar
+icon: https://sini921.github.io/repo/sileodepiction/icon/fakesignalbar.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/fakesignalbar/js.json
+Description: 自定义运营商名称、信号强度、蜂窝连接等等！基于开源汉化编译。
+Maintainer: alias20
+Author: alias20 & SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 0.1-7
+Installed-Size: 404
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.fakesignalbar_0.1-7-roothide.deb
+Size: 25732
+MD5sum: f264388d7618a9f762ee61db8a4303a0
+SHA1: 60524f843cde84e2291ad6c6fcde9de7b445e60a
+SHA256: 702598616f466818dc5c6b8933f57076ba441693b974680dd8ba37fcd7842d4f
+
+Package: com.sini921.folderpro
+Name: FolderPro
+Description: 文件夹简单优化
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/folderpro.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/folderpro/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-39
+Installed-Size: 1524
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.folderpro_0.0.1-39-roothide.deb
+Size: 520796
+MD5sum: 206e77f07339b7c1ecc0cad4226da383
+SHA1: 17c1647eb77590457c8b4fee81b97b5393f3fe3a
+SHA256: cff2b2471469b790af32672d08b1a3e8eb68eaabfe75393e49356c1ed485c08a
+
+Package: com.sini921.freepip
+Name: FreePIP
+icon: https://sini921.github.io/repo/sileodepiction/icon/freepip.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/freepip/js.json
+Description: 任意调整画中画大小和位置，长按画中画窗口切换模式，基于开源重新编译，优化了一些代码，改进了一些细节。
+Maintainer: Soh Satoh & SINI
+Author: Soh Satoh & SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.6-3
+Installed-Size: 440
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.freepip_0.0.6-3-roothide.deb
+Size: 43180
+MD5sum: 296377b140a28f56462b19a1e47315ff
+SHA1: aab2a0cd1df4d2ddb4e3d00670e0c95fedf211ea
+SHA256: 06f29d9cc51c9f3e36988d3790c6833e1bed95edd916dfc7ec315e45dc01e175
+
+Package: com.sini921.griddy
+Name: Griddy
+icon: https://sini921.github.io/repo/sileodepiction/icon/griddy.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/griddy/js.json
+Description: 将桌面图标放在任何你想要的地方！
+Maintainer: mikifp & SINI
+Author: mikifp & SINI
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 1.0.5-1
+Installed-Size: 428
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.griddy_1.0.5-1-roothide.deb
+Size: 41984
+MD5sum: 97740fe16dcec31ff7e9897966c62ec3
+SHA1: 924251be351e3647d607dd6c8bee2f485ca26d13
+SHA256: 1ada8468e763e2a31a1c1188156b5148202e834842a50d2ca47c917093a4db7b
+
+Package: com.sini921.indicators
+Name: Indicators
+Icon: https://sini921.github.io/repo/sileodepiction/icon/indicators.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/indicators/js.json
+Depends: mobilesubstrate
+Description: VPN、勿扰模式、手电筒打开时右上角显示对应的指示灯，基于开源重新编译，修复支持iOS15+无根/隐根越狱。
+Maintainer: LacertosusDeus & SINI
+Author: LacertosusDeus & SINI
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.2-23
+Installed-Size: 584
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.indicators_1.2-23-roothide.deb
+Size: 81620
+MD5sum: 237088f9d8c1d263559c01b97490f231
+SHA1: 490165bbfb620b4cb7ddcc4279527ff7df9d587c
+SHA256: ed29638c7c10ea61c5a8424900f49008e749cf443b50e8d381e3b3f7bbc650ce
+
+Package: com.sini921.kayokolite
+Name: KayokoLite
+Description: 基于82Flex的Kayoko开源项目重新修改编译
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/kayokolite.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/kayokolite/js.json
+Architecture: iphoneos-arm64e
+Version: 4.3.3-19
+Installed-Size: 3128
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.kayokolite_4.3.3-19-roothide.deb
+Size: 808584
+MD5sum: e62ee99a56bfbd549414ba3362783051
+SHA1: 7e427205b9dbfe71c3945b2720c30e0c5a4962f5
+SHA256: 708ca20891a9f27071c06025ae82a146223f2251e3158e0af1c29ed162af0dfc
+
+Package: com.sini921.liquidglassswitch
+Name: LiquidGlassSwitch
+Description: 液态玻璃开关
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/liquidglassswitch.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/liquidglassswitch/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-9
+Installed-Size: 660
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.liquidglassswitch_0.0.1-9-roothide.deb
+Size: 117096
+MD5sum: c831783d813607d041ab8c18b900b685
+SHA1: 81ec14fb629b3533a45c09a463b4f8a3e39d2066
+SHA256: 1563610a2a41bdac24f9d72c7581591b010e44fb6b075066802a538bba092db1
+
+Package: com.sini921.lockscreenhelper
+Name: LockScreenHelper
+Description: 锁屏界面相关的简单优化
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist, com.opa334.libsandy
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lockscreenhelper.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/lockscreenhelper/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-21
+Installed-Size: 732
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.lockscreenhelper_0.0.1-21-roothide.deb
+Size: 90712
+MD5sum: d1fba871ac8bdb47b5d087212d8466f0
+SHA1: 5ec2c22a537ccc8de6c2b1b027ff1e0d9a07b7b3
+SHA256: c870394b54c036a542d68c5c8e53f4a93b111a835465a7f645a7c921ae7e4c95
+
+Package: com.sini921.lstimeseconds
+Name: LSTimeSeconds
+Icon: https://sini921.github.io/repo/sileodepiction/icon/lstimeseconds.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/lstimeseconds/js.json
+Description: 为锁屏时间增加秒数。基于开源编译适配roothide。
+Maintainer: b4db1r3 & SINI
+Author: b4db1r3 & SINI
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.0.5-1
+Installed-Size: 388
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.lstimeseconds_0.0.5-1-roothide.deb
+Size: 33980
+MD5sum: 4109410645f4d625de24bb03ca36a236
+SHA1: d598cfc518a0010fcd50a6dbaab8087a5a9f5808
+SHA256: 2ba0a9d17dee19c369648f1fbafde236b5852f9b7aeea8972e062ef0bc32e6c3
+
+Package: com.sini921.morecomplications
+Name: MoreComplications
+Description: 添加更多的锁屏小组件，基于开源重新编译，直接适配roothide。
+Maintainer: Skitty & SINI
+Author: Skitty & SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), preferenceloader
+Icon: https://sini921.github.io/repo/sileodepiction/icon/morecomplications.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/morecomplications/js.json
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Installed-Size: 360
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.morecomplications_1.0-1-roothide.deb
+Size: 16984
+MD5sum: 5ae382a7c92675642b36360edc6f9102
+SHA1: 24c940c306dd69947fdc06425dc8ca1a08215223
+SHA256: d03649e59a7a0531280c6caf7751ad04992978c54afe85e03bd1f94b8f41f944
+
+Package: com.sini921.pscamera
+Name: PSCamera
+Description: 系统相机App简单优化，使用了一些PoomSmart的开源代码
+Maintainer: PoomSmart & SINI
+Author: PoomSmart & SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/pscamera.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/pscamera/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-5
+Installed-Size: 600
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.pscamera_0.0.1-5-roothide.deb
+Size: 121828
+MD5sum: de96957b28bba0c9daee2b8433b22a53
+SHA1: ecfb83ccb3e597e1889b6050106c52088c422a55
+SHA256: 4867e0cdd3f763b823edd600907352515544fdf23bbb85fa7351bb1d6e33c063
+
+Package: com.sini921.quickactions
+Name: QuickActions
+Icon: https://sini921.github.io/repo/sileodepiction/icon/quickactions.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickactions/js.json
+Description: 锁屏界面的相机与手电筒按钮自定义，基于开源修改编译，添加一些电源操作。
+Maintainer: Cameron Katri & SINI
+Author: Cameron Katri & SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.1-5
+Installed-Size: 468
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.quickactions_1.0.1-5-roothide.deb
+Size: 47580
+MD5sum: 084b8d33fcd29e173edecd1d40d7ed69
+SHA1: e1665082c0d12f16ec0c72c9dda5f46703a696af
+SHA256: c5ae609fae06677c9765ff345b4acf5d231336376c3bfa4fb9009c07d060e5ee
+
+Package: com.sini921.quickappskill
+Name: QuickAppsKill
+Icon: https://sini921.github.io/repo/sileodepiction/icon/quickappskill.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickappskill/js.json
+Description: 在后台界面添加一个清除所有App的按钮
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.1-14
+Installed-Size: 532
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.quickappskill_0.0.1-14-roothide.deb
+Size: 61144
+MD5sum: 1427867dcd21550838f032abc1472bd3
+SHA1: 0f456956a4133616cd59645dcf1567e8c18dbdaa
+SHA256: 02e6e1ebab680fd0f4d710136fd3dcdbacd13cec10c3e766d11ae8aaa1720d35
+
 Package: com.sini921.randommagic
 Name: RandomMagic
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
@@ -11363,6 +12119,78 @@ Size: 82616
 MD5sum: 42da199f7dcc4373a1df24973a97ea9c
 SHA1: 6913bb0cd8d15dced84288e092ad7d66a0fba882
 SHA256: 437ff8cffe801b853d5567d08aac144341b2b6bcfe88507646c8069de6987b04
+
+Package: com.sini921.removequickactionsbutton
+Name: RemoveQuickActionsButton
+Description: 隐藏锁屏界面的相机与手电筒
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/removequickactionsbutton/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.removequickactionsbutton_0.0.1-roothide.deb
+Size: 2576
+MD5sum: 2b5402b70eb9f8797c1a0a1a95e4bc16
+SHA1: c90bf42941394c518e54c631315179e763d3d5bd
+SHA256: 1ab38a66af4de4fdab2015972a63adddd5000f36d4232ad0cec44bf260632fa9
+
+Package: com.sini921.smoothinstall
+Name: SmoothInstall
+Description: 简化roothide越狱安装rootless插件时的流程
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/smoothinstall.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/smoothinstall/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.smoothinstall_0.0.1-1-roothide.deb
+Size: 5660
+MD5sum: d3cedd802c23ace89ac4315931e64dd4
+SHA1: 1e3438d023fde293d808826e388c5eb2fc7ac722
+SHA256: 258ed08b3307e03d087a328fd8af935b63aeaa2e7593ca693200ee50da3a8038
+
+Package: com.sini921.switchpro
+Name: SwitchPro
+Description: 开关简单美化, 旨在为需要SnowBoard的开关美化功能但不需要SnowBoard的其他功能的情况下使用
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Icon: https://sini921.github.io/repo/sileodepiction/icon/switchpro.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/switchpro/js.json
+Architecture: iphoneos-arm64e
+Version: 0.0.1-9
+Installed-Size: 524
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.switchpro_0.0.1-9-roothide.deb
+Size: 85336
+MD5sum: 65786d57eb172495b9b2eedab434f0d7
+SHA1: f5cb1ece64f8c1b926cf27d0661e096ae25d5bc9
+SHA256: 4e975b2bd59261a49dd91d9b5468663a0bc169cc52d55efa13d39d73800f2bfd
+
+Package: com.sini921.zoomanimation
+Name: ZoomAnimation
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zoomanimation.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
+Description: 桌面动画，可选动画样式，调节动画幅度。
+Maintainer: SINI
+Author: SINI
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.1-13
+Installed-Size: 472
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.sini921.zoomanimation_0.0.1-13-roothide.deb
+Size: 58424
+MD5sum: fef989422f103451e6a548ffde36b5ce
+SHA1: 6a241691134b619930e46b5900b8b0e714809c95
+SHA256: cefde08b70266a3b269465e133e21bb2114b5c574daa3d99cbf14804d80d12f6
 
 Package: com.snapbackup
 Name: SnapBackup 备份恢复
