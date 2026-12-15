@@ -284,6 +284,38 @@ MD5sum: 272ae78432e857959adfd38cc0e19e67
 SHA1: 
 SHA256: 45e5a85ce5d91015e177002a062e2af0043f6792b3a77510b2095eb3bf20f4a0
 
+Package: cn.llld.dock5
+Version: 1.0
+Maintainer: 来了老弟
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Name: Dock5个图标
+Description: Dock 5 icons (Dock5个图标)---roothide
+Section: Tweaks
+Author: 来了老弟
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.dock5_1.0-roothide.deb
+Size: 2928
+MD5sum: 80eaa8d3ed9fd084c2945c01fbe36b4e
+SHA1: 0c971d5689fb9f2c13cb6c1c49271cbfe3ca43a7
+SHA256: e4cd8cbc7b7284522b3357facf77f475137cbe3f6c9439a6bfe6593208eeee4e
+
+Package: cn.llld.dyy
+Name: 自定义电话图片
+Description: Custom phone image, image path （/var/mobile/llld.jpg）png Format is also acceptable.靓仔定制自定义电话图片，图片路径（/var/mobile/llld.jpg）llld.png也可以，作用：拨打电话或来电都是你指定的背景图。已知问题：上下滑通知会闪一下
+Maintainer: 来了老弟 h_h_x_t
+Author: 来了老弟 h_h_x_t
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.dyy/dyy-rootless.json
+Architecture: iphoneos-arm64e
+Version: 1.4
+Installed-Size: 88
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.dyy_1.4-roothide.deb
+Size: 4320
+MD5sum: 7ede47dce99f2070e60cb641fa1efb33
+SHA1: 50742dda3eedf639517ccc6dc99fdd3d2257bd53
+SHA256: 5c4803ff1d2ac9e47a17c9ce940ec9493fd7b78f53d79da7d5537378c2524f91
+
 Package: cn.llld.fixdh
 Name: phonefix
 Description: Solve the problem of phone keyboard shrinking and shifting after changing a large resolution.解决更改很大分辨率后电话键盘缩小和移位的问题。（适用于分辨率高度3050-3350）
@@ -300,6 +332,38 @@ Size: 4284
 MD5sum: 635d07577682bac4d23eb7bd50491168
 SHA1: 
 SHA256: 1545d2b936ffdc69bf3a24e6a89e294e72cc70d88c5fe250e3ac581d3dbcef69
+
+Package: cn.llld.fixdh
+Name: phonefix
+Description: Solve the problem of phone keyboard shrinking and shifting after changing a large resolution.解决更改很大分辨率后电话键盘缩小和移位的问题。（适用于分辨率高度3050-3350）
+Maintainer: 来了老弟
+Author: 来了老弟 h_h_x_t
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.fixdh_0.0.2-roothide.deb
+Size: 4164
+MD5sum: ea2f7ff63b33612be0df23bc1ea28627
+SHA1: c4becd92b5b4a140106ae4362419732cd1f52387
+SHA256: 68712ab27e8d360dc93403b11c18e3a22e2dec5b052d7ea152b7e5f4d11d07b5
+
+Package: cn.llld.fixdh1
+Name: phonefix
+Description: Solve the problem of phone keyboard shrinking and shifting after changing a large resolution.解决更改很大分辨率后电话键盘缩小和移位的问题。（适用于分辨率高度2800-3050）
+Maintainer: 来了老弟
+Author: 来了老弟 h_h_x_t
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.fixdh1_0.0.1-roothide.deb
+Size: 4168
+MD5sum: 9467c75f83162662921b863262036b40
+SHA1: 853cca814b83a2b47e083c5adeb4277c1adb8cbe
+SHA256: 2a03374ba23ac43d619dbc465c3ea18c1c170d6e55a7c79bc31994c1a7176df4
 
 Package: cn.llld.fixdh1
 Name: phonefix
@@ -350,6 +414,70 @@ MD5sum: a8f716dde02241e716779e77f42e3225
 SHA1: 
 SHA256: eebee98e3d09d344a1938b2c4245f544ee0ad91cd3807d2988c998b3eedbc42e
 
+Package: cn.llld.hideallbar
+Version: 1.0
+Section: Tweaks
+Name: 隐藏底部横条
+Author: netskao
+Maintainer: 来了老弟
+Depends: mobilesubstrate,oldabi
+Architecture: iphoneos-arm64e
+Description: Hide home bar隐藏底部横条，需要安装Legacy arm64e Support，介意卸载---roothide
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.hideallbar_1.0-roothide.deb
+Size: 4056
+MD5sum: a7fa6b9d9649e5c8c31fe82bbe3a3837
+SHA1: 2f8973d4244ae675679619554f653015e48aeb6b
+SHA256: fbd945f5c7f08dc29efe0e5d78de0d8cc637b1e2235aa6a58121110bc9bd1871
+
+Package: cn.llld.keyboard
+Version: 1.0
+Section: Tweaks
+Maintainer: 来了老弟
+Description: The password box can be used with third-party input methods密码框可用第三方输入---roothide
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Name: 强制第三方输入法
+Author: 来了老弟
+Sponsor: 来了老弟
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.keyboard_1.0-roothide.deb
+Size: 4604
+MD5sum: 4846592ccc3d20db84a298914a1bdc33
+SHA1: 351d96a2b404c06d128beb2190fa6ba3d0671a7a
+SHA256: 276a9afca263dc7250da13666b7bf626b3b31b341723972ee4d2b82bc1d6a097
+
+Package: cn.llld.kztm
+Name: 控制中心透明
+Description: Only the background of the control center is transparent to the desktop (a single module is not transparent), and it is better to use it with coolcc.仅控制中心背景透明到桌面（单个模块没透明），和coolcc一起使用效果更好
+Maintainer: 来了老弟
+Author: 来了老弟
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.kztm_0.0.1-roothide.deb
+Size: 3896
+MD5sum: edf381ff1853a4b90ae062f8fe834e9c
+SHA1: f5db077919459458b34c177e91be4f79f79797db
+SHA256: a48a60bc1c08efacdc54c93078f8330987249dc3b8e9ddc2e03005d821f03d11
+
+Package: cn.llld.ldd
+Name: 灵动岛偏移
+Depends: mobilesubstrate, preferenceloader
+Description: modify the upper and lower offset, left and right offset of the smart island，You need to install Dynamic or bring up Dynamic to match this tweak。设置在手机系统设置中，***调节灵动岛上下的偏移，左右的偏移，大小值***,这是辅助工具，自备灵动岛(DynamicCow之类的)
+Maintainer: 来了老弟 X：h_h_x_t
+Author: 来了老弟 X：h_h_x_t
+Section: Tweaks
+Icon: file:///Library/PreferenceBundles/llldprefs.bundle/icons-llld/ldd1.png
+Architecture: iphoneos-arm64e
+Version: 1.2-1
+Installed-Size: 1108
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.ldd_1.2-1-roothide.deb
+Size: 777656
+MD5sum: a06b8c1c3e76670a5880f2d97955ff89
+SHA1: 923775ec4baf80d1bccef541b72156fc5c2049c3
+SHA256: 9e6a3866c4da316ae6da8580ffe8bf664410827321fee65db7461ff395e2149b
+
 Package: cn.llld.litten.rose
 Version: 1.0.9
 Section: Tweaks
@@ -366,6 +494,22 @@ Size: 449556
 MD5sum: ee17a45952c04c80f3b8a7af649610db
 SHA1: 
 SHA256: a2fc360fe45d507ff0d062bab500e49eb64160839326eff3121c6f68dd6a2b54
+
+Package: cn.llld.nlrq
+Name: 放大农历日期
+Description: Enlarge the built-in lunar calendar and date (the default is a little small)放大自带的农历和日期（默认的有点小）
+Maintainer: 来了老弟
+Author: 来了老弟
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.nlrq_0.0.1-roothide.deb
+Size: 3464
+MD5sum: 41cf6fc1dbddba9ea90792ea24109e6b
+SHA1: b03c753842379a051b7c15512997b5d4f4fe9c7b
+SHA256: 396adc0dba6e5c07e16d2246a9bc0fbb7bcc521036f57ed005716c9e2f47699a
 
 Package: cn.llld.playerbj
 Name: 隐藏播放器通知背景
@@ -384,6 +528,71 @@ Size: 3700
 MD5sum: c885fc556d24308318cd3f2b8ca37faa
 SHA1: 
 SHA256: 2aabacded9500e783e5f091ff5c0b80f71fa3de612df27bfddb12a7f8ccf9207
+
+Package: cn.llld.qqdsq
+Name: 芭比Q
+Depends: mobilesubstrate, preferenceloader
+Description: 给QQ加点小功能，有空就更，功能在手机"系统设置"。调试版本号：v8.9.58和v9.0以上，别的版本需自测。
+Maintainer: 来了老弟 X：h_h_x_t
+Author: 来了老弟 X：h_h_x_t
+Section: Tweaks
+Icon: file:///Library/PreferenceBundles/qqdsqprefs.bundle/icons-llld/tubiao1.png
+SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.qqdsq/qqdsq-rootless.json
+Architecture: iphoneos-arm64e
+Version: 1.3.3
+Installed-Size: 592
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.qqdsq_1.3.3-roothide.deb
+Size: 107132
+MD5sum: 9ef911ab306e82a7e5e32e2744bea39c
+SHA1: 2b988a5695e700f245336c10e955997fdb84dfba
+SHA256: 18dcc2d7b2d4c36cbec5a9baa116b131a609f3973112d7eda459c37b8e62b91b
+
+Package: cn.llld.sdxj
+Name: 隐藏手电相机
+Description: Hide flashlights and cameras，Keep the left sliding negative screen and the right sliding camera.（隐藏手电筒和相机,保留左滑负一屏和右滑相机）
+Maintainer: 来了老弟
+Author: 来了老弟
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.sdxj_0.0.1-roothide.deb
+Size: 2876
+MD5sum: 5d6fdf1826482a428169cd1d1870ddb7
+SHA1: 6827daa76347573b8ebf23d51d04daaa9b8892af
+SHA256: d46fbef71ab3bb714c7aaac7a58e4fc4773acef871ac6a4cbd4e6eae3860b400
+
+Package: cn.llld.sjhx
+Section: Tweaks
+Version: 1.0
+Author: 来了老弟
+Depends: firmware (>= 14.0), mobilesubstrate (>= 0.9.5000)
+Maintainer: 来了老弟
+Name: 双击唤醒
+Architecture: iphoneos-arm64e
+Description: Change single-click to wake to double-click to wake (Settings-Accessibility-Touch-Tap to wake)单击唤醒改为双击唤醒(设置-辅助功能-触控-轻点唤醒)---roothide
+dev: 来了老弟
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.sjhx_1.0-roothide.deb
+Size: 3104
+MD5sum: 325cb14d537d5ff2d71421beafa2cef6
+SHA1: fd9b8ac81f81fdbea45c4da7b72d8a4a7718ece5
+SHA256: 3fe1b49b5030b2a24a70f8a52f80ec342394317c07289725654a55a6c54049eb
+
+Package: cn.llld.sjsp
+Version: 1.0
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Name: 双击锁屏
+Description: Double-click the home screen to lock the device双击锁屏---roothide
+Section: Tweaks
+Maintainer: 来了老弟
+Author: 来了老弟
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.sjsp_1.0-roothide.deb
+Size: 8584
+MD5sum: f147a1c92c477f7451e513286de37797
+SHA1: cbf2794a60576fd36faee7d76a32db579ee99254
+SHA256: 5eba17a8f4b12afbf5d67f848e6e1e4f6dfc8d6a60b8e8d185139b39269302b7
 
 Package: cn.llld.smartnotifications2
 Maintainer: 来了老弟 X：h_h_x_t
@@ -418,6 +627,40 @@ Size: 465716
 MD5sum: 9eabe35588d118a11d87eb785fff3b57
 SHA1: 
 SHA256: 4223adcceaed9d6fb49e85afdfe3f21984c51d012366d42ebe8a97965f5117fa
+
+Package: cn.llld.tmts
+Name: 全局透明Max
+Depends: mobilesubstrate, preferenceloader
+Description: Customize notifications, control center, multitasking background module transparency。自定义全局透明度(包含 播放器，负一屏，通知，控制中心，多任务后台模块等，有空就更)
+Maintainer: 来了老弟 X：h_h_x_t
+Author: 来了老弟 X：h_h_x_t
+Section: Tweaks
+Icon: file:///Library/PreferenceBundles/tmllldprefs.bundle/icons-llld/qjtmmax.png
+Architecture: iphoneos-arm64e
+Version: 0.1
+Installed-Size: 448
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.tmts_0.1-roothide.deb
+Size: 116760
+MD5sum: 3c7a183cfe9b2838fc313d7a2bea2ef1
+SHA1: 561f405a95cf024e87a6d34dc000d483918919fe
+SHA256: a84cf0555bd9e8b6976358ac85ea6594787b75c525d36f93933dffb889ac5fb5
+
+Package: cn.llld.tmts
+Name: 全局透明Max
+Depends: mobilesubstrate, preferenceloader
+Description: Customize notifications, control center, multitasking background module transparency（alpha）。自定义全局透明度(包含 播放器，负一屏，通知，控制中心，多任务后台模块等，有空就更)，202401192005:增加专注模式和二级模式，拆开负一屏和文件夹背景单独设定.(群是那个芭比Q，满了，待扩张)
+Maintainer: 来了老弟 X：h_h_x_t
+Author: 来了老弟 X：h_h_x_t
+Section: Tweaks
+Icon: file:///Library/PreferenceBundles/tmllldprefs.bundle/icons-llld/qjtmmax.png
+Architecture: iphoneos-arm64e
+Version: 0.2
+Installed-Size: 448
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.tmts_0.2-roothide.deb
+Size: 118160
+MD5sum: c85a59b8a02c240572cdf41a546b2287
+SHA1: db2f8db0a57b4c0a930dac222bde0a68471ff8ba
+SHA256: e19481d2892510d7438f3e8fe2e080ef78ca261deeef3fab53fb06da8abc737a
 
 Package: cn.llld.tmts
 Name: 全局透明 Max
@@ -469,6 +712,21 @@ Size: 195788
 MD5sum: f9b3d460fb8d05e3d14e3a19021eadde
 SHA1: 
 SHA256: b01e25f8e0dd58c71ff989654eca6ce22d48d23bc2de8128c4067a5da99650da
+
+Package: cn.llld.ycdock
+Version: 1.0
+Description: Hide Dock Bar Background透明Dock栏背景---roothide
+Section: Tweaks
+Maintainer: 来了老弟
+Name: 隐藏Dock背景
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Author: 来了老弟
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.llld.ycdock_1.0-roothide.deb
+Size: 3764
+MD5sum: 851769f3c715014119d471b4bf27f812
+SHA1: 05647acc000ee961180d1f7e732421a3a476ce3e
+SHA256: 3955a8138d2f9ed67ef1a04bfebb8e797b608b58ff257e0da75eb27cfe2b0a45
 
 Package: cn.llld.ycvpn
 Name: 隐藏项
@@ -8211,6 +8469,21 @@ MD5sum: af242b70631cd78e4992819257f398ec
 SHA1: 
 SHA256: 3c360ba1382499cc6a2acbd66a7aea824f4c0ad2063e3233100857986a52ebef
 
+Package: com.llld.bfb
+Version: 0.1-1
+Section: Tweaks
+Maintainer: 来了老弟
+Depends: firmware (>= 14.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Name: 音量亮度增加百分比
+Description: Volume brightness increase percentage音量亮度增加百分比---roothide
+Author: 来了老弟
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.llld.bfb_0.1-1-roothide.deb
+Size: 5504
+MD5sum: 703f6e6b29f9f7cea801e97073444781
+SHA1: 8e90ac8e5ddfb6b600b72f296ea8bb672299c4e7
+SHA256: 2d10204674161fcedf927f45fda731ceea861c9d2c4000a5931bf4d14c6380ed
+
 Package: com.llld.fugap
 Version: 2.2.4
 Section: Tweaks
@@ -8700,6 +8973,26 @@ Size: 1844960
 MD5sum: d6c626312316f276fea4b1471a2b1f4d
 SHA1: 912e906b4421528f5262e4ee2224295c987650eb
 SHA256: 57d2b461ed0dac4f4bec0bb77694887baac836cdc1c0a02cf903d5e9e47a678f
+
+Package: com.miguelaka95.bettercc
+Name: BetterCC
+Version: 0.0.51
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Depends: mobilesubstrate, firmware (>= 14), ws.hbang.common (>= 1.17), com.opa334.ccsupport
+Installed-Size: 1828
+Author: Miguelaka95 <miguelaka95@gmail.com>
+Maintainer: 来了老弟
+Description: Customize your Control Center!_________仅测试用,有问题卸载---roothide
+ Invisible Modules.
+ Rearrange Connectivity Toggles.
+ Change Modules Size.
+ Weather Widget.
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.miguelaka95.bettercc_0.0.51-roothide.deb
+Size: 141512
+MD5sum: 08fef3edb0d097cd9bae92d35a5b552b
+SHA1: 8c335b1b84f13d9e8342376474acdb3dd8eb5e16
+SHA256: f6a12dd783492340d7f167c850370292ea09a08f490145e9b8c4929a1b86b375
 
 Package: com.miguelaka95.bettercc
 Maintainer: CyPwn
@@ -10913,6 +11206,40 @@ MD5sum: 804d6dad2fad05b1fc5282abb0cdd454
 SHA1: abd098c3752a19f5a6a421292067a4763ec73256
 SHA256: d02bcd0cfd7ec877d8de18c03767b61f8ebd8ce9dd0608ab0fa29ef2e58c91d2
 
+Package: com.wkk.keyboardcatx
+Name: 键盘小猫
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/keyboardcatx.png
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0-5
+Installed-Size: 960
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.wkk.keyboardcatx-1.0-5-roothide.deb
+Size: 179972
+MD5sum: 9c252384dac66711fadf00545571ef3d
+SHA1: 32f2734e9435d4d639d80853f2306e93bfd7af46
+SHA256: d5b0fda88b372ff19f3f3c06953218f2e2a444ce1e59e92803cb7a99845bd68d
+
+Package: com.wkk.keyboardcatx
+Name: 键盘小猫
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/keyboardcatx.png
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0-5+size6persist1
+Installed-Size: 1101
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.wkk.keyboardcatx-1.0-5+size6persist1-roothide.deb
+Size: 184040
+MD5sum: 1af74b75553c6f3e7c42d0d22f763281
+SHA1: 3ddd33f3261e0188f5aef1ac68b044f3a1dd96b2
+SHA256: f8ff039e54479a29a2fec519e66fd23d4dd1d0a487d684f7d480befe5ef3209d
+
 Package: com.xhwy.cellcorner
 Name: 页面圆角
 Description: 微信页面圆角
@@ -11146,6 +11473,21 @@ Size: 35592
 MD5sum: ea3dbbfb43ffa89e0551a4f14f341e68
 SHA1: 022e82f3be393b693bc0e2a0e8088749dce72e18
 SHA256: eab4718fb2d1888313a88f92386789da61f53e34ad2cfbdb8adf994612309151
+
+Package: Nets.llld.actionbarreborn
+Version: 1.1-2
+Section: Tweaks
+Maintainer: Nets
+Depends: firmware (>= 14.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Name: ActionBarReborn
+Author: Netskao
+Description: Undo, redo, select all, copy, cut and paste actions on bottom of keyboard. ActionBar Free Reborn Edition,键盘底部的撤消、重做、全选、复制、剪切和粘贴操作。 ActionBar 免费重生版，感谢Netskao辛勤劳作
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/Nets.llld.actionbarreborn_1.1-2-roothide.deb
+Size: 162560
+MD5sum: 2a74369eb05935693365bf0f2096a1ba
+SHA1: eae97b57f4f162fcf4fe2fe619fbca33d92f1223
+SHA256: 29c5df184138315912960f6bdb4199b19bdd499aafee45083b9571a7ed79f15d
 
 Package: org.coolstar.libhooker
 Name: libhooker
