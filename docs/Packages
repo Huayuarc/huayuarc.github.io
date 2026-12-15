@@ -2167,6 +2167,22 @@ MD5sum: 08d8564bcf01ae8cc2297bde5cbc31a9
 SHA1: c0d1dd8168647e154d34da770267b7b8da8aa8d1
 SHA256: 3543d9e047733e94944e0f49057382228bd82ac8b5880f4c55677d888f96bcfa
 
+Package: com.banana.ipadkeyboard
+Name: FlickBar
+Description: 保留 ihone 原生键盘，加入快捷工具栏与按键下滑输入。Keep the native iPhone keyboard with customizable editing tools, menu or horizontal scrolling, compatible third-party bottom toolbars, and number/symbol flicks on supported Apple layouts (iOS 15-17).
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.4
+Installed-Size: 716
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.banana.ipadkeyboard-0.1.4-roothide.deb
+Size: 106192
+MD5sum: a211cf2670cb2965ba9155111d6d4540
+SHA1: e811e8fe18cabc485b135ec772b0eae6b5e52321
+SHA256: 57ca431d7e84153e6032cd7b6718ba7b36b7d64cb4f0d75b222205208efbc131
+
 Package: com.banana.trollpadex
 Name: TrollPadEx
 Description: 为 iPhone 带来更灵活的多任务、窗口与外接显示体验。Enhanced iPhone multitasking and Stage Manager controls based on TrollPad.
@@ -2186,6 +2202,25 @@ Size: 66504
 MD5sum: 53b9d6b3daebd4c1f551917a0a73ffd2
 SHA1: 
 SHA256: ee253d3655790d950c0bbe2509fc9329549324916a2e9dd957f2e43bd6aa705c
+
+Package: com.banana.trollpadex
+Name: TrollPadEx
+Description: 为 iPhone 带来更灵活的多任务、窗口与外接显示体验。Enhanced iPhone multitasking and Stage Manager controls based on TrollPad.
+Maintainer: Banana
+Author: khanhduytran0 & Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), plistbuddy
+Conflicts: com.kdt.trollpad
+Replaces: com.kdt.trollpad
+Provides: com.kdt.trollpad
+Architecture: iphoneos-arm64e
+Version: 2.0.8
+Installed-Size: 704
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.banana.trollpadex-2.0.8-roothide.deb
+Size: 65808
+MD5sum: 540cb4100b03a0b49b847a02959a6333
+SHA1: ae3cecab6a5e647b5a9aba6f562c70f8dd641fe4
+SHA256: 02f05fe287bdd2ab765e5cd7f31c50a7b6a9f95eb01772967bb66fe586a36509
 
 Package: com.banshengnianhua.tracex
 Name: TraceX
@@ -7744,6 +7779,24 @@ Size: 184268
 MD5sum: 28e9b5d8fdcd77eed354d4335242822c
 SHA1: 9dac6ce17becb2c02243011e67b646c380c05f76
 SHA256: 6ba51c7f92baed0a9660614274884105aea677bee71b706478fb2e62256c3fa7
+
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: 可选 SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Installed-Size: 1144
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.iyaway.swapmem-1.2.0-roothide.deb
+Size: 184668
+MD5sum: 5b18107119a899bf4471edb1b5358a1e
+SHA1: 6c4afa9f8a706f3a8263b6ce723ac9ff21995466
+SHA256: d29a83c81b645d5e596bbd70a17fa9bdf4507ad0926b1ccc3b17885c6c36ddcd
 
 Package: com.jaysuen.artmotion
 Name: ArtMotion
@@ -13320,6 +13373,289 @@ Size: 925908
 MD5sum: 70f9e71a0be3c41fdba96d17ad6043a5
 SHA1: e97ca0d2c0e069312af35de3bfc4160889f03cc7
 SHA256: d631d7a2f4f1a5c3be2be4babc4b9b7cd11311e23d1341de14e8b141dbeb6384
+
+Package: iya.banana.dockicon
+Name: DarkIcon
+Description: 自适应图标样式、图标包与图片壁纸暗化。Dark icons on iOS 15-17 and photo wallpaper dimming on iOS 16-18.
+Maintainer: hades
+Author: hades
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 19.0)
+Architecture: iphoneos-arm64e
+Version: 0.9.9
+Installed-Size: 1056
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.dockicon-0.9.9-roothide.deb
+Size: 222964
+MD5sum: 4795418beb7952757b57e8bbb1fee108
+SHA1: 196ea30779e4b21a6b2e1d574de4a789a3821a97
+SHA256: 35c58e36d2cca698374bca915f7303c33ebe514455573f51b182172ac11199cc
+
+Package: iya.banana.duoicon
+Name: Lunora DuoIcon
+Description: Lunora 的精简版本，仅包含右侧星环功能。Right-side Orbit and Capsule status icons with native reveal animations.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Architecture: iphoneos-arm64e
+Version: 0.1.7
+Installed-Size: 1800
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.duoicon-0.1.7-roothide.deb
+Size: 313116
+MD5sum: 4eb66ab98380da24f592f83b53623d3a
+SHA1: c22b78183bd683536ef79dbd518cdd6ccd5a08d4
+SHA256: ae33ce3e467d9f46a0a8919ac674c40b8069a6846102dd465f0e5b0419f3664c
+
+Package: iya.banana.dynamicmusicbg
+Name: DynamicMusicBG
+Description: 让锁屏音乐呈现流动配色、沉浸封面与旋转唱片。Album-art-driven animated color fields for Lock Screen Now Playing on iOS 15 through iOS 18.
+Maintainer: banana
+Author: banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.15
+Installed-Size: 500
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.dynamicmusicbg-1.0.15-roothide.deb
+Size: 59968
+MD5sum: 968430f892f3096225291800e5f84835
+SHA1: 3aaae91cebef005b813d3c7ef73a9fc7e8645f57
+SHA256: 784af62a91140e4cb9646b24ef6e3ea425d3227dde25bf71ec320fc6f225ca38
+
+Package: iya.banana.dynamicnotch
+Name: DynamicNotch · 动态刘海
+Description: 让刘海承载通知、活动与可调玻璃外观。Notch activities, notifications and adjustable glass for iOS 15–26.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 27.0), iya.banana.audioservice (>= 1.0.4)
+Conflicts: com.dth.dynamicnotch, com.dth.dynamicnotch-rootless, com.dth.dynamicnotch-roothide
+Architecture: iphoneos-arm64e
+Version: 0.1.4
+Installed-Size: 1540
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.dynamicnotch-0.1.4-roothide.deb
+Size: 258364
+MD5sum: f269e47718ce4c6da96b8f830886258f
+SHA1: abba118e76ff90f7dabd165d831e2823de18d441
+SHA256: f8d52b8b37792250264726472a94f4e61442f9d9f1642bc9bca7d1543daa8f25
+
+Package: iya.banana.facetimeaudioenabler
+Name: FaceTime Audio Enabler
+Description: 在ios 15-18 上启用 FaceTime Audio, 并按系统版本采用对应的安全流程。Enables FaceTime Audio with a scoped runtime override on iOS 15-17 and a guarded MobileGestalt workflow on iOS 18+.
+Maintainer: hxhlb
+Author: hxhlb
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.6
+Installed-Size: 832
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.facetimeaudioenabler-1.0.6-roothide.deb
+Size: 66776
+MD5sum: 163749169b324dd7e3d48b6241304645
+SHA1: f6434f385400dc43d0da555750149590705038af
+SHA256: d2d631f937a05abe077e5f70ea9a1d951cc355b72c42a8f76ed47c9cf13b5a3f
+
+Package: iya.banana.hide2less
+Name: 隐根转无根
+Description: 在手机上将受支持的 RootHide 插件和 App包转换为 Rootless 安装包。Convert supported RootHide tweak and app packages to Rootless on device.
+Maintainer: Banana
+Author: Banana
+Section: Utilities
+Depends: firmware (>= 15.0), dpkg (>= 1.21.18), ldid, shell-cmds
+Architecture: iphoneos-arm64e
+Version: 0.1.3
+Installed-Size: 580
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.hide2less-0.1.3-roothide.deb
+Size: 162692
+MD5sum: 00336229118ffb45fa121f60b2c79560
+SHA1: 1d4f197c8355d16546efa6835de6a60de88f2fd4
+SHA256: 261e46190c7ae64bd0fe706c7daefd0768a85fc35faca34dc985d258f6ef5f2b
+
+Package: iya.banana.ios27animation
+Name: iOS27 Animation
+Description: 为ios15-18 带来 ioS27风格的系统动面。iOS27-inspired system animations for iOS15-18. Purchase and device activation required.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.9
+Installed-Size: 4144
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.ios27animation-1.0.9-roothide.deb
+Size: 1095192
+MD5sum: 77743978a9047609013e0f86f770da86
+SHA1: 983c86a28e67099c9e650a78548cc5cdebe783ab
+SHA256: ce627f4bc659417c0e7013be149902a3536c830db2f8559188f163427c7018d6
+
+Package: iya.banana.ios27wallpaper
+Name: StockWallpapers
+Description: 在 ioS 15-18体验多代系统壁纸与动态效果。Dynamic stock wallpapers for iOS 15–18. Download collections in Wallpaper Library.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Conflicts: iya.banana.ios27wallpaper.lite (<< 0.2.0), iya.banana.stockwallpapers.ios15
+Architecture: iphoneos-arm64e
+Version: 0.2.4-3
+Installed-Size: 5176
+Replaces: iya.banana.stockwallpapers.ios15
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.ios27wallpaper-0.2.4-3-roothide.deb
+Size: 784028
+MD5sum: ac2ccd4251fe672b729385ddcb125fd4
+SHA1: 1e6cddadde1d9fc387978bbea4c8fb45d6057df7
+SHA256: cc6be4ce9adfba21c686e145e49648de0c6c844635f3f5362a327d786f107916
+
+Package: iya.banana.iphoneduoflow
+Name: DuoFlow
+Description: 随倾斜变化的场景效果、横屏侧边 Dock与可展开状态星环。Tilt-driven scene shade, native landscape Dock, status ring and Control Center controls.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 0.1.5
+Installed-Size: 1456
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.iphoneduoflow-0.1.5-roothide.deb
+Size: 166884
+MD5sum: 690cc5c1a5de5dc360d127c97cad0318
+SHA1: fcd73b0ca1145390fdc61e96d240f6dae31d752b
+SHA256: c5e7f5cf0b3e8f2dd2332b1ad356d08dc410977f2f9442aa7d29738f0a3eaa30
+
+Package: iya.banana.iphoneduoicon
+Name: Lunora
+Description: 自由组合玻璃信息胶囊、Duo 状态环与mini Dock，打造完整状态栏体验。Customizable glass status bar capsules with weather, media, notifications and mini Dock.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.1), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Architecture: iphoneos-arm64e
+Version: 1.1.9
+Installed-Size: 6080
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.iphoneduoicon-1.1.9-roothide.deb
+Size: 1082784
+MD5sum: 5de0b1dcb22ca959f2d2544e8dd6778c
+SHA1: fa7aea095f7caaf2e07490c8557a95bad9d5324f
+SHA256: 3870d6c3678ff6e54ffcf3e2afd45c53ffe70f61d7ee7e3a2056102e2671ed1a
+
+Package: iya.banana.jumpguard
+Name: JumpGuard
+Description: 在ios 17.0-17.3.1 上确认、允许或阻止App 发起的跨应用跳转。Confirm or block cross-app launch requests on RootHide iOS.
+Maintainer: hades
+Author: hades
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Installed-Size: 560
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.jumpguard-0.1.2-roothide.deb
+Size: 67104
+MD5sum: d06b289ec14464b7d02cd878b9234d24
+SHA1: 23e7190771b10bfff80d8dcc772cca192e568c90
+SHA256: 60105588c1a7363144800e47ad0b68e0d05d30c3944a1ac3d870c36ccab0df28
+
+Package: iya.banana.multitask
+Name: 一芽分屏 (Iya Split)
+Description: Adjustable split-screen, floating windows and Stage multitasking for iOS 15 - 26.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 0.1.9
+Installed-Size: 2792
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.multitask-0.1.9-roothide.deb
+Size: 499932
+MD5sum: 1c7fbffcfc77c7e13aa6a5679b9ebc70
+SHA1: 6063894158be61ae25656015e085171473d7c36e
+SHA256: e410dcb29e6fee6f6b1f1d788c19a2483b00c56a2f19d887d5fb931ecc06acd6
+
+Package: iya.banana.musichaptics
+Name: MusicHaptics
+Description: 原生音乐触感与四种通用模式，让音乐化作触感。Native music haptics and four universal haptic modes for iOS 15 and later.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, iya.banana.audioservice (>= 1.0.2), firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.2.0
+Installed-Size: 1056
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.musichaptics-0.2.0-roothide.deb
+Size: 119840
+MD5sum: f4cc53830275e27aa85c060a7bb77b7d
+SHA1: cdb9541d9b2628d95fd36bcf58d7ec8101935cd4
+SHA256: 59fe09cc96d7b9fa64ed9053dac342475fc7a16d0c062252941c1ed176a9433f
+
+Package: iya.banana.openspace
+Name: OpenSpace
+Description: 在 ios 17.0-17.3.1 上实现主屏幕自由布局与小组件尺寸切换。Bring free Home Screen placement and native widget resizing to iOS 17 while preserving the system layout.
+Maintainer: banana
+Author: banana
+Section: Tweaks
+Depends: firmware (>= 17.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: iya.banana.ios18sb
+Replaces: iya.banana.ios18sb
+Architecture: iphoneos-arm64e
+Version: 0.1.3
+Installed-Size: 1248
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.openspace-0.1.3-roothide.deb
+Size: 358424
+MD5sum: 971be0ed8de5c546c2ac37d30b8a6bf2
+SHA1: 8195ba6f157f96cf83e9c9279748ebb009afa627
+SHA256: 5510231aa7d53eb2e87e0024019a2103aa8133b3dd7c1eaf89099ac460284328
+
+Package: iya.banana.replacedefapp
+Name: ReplaceDefApp
+Description: 为 ioS 17 集中管理默认 App与支持的链接操作。Unified default-app settings, URL routing and selected-text translation for iOS 17.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 17.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Installed-Size: 908
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.replacedefapp-0.1.0-roothide.deb
+Size: 106728
+MD5sum: b77b29b84b28a472c53aee222d5a4cf5
+SHA1: 05c0b34db6f451667c621dbb080ea47a0e16ada9
+SHA256: 96b2ed337863dd14620ba8fdd1da6da30d4d148061e01d244a65a78e2a09db09
+
+Package: iya.banana.springboardaction
+Name: SpringBoardAction
+Description: 自定义锁屏左右快捷动作，支持扇形与无背景圆弧菜单。Custom lock screen quick actions, apps, and shortcuts for iOS 16-18.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0), firmware (<< 19.0)
+Conflicts: com.cameronkatri.quickactions
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 588
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.springboardaction-1.0.0-roothide.deb
+Size: 78544
+MD5sum: 4cd86ee7773b70deca22e654d40db446
+SHA1: 7c53aec5cbdd70d9818b7190cb27687777857821
+SHA256: e49b31edb27aaf6b739224cfb90890532bfb48c8803ce2db098fc8c685825bac
+
+Package: iya.banana.springboardgame
+Name: SpringBoardGame
+Description: Play Snake, Tetris, Basketball, Breakout, Soccer, and Tank with installed app icons directly on the Home Screen. / 直接在主屏幕上使用已安装 App 图标游玩贪吃蛇、俄罗斯方块、篮球、打砖块、足球和坦克。
+Maintainer: hxhlb
+Author: hxhlb
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: iya.banana.iconsnake, iya.banana.icontetris
+Replaces: iya.banana.iconsnake, iya.banana.icontetris
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Installed-Size: 716
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/iya.banana.springboardgame-0.0.2-roothide.deb
+Size: 118848
+MD5sum: ca81349debb17bb94f49696df6a7bd0c
+SHA1: 746313dd3476463f86ebe7011efeba070ef808a3
+SHA256: e1c4a1b80d2980f6aa68cf0c98409288e57fd48505a4fde889ab59c2d78ed14b
 
 Package: libflex
 Name: libFLEX
