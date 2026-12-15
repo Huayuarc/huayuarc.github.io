@@ -14147,6 +14147,72 @@ MD5sum: 4421f54071de11fb66581ebff80b8325
 SHA1: 933b56d9d43bfe5f1f080b3641f4b41cf4bd37be
 SHA256: 0637541a83709c8e7ec028d068ed8e101a1d4b1320784843cb9315fce1fcaee1
 
+Package: xyz.cypwn.eqex
+Maintainer: CyPwn
+Author: Reed Weichler
+Name: EQE X
+Depends: firmware (>= 15.0), mobilesubstrate, coreutils, xyz.cypwn.xinam1ne
+Section: Tweaks
+Version: 2.2.2.2
+Architecture: iphoneos-arm64
+Description: 全系统参数均衡器。由Sudo为Rootless修改。System-wide parametric equalizer. Modded by Sudo for Rootless.
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/eqe.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.eqex-2.2.2.2-rootless.deb
+Size: 5553480
+MD5sum: 74c0f1df6fddf9456e0cbd4787b892ef
+SHA1: 0310a07916ef6422445eaf72c8c946378ee64d88
+SHA256: 4dbb94ee76f0f99706c8768bf8cbc24d9540eecdc0283ab02e8c76d1b8b5a5c0
+
+Package: xyz.cypwn.eqex
+Maintainer: CyPwn
+Author: Reed Weichler
+Name: EQE X
+Depends: firmware (>= 15.0), mobilesubstrate, coreutils, xyz.cypwn.xinam1ne
+Section: Tweaks
+Version: 2.2.2.2
+Architecture: iphoneos-arm64e
+Description: 全系统参数均衡器。由Sudo为Rootless修改。System-wide parametric equalizer. Modded by Sudo for Rootless.
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/eqe.png
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.eqex-2.2.2.2-roothide.deb
+Size: 5550848
+MD5sum: 6a6d598f94b23a504b4cc797e29f1999
+SHA1: 73b3c99b6597afd6fadb49d5fc7a96af7bb2720b
+SHA256: 12208b8a987a88fd4cb988ccfef379c03dbee3c39f51f8bd701c2e01cb4c7288
+
+Package: xyz.cypwn.nextalarmsx
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/NextAlarmSX-Rootless/icon.png
+Version: 2.0.0
+Name: NextAlarmSX
+Description: SleeperX的附加组件将在锁定屏幕上显示下一个闹钟，以及闹钟在时钟应用程序中触发的时间。An add-on to SleeperX that will display the next alarm on the lock screen and the time until an alarm will fire within the Clock application.
+Author: Joshua Seltzer
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0), xyz.cypwn.sleeperx (>= 4.0.0), preferenceloader
+Conflicts: com.joshuaseltzer.nextalarmsx
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.nextalarmsx-2.0.0-rootless.deb
+Size: 81960
+MD5sum: 9a80bf653f765fbba60294f4f6c54fb1
+SHA1: 945d9f6f36a9c340d8e5e50b4728966ca4060c08
+SHA256: 6d412891a16723b0bb4d700cfeac5f3f9300b1f924f7dcc87e33e062aad0ab56
+
+Package: xyz.cypwn.nextalarmsx
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/NextAlarmSX-Rootless/icon.png
+Version: 2.0.0
+Name: NextAlarmSX
+Description: SleeperX的附加组件将在锁定屏幕上显示下一个闹钟，以及闹钟在时钟应用程序中触发的时间。An add-on to SleeperX that will display the next alarm on the lock screen and the time until an alarm will fire within the Clock application.
+Author: Joshua Seltzer
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>=15.0), firmware (<<26.0), xyz.cypwn.sleeperx (>= 4.0.0), preferenceloader
+Conflicts: com.joshuaseltzer.nextalarmsx
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.nextalarmsx-2.0.0-roothide.deb
+Size: 80632
+MD5sum: 8290820c11f038bc9e753fab00892aad
+SHA1: 5288a5315880b44d3b3ab0d9782913ebf9bf656c
+SHA256: b7864c4ff0da6e7d8d56883d49ff131b59754a543ac8f57c39790e1cd097b4e3
+
 Package: xyz.cypwn.settingsrevamp
 Maintainer: CyPwn
 Icon: https://repo.cypwn.xyz/packages/SettingsRevamp-Rootless/icon.png
