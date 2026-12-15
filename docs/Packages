@@ -2305,6 +2305,22 @@ MD5sum: 43570eb4c29b38aa95efb6f5f33c84d1
 SHA1: 379fd14c3f2b522730c9b69de3ccd16225eb43c5
 SHA256: f645c3c8f5a381fdee1f265cb7f9b1de9e2c63c2d08fb0897d6ddfc77302f993
 
+Package: com.be-huge.floating-view
+Name: floatingView
+Description: 分屏，不必太复杂，一切从简即可。
+Maintainer: be-huge
+Author: be-huge
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Architecture: iphoneos-arm64e
+Version: 1.6.0-6.1
+Installed-Size: 3324
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.be-huge.floating-view-1.6.0-6.1-roothide.deb
+Size: 650188
+MD5sum: 23f9abbffffc84dbe539be9aa0c4c46a
+SHA1: 8d08187be3729ae13602eae29b8e1bdfb17a2076
+SHA256: 307e0c85733415f61d52d61827623518ce59448f6922e46d48c48bc2869f3df5
+
 Package: com.be-huge.insulation
 Name: insulation
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
@@ -13984,6 +14000,74 @@ Size: 23533256
 MD5sum: 129dbc15fc0165442aaab540487794ea
 SHA1: 127e80cd7c6e95816ebf9c1c1c0fcc048275f2f0
 SHA256: 4d8ed8e06c04597ee4ebec917fa589541c2fbdb8d9163fbca4f275dffbe24bfd
+
+Package: xyz.cypwn.airdrop16
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/AirDrop16-Rootless/icon.png
+Version: 1.0.4k
+Name: AirDrop16
+Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible.
+Author: Snail
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.snail.airdrop16.global
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.airdrop16-1.0.4k-rootless.deb
+Size: 191136
+MD5sum: 859d1465d0f18db3e9f4da8afc655964
+SHA1: bf1008f7d172f684fe9c1e00131678951d3cc310
+SHA256: 9d287e415101aa1553929b7bca7caee482afd7d8228a86a10bd3ec5838a29128
+
+Package: xyz.cypwn.airdrop16
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/AirDrop16-Rootless/icon.png
+Version: 1.0.4k
+Name: AirDrop16
+Description: 为AirDrop的“所有人”模式设置时间限制，类似于iOS 16，但更灵活。Set a time limit for AirDrop's 'Everyone' mode, similar to iOS 16, but more flexible.
+Author: Snail
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.snail.airdrop16.global
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.airdrop16-1.0.4k-roothide.deb
+Size: 191032
+MD5sum: e8f1da97b3aeda27815c1ba9bec7b58d
+SHA1: 50ac844c1de2f8dddab8910b1fbc24df8aa51d06
+SHA256: b39e4742896ee905ce635b731cdf53b3478f3902605115a8a94b66b169b0425a
+
+Package: xyz.cypwn.always120
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/Always120-Rootless/icon.png
+Version: 1.2.0k
+Name: Always120
+Description: iOS 15/16 / 120HZ 让 iOS 15/16 ProMotion 设备自动适应/达到 120Hz。iOS 15/16 / 120HZ Make iOS 15/16 ProMotion Devices auto-adpat/reach to 120Hz.
+Author: Snail
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000),preferenceloader,com.opa334.altlist
+Conflicts: com.snail.always120.global
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.always120-1.2.0k-rootless.deb
+Size: 243228
+MD5sum: 15ee38e6a2c80a07912ba5f2d744ba2b
+SHA1: 5998a9380470d1c286a7ade25ea0c72f01572660
+SHA256: cb9cb82639e8c1676931f3795d69a5eb3f908e2f8fcd001b6a9f529344f48281
+
+Package: xyz.cypwn.always120
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/Always120-Rootless/icon.png
+Version: 1.2.0k
+Name: Always120
+Description: iOS 15/16 / 120HZ 让 iOS 15/16 ProMotion 设备自动适应/达到 120Hz。iOS 15/16 / 120HZ Make iOS 15/16 ProMotion Devices auto-adpat/reach to 120Hz.
+Author: Snail
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000),preferenceloader,com.opa334.altlist
+Conflicts: com.snail.always120.global
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.always120-1.2.0k-roothide.deb
+Size: 243060
+MD5sum: 1b8e54c1025aba7dc4af0b5f2168f162
+SHA1: 57b69b2df9e3443775f0340a317418f7140f03b1
+SHA256: 42f4395c30a2969502478dd511873bb43df348ed27ee380a36452261328b7338
 
 Package: xyz.cypwn.callsilent
 Maintainer: CyPwn
