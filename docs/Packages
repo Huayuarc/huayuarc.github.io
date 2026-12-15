@@ -2355,6 +2355,40 @@ MD5sum: 52af048b8bd7bf259e8afb06f1a65828
 SHA1: 
 SHA256: f597483d84419e609e114e90bfb7fb873122b19421eb5a061808258347830f64
 
+Package: com.binglan.kongzhidiy
+Name: CCPrimeX
+Section: Tweaks
+Maintainer: binglan
+Author: binglan
+Description: 控制中心中心美化？
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/binglanKongzhi.png
+Architecture: iphoneos-arm64
+Version: 2.3.6-end
+Installed-Size: 8024
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.binglan.kongzhidiy-2.3.6-end-rootless.deb
+Size: 3739548
+MD5sum: 4a1a47092372e193647bc9a6717f2ac7
+SHA1: 7e5ca27fe3eaa37110653afadee4e999386ec38f
+SHA256: fc984a04504f660151490349fc130a143aae7163ed6a83d0299ebbf7aec7e1e2
+
+Package: com.binglan.kongzhidiy
+Name: CCPrimeX
+Section: Tweaks
+Maintainer: binglan
+Author: binglan
+Description: 控制中心中心美化？
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/binglanKongzhi.png
+Architecture: iphoneos-arm64e
+Version: 2.3.6-end
+Installed-Size: 8024
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.binglan.kongzhidiy-2.3.6-end-roothide.deb
+Size: 3733632
+MD5sum: 8f8cbe4fec376de3263a58efa256a866
+SHA1: 43ee36c85456dc93f110d7c404f2c2cbd1e29154
+SHA256: e5d4fc88bbd76486492947c423da0ba46bf7c761b3de67eaf1cdba9e1a542033
+
 Package: com.binglanqjsy.deb
 Name: 全局水印 Pro
 Description: 添加全局水印相关功能，支持截图水印，录屏水印，套壳截图，套壳录屏。
@@ -8086,6 +8120,38 @@ MD5sum: cc175b537dc88cb214fbfe3797ad8dea
 SHA1: 23fa85ec3b0253f6d044396aa888762030b3c788
 SHA256: d2f921a4f476834e143057c808724d0183dd8d5138e07050b241ea33903ac64a
 
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Description: 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.screenshot-1.0.7-rootless.deb
+Size: 241488
+MD5sum: d2e41f16b38d84c2dbb627e272b94e89
+SHA1: 890ecb464ab56123e5a31ad7207f97a0f3a0cc07
+SHA256: 1ce20f7a3388a7328d26bdd1382d1c257c635f015c980a5337ceb3d0fd4d249a
+
+Package: com.jiboteng.screenshot
+Name: 季伯截图
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Author: 季伯腾
+Maintainer: 季伯腾 <maintainer@jiboteng.invalid>
+Section: Tweaks
+Icon: https://xiaohuoche1.github.io/jibo-repo/CydiaIcon.png
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Description: 支持双指双击截图，也可用单指、双指或三指长按截图，时长可自定义。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.screenshot-1.0.7-roothide.deb
+Size: 241500
+MD5sum: 38e82b14c9c0e989bcfa723ba765aaae
+SHA1: 2b166ed30569c918b354819d1e2b465dac02f5e6
+SHA256: 14374ab72676b378a8ed4bcc4193d0ba83fd59b3e414a672244a0e3a5b253993
+
 Package: com.jiboteng.weatherclock
 Name: 时间卡片
 Section: Tweaks
@@ -8732,6 +8798,42 @@ Size: 4168
 MD5sum: 7143fb85dac144769c08343439f65829
 SHA1: 0b519ccebb10fd2dae6771f2e0d5cfaa04299618
 SHA256: 07a45b3a7028d74941647d3ee6400d720f5d0a75ec2a8b1dd1b5343c79f8a81c
+
+Package: com.lenglengyu.baidunetdiskoutput
+Name: 百度网盘导出文件
+Author: 冷冷雨
+Description: 百度网盘下载管理添加导出按钮
+Depends: mobilesubstrate
+Maintainer: 冷冷雨
+Architecture: iphoneos-arm64
+Section: Tweaks
+Version: 1.0.1K
+Installed-Size: 616
+icon: https://TrollStoreX.Github.io/sileodepiction/DP/icon.png
+Conflicts: com.lenglengyu.baidunetdiskoutput-rootless, byg.iosios.net.baidunetdiskoutput-rootless
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lenglengyu.baidunetdiskoutput-1.0.1K-rootless.deb
+Size: 141920
+MD5sum: eafbfee4e0b68ef80ab22c4ced92a492
+SHA1: aef5b350eaa1ea9f26e3c5f313e484b4ff2bd703
+SHA256: cfd8d59cac452743b17e2c27290b6b892613fb2ec97d086325a392aa9d4314cb
+
+Package: com.lenglengyu.baidunetdiskoutput
+Name: 百度网盘导出文件
+Author: 冷冷雨
+Description: 百度网盘下载管理添加导出按钮
+Depends: mobilesubstrate
+Maintainer: 冷冷雨
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Version: 1.0.1K
+Installed-Size: 616
+icon: https://TrollStoreX.Github.io/sileodepiction/DP/icon.png
+Conflicts: com.lenglengyu.baidunetdiskoutput-rootless, byg.iosios.net.baidunetdiskoutput-rootless
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lenglengyu.baidunetdiskoutput-1.0.1K-roothide.deb
+Size: 142092
+MD5sum: 8d0fca8bfe8b8bc887dd99ad205c1608
+SHA1: 4f12fe64b2f70a371228cd5f38da5d4e09ec5d2b
+SHA256: ba9b29eec5335e0fefca9badc91fe853d1e68e045c12bcd193cb506c875552bf
 
 Package: com.lenglengyu.ghallownetwork
 Name: Allow Network
@@ -11569,6 +11671,44 @@ MD5sum: dde255bfa70923f2e7d3217f238c2a7a
 SHA1: de3c7310cba9b4932ba2944dc381a8f05fe037a0
 SHA256: 1bcfd0140a9ff5d5e15d1b551318aa452cdf792818743b70d2b66b183ed326ad
 
+Package: com.qiop1379.swipeextenderx
+Version: 1.6.1~2
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: MiRO <tweaks_support@miro92.com>
+Author: MiRO <tweaks_support@miro92.com>
+Installed-Size: 614
+Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
+Name: SwipeExtenderX
+Description: Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
+Depiction: https://chariz.com/get/swipeextenderx
+Tag: compatible_min::ios14.0
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.qiop1379.swipeextenderx-1.6.1~2-rootless.deb
+Size: 93100
+MD5sum: 2f5a565a55d16d4072539da74dc6b125
+SHA1: 0e962c3e3b83a0545649e23b5286f626de113a45
+SHA256: 1d9970f95a221e4d1aee075f512788557c79a495f115289615d63058af712190
+
+Package: com.qiop1379.swipeextenderx
+Version: 1.6.1~2
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Maintainer: MiRO <tweaks_support@miro92.com>
+Author: MiRO <tweaks_support@miro92.com>
+Installed-Size: 614
+Depends: firmware (>=14.0), mobilesubstrate, org.thebigboss.libcolorpicker
+Name: SwipeExtenderX
+Description: Reinvent your keyboard with this full remake of the legendary SwipeExpander tweak, designed to work on modern iOS!
+Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
+Depiction: https://chariz.com/get/swipeextenderx
+Tag: compatible_min::ios14.0
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.qiop1379.swipeextenderx-1.6.1~2-roothide.deb
+Size: 90668
+MD5sum: 1bd88731049891421c21dc72c204c6ef
+SHA1: e4ae9227bf9c6ad6ad42255da52a2bad4c873bf3
+SHA256: 3f6d3b59c48a77acc0e2efe558d602b88174d624a66080e3018a6c818679c70e
+
 Package: com.qq391160.cpucore
 Name: CPU智能温控(iOS16/17)
 Author: qq391160
@@ -13924,6 +14064,48 @@ Size: 243060
 MD5sum: 1b8e54c1025aba7dc4af0b5f2168f162
 SHA1: 57b69b2df9e3443775f0340a317418f7140f03b1
 SHA256: 42f4395c30a2969502478dd511873bb43df348ed27ee380a36452261328b7338
+
+Package: xyz.cypwn.arthurbrowserpro
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/ArthurBrowserPro-Rootless/icon.png
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.xx.ysbrowserhook, byg.iosios.net.ysbrowserhook
+Description: Unlock Pro features and block jailbreak detection
+  - The app name is 亚瑟浏览器 on the App Store
+  - Only supports jailbreak and Bootstrap environments
+  - TrollFools injection is not supported
+  - The last tested version is 16.3
+Name: 亚瑟浏览器 VIP
+Author: x✨
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.arthurbrowserpro-1.0.1-rootless.deb
+Size: 10744
+MD5sum: 25113616698ac43f88942bd8bf638900
+SHA1: fb68662bcb36673c3ffe3b3328d0ca690c967748
+SHA256: e484a77bc0fa45219b8c8bc38412e1a5999c2c877cf6207f7d539d375ae16e47
+
+Package: xyz.cypwn.arthurbrowserpro
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/ArthurBrowserPro-Rootless/icon.png
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.xx.ysbrowserhook, byg.iosios.net.ysbrowserhook
+Description: Unlock Pro features and block jailbreak detection
+  - The app name is 亚瑟浏览器 on the App Store
+  - Only supports jailbreak and Bootstrap environments
+  - TrollFools injection is not supported
+  - The last tested version is 16.3
+Name: 亚瑟浏览器 VIP
+Author: x✨
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.arthurbrowserpro-1.0.1-roothide.deb
+Size: 10436
+MD5sum: 458f694a678d21b4a81795e6c83b3d17
+SHA1: ed5f692bde5c96243731382c21b5c1248cbc4017
+SHA256: 9ead8d22cac06ba2aac157cbded2f76f781ac1cdbf65c9d4c852bae0f2dd277c
 
 Package: xyz.cypwn.callsilent
 Maintainer: CyPwn
