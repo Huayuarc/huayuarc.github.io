@@ -13282,6 +13282,40 @@ MD5sum: a5a013c64054b0dec22e9ebfe025de09
 SHA1: b68c72a6c5dc4bad7cb9536b5ea868074a66b0e1
 SHA256: f76b8ec2b3f4c39d1b8de69c2fb2b06f903194b6c60c2103f346afe3415ca83d
 
+Package: com.zengniu.splitview
+Version: 6.6.7
+Architecture: iphoneos-arm64
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+Maintainer: ZengNiu
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Installed-Size: 18790
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zengniu.splitview-6.6.7-rootless.deb
+Size: 7598524
+MD5sum: f165746aad213930ac358c325ddaabad
+SHA1: 0dce2ec73f31d22c9d72ff2728adbe2f0d7aebc9
+SHA256: 59158ad9c254f414c2f818e5fd68dfdb9db34230f1b6d2816f7a223cf9cfaa15
+
+Package: com.zengniu.splitview
+Version: 6.6.7
+Architecture: iphoneos-arm64e
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+Maintainer: ZengNiu
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Installed-Size: 18788
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.zengniu.splitview-6.6.7-roothide.deb
+Size: 7598644
+MD5sum: a115e229ed163ddf7017ccdc8737d79a
+SHA1: 67c7994835a16861e62c07b7e8df1dcf55a2524c
+SHA256: a8d93f112685abe657315852d197295d5c76a86492c16cde6550c7d163e5e025
+
 Package: com.zhuifeng.allowringinmute
 Name: 静音响铃
 Description: 静音模式下接到电话依然正常响铃，其他通知与系统提示音保持静音
@@ -13895,4 +13929,38 @@ Size: 23533256
 MD5sum: 129dbc15fc0165442aaab540487794ea
 SHA1: 127e80cd7c6e95816ebf9c1c1c0fcc048275f2f0
 SHA256: 4d8ed8e06c04597ee4ebec917fa589541c2fbdb8d9163fbca4f275dffbe24bfd
+
+Package: xyz.cypwn.sidedock
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/SideDock-Rootless/icon.png
+Version: 1.0.1k
+Name: SideDock
+Description: 右边缘的Dock。向右滑动以隐藏，从右侧边缘向内滑动以将其带回。Vertical Dock on the right edge. Swipe it right to hide, swipe in from the right edge to bring it back.
+Author: koh
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
+Conflicts: com.koh.sidedock
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.sidedock-1.0.1k-rootless.deb
+Size: 74212
+MD5sum: ff43a2b092598bd5b73378aefc470922
+SHA1: 729f02b3256978fec9e2d3b26da234eb5c246298
+SHA256: 06bcb5db78d1bafac7374747189ab027203e36eb529eb01371308cee7e17a086
+
+Package: xyz.cypwn.sidedock
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/SideDock-Rootless/icon.png
+Version: 1.0.1k
+Name: SideDock
+Description: 右边缘的Dock。向右滑动以隐藏，从右侧边缘向内滑动以将其带回。Vertical Dock on the right edge. Swipe it right to hide, swipe in from the right edge to bring it back.
+Author: koh
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
+Conflicts: com.koh.sidedock
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.sidedock-1.0.1k-roothide.deb
+Size: 74092
+MD5sum: c7b99dc94df226dc32c3629350df44c1
+SHA1: 0ab7f3b6df8713543a82d4372fe3cf7da9aa591f
+SHA256: c849d11aba3d1688dd39a0e6e9aee58f64874484240e758c6eaf223031adb7fc
 
