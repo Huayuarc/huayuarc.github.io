@@ -7563,6 +7563,22 @@ MD5sum: 62f685ab7f4de1e0d6925c3baf0a601a
 SHA1: 
 SHA256: 63968f90fbed123a8321751f5143b12145205a48f648acc2e1a3065f4170a870
 
+Package: com.hx.shihua
+Name: SilkCursor
+Depends: mobilesubstrate
+Description: 光标丝滑。qq172942805
+Maintainer: 半生年华
+Author: 半生年华
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hx.shihua-1.0-roothide.deb
+Size: 3164
+MD5sum: 9a46de46d750e903d458db2cb5bb280b
+SHA1: 2541ff0c8ef9fc99a38550c0f49ed3379dd22164
+SHA256: a73b1cd8ffdf648582d9e41ade89b34ab59fc9d68c896ae5b31c0e6a0ae72c52
+
 Package: com.iamdega.uiscroller
 Name: UIScroller
 Description: Rest your fingers, automate scrolling any pages!
@@ -9665,6 +9681,38 @@ Size: 123276
 MD5sum: 699c862eb2fa53797ab2ef31be2a9656
 SHA1: 
 SHA256: 917ccba4c6a3f7ef20bb33ace9bead1618f85873d14073b65810eb020e9ec0ce
+
+Package: com.local.cleandrawer
+Name: CleanDrawer
+Description: 丝滑的APP启动器
+Maintainer: 半生年华
+Author: 半生年华
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.2-2
+Installed-Size: 828
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.local.cleandrawer-1.2-2-rootless.deb
+Size: 137200
+MD5sum: 6a316e51a582011bb54f98083a3d1985
+SHA1: 3a25fbe9cac2ff2d50c6e7e2a9f3d2f5af93e3a9
+SHA256: 4836a5c1262d9fd96ef28d66784bed5b87cc42ce5076545eb8b66e5c13561b47
+
+Package: com.local.cleandrawer
+Name: CleanDrawer
+Description: 丝滑的APP启动器
+Maintainer: 半生年华
+Author: 半生年华
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.2-2
+Installed-Size: 828
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.local.cleandrawer-1.2-2-roothide.deb
+Size: 137348
+MD5sum: 88372c41755db5e55120cd39cedb0fbc
+SHA1: 3f76b1fef29eb807e605a8d753f9a82c40e3ef9d
+SHA256: d67a134b81f262a7ca51a71584106c37f326ec3779abef2b2def50ef2f31bbe4
 
 Package: com.local.mygestures
 Name: 我的手势
