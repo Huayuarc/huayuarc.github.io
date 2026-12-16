@@ -926,6 +926,42 @@ MD5sum: 63993361c03e43d4a758276563ba2899
 SHA1: 
 SHA256: 4a76806d5657fbd8e744eb78d29701a1dbd7b024732bc98659b1c90c99449760
 
+Author: LNSSPsd
+Architecture: iphoneos-arm64
+Description: 在bilibili应用程序上下载并导出任何视频。
+Maintainer: LNSSPsd
+Version: 1.1.1
+Depends: mobilesubstrate, firmware (>= 5.0)
+Name: 哔哩哔哩视频导出
+Section: Tweaks
+Sponsor: LNSSPsd
+ModernDepiction: 
+Installed-Size: 19549
+Package: cn.yttxcs.bidl
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.yttxcs.bidl-1.1.1-rootless.deb
+Size: 6338404
+MD5sum: 0e2b16b565e8410cbee99e8646214062
+SHA1: a70234d19cf92b30674de9ed22787d90cdc7b187
+SHA256: 6d391b554befd0ba48e8761b0bf6cc65a4208c59bec290c5ee9336e744452b87
+
+Author: LNSSPsd
+Architecture: iphoneos-arm64e
+Description: 在bilibili应用程序上下载并导出任何视频。
+Maintainer: LNSSPsd
+Version: 1.1.1
+Depends: mobilesubstrate, firmware (>= 5.0)
+Name: 哔哩哔哩视频导出
+Section: Tweaks
+Sponsor: LNSSPsd
+ModernDepiction: 
+Installed-Size: 19549
+Package: cn.yttxcs.bidl
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.yttxcs.bidl-1.1.1-roothide.deb
+Size: 6340296
+MD5sum: a4ce412bad4ecb51eaf0c909ed4884bf
+SHA1: 7c72a257f225fb4d24c72be9b89bb50cdedaf6ea
+SHA256: 327f408e8fcbafbc9b467adb40bfd9c13ce912585739f5ee4f2ed5f553685c93
+
 Package: cn.zqbb.hello.gradientsound
 Name: Hello GradientSound
 Description: 为时钟 App 的计时器响铃和铃声试听添加平滑渐强效果，从低音量开始，在铃声前半段逐渐提升至正常音量。
@@ -2672,6 +2708,38 @@ Size: 214312
 MD5sum: 88afe28b3642eb9122f284be9300137f
 SHA1: 061b51f142980e726f835c3492c9913cb28e1877
 SHA256: 4ef8db41eb0583d4d92e5177d6b0215e8f439384acdd1ea4f814b072b183d750
+
+Package: com.brunonfl.wicellswitcher
+Name: WiCellSwitcher
+Depends: mobilesubstrate, ws.hbang.common (>= 1.11)
+Description: 以智能方式在Wi-Fi和蜂窝网络之间切换！Switch between Wi-Fi and Cellular the Smart Way!
+Maintainer: Bruno Andrade <brubiluco@globo.com>
+Author: Bruno Andrade <brubiluco@globo.com>
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 352
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brunonfl.wicellswitcher-2.0-rootless.deb
+Size: 8104
+MD5sum: 3b550337e7be88937d8ed00a5b387961
+SHA1: 768626b84c3926414367d50755c98b11e8ef0988
+SHA256: 0f8229776639e3d093ea12f284d848d9f2f72d7f2a62f819881c369749394295
+
+Package: com.brunonfl.wicellswitcher
+Name: WiCellSwitcher
+Depends: mobilesubstrate, ws.hbang.common (>= 1.11)
+Description: 以智能方式在Wi-Fi和蜂窝网络之间切换！Switch between Wi-Fi and Cellular the Smart Way!
+Maintainer: Bruno Andrade <brubiluco@globo.com>
+Author: Bruno Andrade <brubiluco@globo.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.0
+Installed-Size: 352
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brunonfl.wicellswitcher-2.0-roothide.deb
+Size: 8028
+MD5sum: 171c0df06693fb004f14940fbc8b4026
+SHA1: ba7d5c57c51dd4dee744969ec8e522c74335bce4
+SHA256: 1e87b605996765df37f387d2f2d5afe1f7ce8a21b8aef7475223300fa96de7db
 
 Package: com.bsnh.touch3ddeblur
 Name: Touch3DDeblur
@@ -9099,6 +9167,38 @@ MD5sum: 7558a2b16548e4ddb25a38db9b94ab1f
 SHA1: 
 SHA256: c66cf8ce3939af88ffa126ef3cf0a978a50d79038b8175bf908729c109c8e3c7
 
+Author: lenglengyu
+Architecture: iphoneos-arm64
+Description: 解锁会员权限。
+Maintainer: lenglengyu <lenglengyu@126.com>
+Version: 0.0.1
+Depends: mobilesubstrate
+Name: Vmoon Pro
+Section: Tweaks
+Installed-Size: 660
+Package: com.lenglengyu.vmoonpro
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lenglengyu.vmoonpro-0.0.1-rootless.deb
+Size: 109024
+MD5sum: 39d9714e4557532c6c9664ae0e398e18
+SHA1: 9d37c3754fba9c717a74b994eb2983691a6b420f
+SHA256: 9079e753bcc05b76e7a79dc874d2910f33757106fafe27d3779bdcb6edc7dce5
+
+Author: lenglengyu
+Architecture: iphoneos-arm64e
+Description: 解锁会员权限。
+Maintainer: lenglengyu <lenglengyu@126.com>
+Version: 0.0.1
+Depends: mobilesubstrate
+Name: Vmoon Pro
+Section: Tweaks
+Installed-Size: 660
+Package: com.lenglengyu.vmoonpro
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lenglengyu.vmoonpro-0.0.1-roothide.deb
+Size: 113384
+MD5sum: d0d09d47b7f19e49f05770b2bb9e4944
+SHA1: 4d727a2ac60e8fb70314fe10a7e5dd8aa6c07070
+SHA256: fc8515f675531a59dd90e3f0ead5e482e85a516f611e4c1ebad97520f8785f8d
+
 Package: com.liam.chatgbefree
 Name: ChatGBeFree 绕过 GPT
 Description: 让 iOS 16 可以使用旧版 ChatGPT
@@ -12067,6 +12167,38 @@ MD5sum: e11aa821a86ae200e0fbd0e5ba11a099
 SHA1: 53a7fc1cd645368976b6751c20bb6f8135fbfed4
 SHA256: 3bb9797572799c90e234933eb8eab89edc75c506fded3ff6c1bcf040df55cab9
 
+Package: com.saihgupr.remotecompanioncn
+Name: RemoteCompanion CN (Externalized)
+Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
+Depends: mobilesubstrate
+Maintainer: 777qwq
+Author: 777qwq yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 470
+Installed-Size: 1308
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.saihgupr.remotecompanioncn-470-rootless.deb
+Size: 180716
+MD5sum: e4a19b3cf42bdd7706a00dc8941c53e3
+SHA1: b454b38f665dac4e4f3117886f389a9336348bd2
+SHA256: a2a05e2606110090168da4223ef8b0c7cbb121ad8735d6575b4585d0cacde268
+
+Package: com.saihgupr.remotecompanioncn
+Name: RemoteCompanion CN (Externalized)
+Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
+Depends: mobilesubstrate
+Maintainer: 777qwq
+Author: 777qwq yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 470
+Installed-Size: 1308
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.saihgupr.remotecompanioncn-470-roothide.deb
+Size: 180812
+MD5sum: 9fa575ec52c0fd36a5331138eef6ee3d
+SHA1: 7e2701e7143c77d6101d7ed7e5ff426922fd8d26
+SHA256: 125c34cdca264c14c5ae5ffcd14aab7f8790cc55801fc4f2ebac7357908c870b
+
 Package: com.sbcpu.floating
 Name: 灵动监测
 Maintainer: MoWang
@@ -13807,6 +13939,166 @@ Size: 10728
 MD5sum: a5a013c64054b0dec22e9ebfe025de09
 SHA1: b68c72a6c5dc4bad7cb9536b5ea868074a66b0e1
 SHA256: f76b8ec2b3f4c39d1b8de69c2fb2b06f903194b6c60c2103f346afe3415ca83d
+
+Package: com.yaowell.alarmvibrate
+Name: AlarmVibrate
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Description: 震动关闭时 闹钟仍保持正常震动Keeps the native Clock alarm vibration working when system vibration is disabled.
+Maintainer: yaowell
+Author: yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.alarmvibrate-1.0-rootless.deb
+Size: 3300
+MD5sum: 88c4d0d75f699bed623d918bb6404d15
+SHA1: 72a0bc4c7733f4f144e6b9e7299534af7acd9896
+SHA256: 9160a7538f020f040f747bc0d5b4d9d6e0f07d9d59bdb58b7f30006ce3cb6009
+
+Package: com.yaowell.alarmvibrate
+Name: AlarmVibrate
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Description: 震动关闭时 闹钟仍保持正常震动Keeps the native Clock alarm vibration working when system vibration is disabled.
+Maintainer: yaowell
+Author: yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.alarmvibrate-1.0-roothide.deb
+Size: 3248
+MD5sum: ca9073b1e6face7a4570436095a08159
+SHA1: f09a8f1dfec7b440b6474309784ca2f1e6d25a10
+SHA256: 46de37565cd1619f43d26edbcd1aa2263f2965818aef6e008f9612f88bd4b178
+
+Package: com.yaowell.batterymirrorlite
+Name: BatteryMirror Lite
+Description: 将控制中心低电量模块图标替换为状态栏电池胶囊图标（适合非全面屏或隐藏了控制中心状态栏、且未开启顶部电量百分比时，方便查看实时电量）。基于 futur3sn0w 开源项目修改，去除设置项 Replaces Low Power Mode toggle icon with statusbar battery pill icon for easier battery viewing in Control Center.
+Maintainer: yaowell
+Author: yaowell futur3sn0w
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.1
+Installed-Size: 172
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.batterymirrorlite-1.1-rootless.deb
+Size: 12896
+MD5sum: 3f9a02a66b72e9e79c9ed792880d2e68
+SHA1: 5a44f6973d0b3ecf9fb607b231b62a2d8ea43d8d
+SHA256: 3af89c02a7e812ce7babe62c64a0e472d625135214d0f0d2ce2a3a3e35891d31
+
+Package: com.yaowell.batterymirrorlite
+Name: BatteryMirror Lite
+Description: 将控制中心低电量模块图标替换为状态栏电池胶囊图标（适合非全面屏或隐藏了控制中心状态栏、且未开启顶部电量百分比时，方便查看实时电量）。基于 futur3sn0w 开源项目修改，去除设置项 Replaces Low Power Mode toggle icon with statusbar battery pill icon for easier battery viewing in Control Center.
+Maintainer: yaowell
+Author: yaowell futur3sn0w
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 1.1
+Installed-Size: 172
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.batterymirrorlite-1.1-roothide.deb
+Size: 12828
+MD5sum: b3b16d3ed4dfebcac537a45ec22a6f71
+SHA1: 92230c299bf04df302a4ca2e14189f446dee6c7f
+SHA256: f79ba36c9944b67db29a52df544fdd6079b6535b2268f415f9095004d16c9eb5
+
+Package: com.yaowell.cowbellx
+Name: CowbellX
+Depends: mobilesubstrate
+Description:低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve.
+Maintainer: yaowell
+Author: yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 172
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.cowbellx-1.0.0-rootless.deb
+Size: 8804
+MD5sum: 0fc86527066685de70e89c14f62d6bcf
+SHA1: 91ee433d2fad1b71dadcf225b1406cb28931a3ee
+SHA256: 477e535d2b65573dafbeb289e11dcb920831ec5705a3d3b83baa3e41e632a63f
+
+Package: com.yaowell.cowbellx
+Name: CowbellX
+Depends: mobilesubstrate
+Description:低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve.
+Maintainer: yaowell
+Author: yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 172
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.cowbellx-1.0.0-roothide.deb
+Size: 8740
+MD5sum: 8a5167e3385ff6ee9686156d78e1d589
+SHA1: 5ed592fde9bf45d62d078971e7d46cbf1d9c60a0
+SHA256: edb2c84f72b8fe329c3a4d125589d8edcc68eef0050401b73d15375471ea9431
+
+Package: com.yaowell.dndhaptics
+Name: DND Haptics
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.ccsupport
+Description: 将勿扰模式、来电震动和静音震动合并为一个 控制中心模块开关，一键在“打开勿扰模式 + 无震动”和“关闭勿扰模式+恢复震动”之间切换Combines Do Not Disturb, ring vibration, and silent-mode vibration into a single Control Center toggle, allowing one-tap switching between “DND + no vibration” and “normal mode + restored vibration.”
+Maintainer: yaowell
+Author: yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 276
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.dndhaptics-1.0-rootless.deb
+Size: 7260
+MD5sum: 5d823c7b4fdb701c5415deae0e83c812
+SHA1: 5d0e47b2cbf3edc5c5f91fb26426fdbc896bb10d
+SHA256: b95223e48d795a7a75f507eb635bdebc10c0c235431461525bedeebd9543c590
+
+Package: com.yaowell.dndhaptics
+Name: DND Haptics
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), com.opa334.ccsupport
+Description: 将勿扰模式、来电震动和静音震动合并为一个 控制中心模块开关，一键在“打开勿扰模式 + 无震动”和“关闭勿扰模式+恢复震动”之间切换Combines Do Not Disturb, ring vibration, and silent-mode vibration into a single Control Center toggle, allowing one-tap switching between “DND + no vibration” and “normal mode + restored vibration.”
+Maintainer: yaowell
+Author: yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 276
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.dndhaptics-1.0-roothide.deb
+Size: 7220
+MD5sum: 27d0baf761a1f52ef8e56697367bfb1c
+SHA1: 97fc8d62278ad99026f3c64c1659fb3733d5a0d3
+SHA256: 2e2000c864f9ba6e798c4b4f216e6d69d2764874fb639830cfae2d5eccfb5410
+
+Package: com.yaowell.hideavcontrols
+Name: HideAVControls
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
+Maintainer: yaowell
+Author: yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.hideavcontrols-1.1-rootless.deb
+Size: 4804
+MD5sum: 31ec99c325e06bc254a71357d9ff5c1d
+SHA1: 0bfc45eeb37bcd16010756c7a9a19f8f497e68bf
+SHA256: ca7bc9adaeb40f77e01d013d0d7e723151f9985cee0f146bc3fc45c460e15e0f
+
+Package: com.yaowell.hideavcontrols
+Name: HideAVControls
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
+Maintainer: yaowell
+Author: yaowell
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.yaowell.hideavcontrols-1.1-roothide.deb
+Size: 4736
+MD5sum: fb6413844b8bfa8c73e1daaede5b682a
+SHA1: 53d681289f260e717e2aafb9898e97ed9bd3297e
+SHA256: ea3f486615c2fa1da3ba7ea71977130902d2b962f96e7513933e2be3ade92746
 
 Package: com.zengniu.splitview
 Version: 6.6.7
