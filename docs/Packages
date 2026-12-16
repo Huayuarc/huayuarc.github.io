@@ -159,28 +159,6 @@ MD5sum: 54e50f708f6da74f1d2b9eb3165dcb41
 SHA1: 
 SHA256: 2dbfaa43e2ce2afe7619b462594c30276fe7fbd5628224aaf1a04b1056efdd3b
 
-Package: claude-code-rootless
-Name: Claude Code
-Version: 2.1.19-1
-Architecture: iphoneos-arm64
-Description: Claude Code CLI for iOS 人工智能 在越狱iPhone 上本 地运行Claude Code终端执行claude-auth以开始认证 配置 终端执行 claude以开始使用 可以配置 DeepSeek模型API和第三方模型API
-Maintainer: Bryan
-Author: Anthropic (iOS package by Bryan) DaFei(修改优化)
-Section: Development
-Depends: firmware (>= 14.0), zsh, ldid
-Conflicts: com.anthropic.claude-code-beta
-Provides: claude-code
-Tag: purpose::console, role::developer
-Homepage: https://claude.ai
-Depiction: https://github.com/anthropics/claude-code
-SileoDepiction: https://github.com/anthropics/claude-code
-Installed-Size: 142528
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/claude-code-rootless_2.1.19-1_iphoneos-arm64.deb
-Size: 27882768
-MD5sum: 1dfa801d79f68a660eebca54b27641da
-SHA1: 
-SHA256: abc6f7b76538ab9ba9f514f9ffcbcb6df2f1e1667ef00b5fc80897ddb2df69c1
-
 Package: cn.777qwq.triggr
 Name: Triggr CN
 Description: 基于 Triggr 1.5.0 汉化修改：给按键、手势和系统事件指派动作。
