@@ -4556,25 +4556,6 @@ MD5sum: 6bd62eabe70997c6c0f30440e570a18a
 SHA1: 
 SHA256: ae6890974205bae5e630f0d89c760ee64e93cd0ef3ff467c6289781e2939c8e7
 
-Package: com.dafei.terminal
-Name: DFTerminal
-Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。更新了一些功能
- A modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,
- copy/paste, pinch-to-zoom, scrollback, and local AI context helpers.
-Maintainer: DaFei
-Author: DaFei
-Section: Terminal Support
-Depends: firmware (>= 14.0), libvterm-bin (>= 0.1)
-Architecture: iphoneos-arm64
-Version: 2.0.0
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/mterminal.jpg
-Installed-Size: 596
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.dafei.terminal-2.0.0-rootless.deb
-Size: 181492
-MD5sum: 4aed4d40af146f768410c5f24759c92e
-SHA1: 
-SHA256: 5f50fdf7fb9dfffa4cad6963baa644cce9ae2e60dc378d57f1b7910937c586eb
-
 Package: com.dafeiyu.homebackring
 Name: HomeBackRing
 Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
@@ -14608,40 +14589,6 @@ MD5sum: 44dfdf6aae1514635e52d3957f5115ea
 SHA1: bed2c25548cb57a0e9e74100f451c0729e7c2733
 SHA256: 29208fd0491c1ea9cc9f50d5c4ea1ae3cd75249d043c6f3fa6650b8180afbba2
 
-Package: xyz.cypwn.airaw
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/Airaw-Rootless/icon.png
-Version: 1.7.1
-Name: Airaw (CarPlay)
-Description: 一款Carplay拓展插件，可以政壁紙，辻不是全屏显示的软件变成全屏，配合 carbrige 插件使用，改图标个数比例，有汽车的人会用的到，原价4美元，小组件好像不行！大家可以下载体验一下这个功能菜单，有经济能力的购买正版，支持作者！An awesome CarPlay tweak.
-Author: Dcsyhi
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>=14.0), com.opa334.ccsupport
-Conflicts: jp.dcsyhi.airaw
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.airaw-1.7.1-rootless.deb
-Size: 8483388
-MD5sum: 8195b7d4aa130f31a18b55fef8dac77e
-SHA1: beb256488080c3f307ee4d4c63a1741d1e58e908
-SHA256: ec3c457a359bba6505520868a038a50fce57acadb5342108728745717386ad25
-
-Package: xyz.cypwn.airaw
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/Airaw-Rootless/icon.png
-Version: 1.7.1
-Name: Airaw (CarPlay)
-Description: 一款Carplay拓展插件，可以政壁紙，辻不是全屏显示的软件变成全屏，配合 carbrige 插件使用，改图标个数比例，有汽车的人会用的到，原价4美元，小组件好像不行！大家可以下载体验一下这个功能菜单，有经济能力的购买正版，支持作者！An awesome CarPlay tweak.
-Author: Dcsyhi
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>=14.0), com.opa334.ccsupport
-Conflicts: jp.dcsyhi.airaw
-Architecture: iphoneos-arm64e
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.airaw-1.7.1-roothide.deb
-Size: 8483216
-MD5sum: a28d52ff0718ed690179f35708a2d555
-SHA1: f0868396bafca6afefb56755259bc4261262bcdc
-SHA256: 16f6185efd6f027595464c8a0e927d914d5e8193e0914dc63ee78c3a408e17bd
-
 Package: xyz.cypwn.airdrop16
 Maintainer: CyPwn
 Icon: https://repo.cypwn.xyz/packages/AirDrop16-Rootless/icon.png
@@ -14779,23 +14726,6 @@ Author: mafu
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Conflicts: com.m4fn3.k2geisland
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.k2geisland-1.2.0k-rootless.deb
-Size: 3869776
-MD5sum: 8eb2088c8f1d3bf29292cabd4f95945f
-SHA1: 46f3f74be2a011ed919d24a719435fe021406048
-SHA256: 45117d8e73949be60018b307d64e623bd86c7dbd4b9663a492414012fe61ebe2
-
-Package: xyz.cypwn.k2geisland
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/K2geIsland-Rootless/icon.png
-Version: 1.2.0k
-Name: K2geIsland
-Description: 灵动岛美化：彩色、透明、通知显示，刘海屏 iPhone 也能开启灵动岛。Terrible dynamic island tweak. Not worth a cent. Only works with dynamic island native devices.
-Author: mafu
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.m4fn3.k2geisland
 Architecture: iphoneos-arm64e
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.k2geisland-1.2.0k-roothide.deb
 Size: 3781904
@@ -14815,48 +14745,12 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Conflicts: com.m4fn3.mikkyy, com.m4fn3.mikkyy.pro
 Provides: com.m4fn3.mikkyy
 Replaces: com.m4fn3.mikkyy
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.mikkyypro-1.0.9k-rootless.deb
-Size: 7395292
-MD5sum: 1d886aa61bafbdb472da1b1e9c1196b6
-SHA1: bba834e751b46c321bda069f8eaf08fd5c80e34c
-SHA256: 541ebcbc91246672f35224491f3eaea8e89ad527082e71fc9dbaaf25ca1b2449
-
-Package: xyz.cypwn.mikkyypro
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/MikkyyPro-Rootless/icon.png
-Version: 1.0.9k
-Name: Mikkyy Pro
-Description: 轻量主题引擎：因标、系统界面、状态栏都能美化，兼容 SnowBoard 主题。Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
-Author: m4fn3
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.m4fn3.mikkyy, com.m4fn3.mikkyy.pro
-Provides: com.m4fn3.mikkyy
-Replaces: com.m4fn3.mikkyy
 Architecture: iphoneos-arm64e
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.mikkyypro-1.0.9k-roothide.deb
 Size: 7396500
 MD5sum: 9f81251babcfda85feda33ed58347e7b
 SHA1: 4ed05c559f613f35055ab9ed1a341a7add891fbf
 SHA256: 9548311b9008ce43c9b3313c70f838d869f500aa06018eeaa56d01366c2e2603
-
-Package: xyz.cypwn.myrtle
-Maintainer: CyPwn
-Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
-Version: 1.5.2k
-Name: Myrtle
-Description: 简单手势轻松多任务：小窗、分屏、快速切换应用。Ultimate control over your device through multitasking. 
-Author: mafu
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.m4fn3.myrtle
-Architecture: iphoneos-arm64
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.myrtle-1.5.2k-rootless.deb
-Size: 6310368
-MD5sum: 9fb75a803c221bbf248bcf7b6eaa59ad
-SHA1: 9a078c419682710d4ee3a148b3731e908b0c8b80
-SHA256: 4a9c2d3c1bde019e0f34714fb98f34fcbfc02215490c13c03c726e472fe7d3e6
 
 Package: xyz.cypwn.myrtle
 Maintainer: CyPwn
