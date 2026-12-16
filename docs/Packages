@@ -181,6 +181,48 @@ MD5sum: 1dfa801d79f68a660eebca54b27641da
 SHA1: 
 SHA256: abc6f7b76538ab9ba9f514f9ffcbcb6df2f1e1667ef00b5fc80897ddb2df69c1
 
+Package: cn.777qwq.triggr
+Name: Triggr CN
+Description: 基于 Triggr 1.5.0 汉化修改：给按键、手势和系统事件指派动作。
+Maintainer: 777qwq
+Author: 777qwq
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Conflicts: com.johndie.triggr
+Replaces: com.johndie.triggr
+Provides: com.johndie.triggr
+Icon: file:///Library/PreferenceBundles/Triggr.bundle/icon@2x.png
+Tag: role::cydia, more::downloadable
+Architecture: iphoneos-arm64
+Version: 5.9
+Installed-Size: 2340
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.777qwq.triggr-5.9-rootless.deb
+Size: 327184
+MD5sum: 4f30343187192df77b2611fa431d6798
+SHA1: 54162feade551f48cf8bef751ac65efa53367362
+SHA256: 849849eb680c1c4c7255c156edb4fd458c0407870ae4ec807069dc9fe211890a
+
+Package: cn.777qwq.triggr
+Name: Triggr CN
+Description: 基于 Triggr 1.5.0 汉化修改：给按键、手势和系统事件指派动作。
+Maintainer: 777qwq
+Author: 777qwq
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Conflicts: com.johndie.triggr
+Replaces: com.johndie.triggr
+Provides: com.johndie.triggr
+Icon: file:///Library/PreferenceBundles/Triggr.bundle/icon@2x.png
+Tag: role::cydia, more::downloadable
+Architecture: iphoneos-arm64e
+Version: 5.9
+Installed-Size: 2340
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.777qwq.triggr-5.9-roothide.deb
+Size: 317568
+MD5sum: 5ba252139ee4035fc875693730857be3
+SHA1: f3b8792a86c03844e51dab65c61ffd2902560511
+SHA256: f63c85cc931031ddf7ed81776b182c90621b80aa77cd35d787205a238a965076
+
 Package: cn.dao.sbtweaker
 Name: SBTweaker
 Description: iOS 15+ 越狱的 SpringBoard 定制工具，支持 Dock、主屏布局、双击锁屏、动画优化、App 资源库等功能；添加中英文翻译，其他微调。
@@ -871,6 +913,38 @@ Size: 1769976
 MD5sum: 5260729de2b051536e9157e970b9b8bd
 SHA1: 
 SHA256: e77ff170d55d583525b21e7fc9c9040b3e2a8ed51170abe6018b6d0dc1b93508
+
+Package: cn.qwq.pczhexecutor
+Name: Powercuts 汉化补丁
+Description: 扩展原生「快捷指令」实现深度自动化；界面与动作描述已汉化；
+ ☑ 修复「关闭 Siri」动作在 iOS 16+ 崩溃进安全模式的问题
+Author: 777qwq
+Architecture: iphoneos-arm64
+Version: 0.6.0
+Installed-Size: 104
+Maintainer: moss <moss@local>
+Section: Tweaks
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.qwq.pczhexecutor-0.6.0-rootless.deb
+Size: 16812
+MD5sum: 422e41e25b1759b4553197dadec41ee3
+SHA1: 5aa7f9200aeb2c721f5c8005b21d85b5ece793ba
+SHA256: 55b856eb4bd27bae4fa25c8f9274f0c227986619f86ed18f2733cc79c132a429
+
+Package: cn.qwq.pczhexecutor
+Name: Powercuts 汉化补丁
+Description: 扩展原生「快捷指令」实现深度自动化；界面与动作描述已汉化；
+ ☑ 修复「关闭 Siri」动作在 iOS 16+ 崩溃进安全模式的问题
+Author: 777qwq
+Architecture: iphoneos-arm64e
+Version: 0.6.0
+Installed-Size: 104
+Maintainer: moss <moss@local>
+Section: Tweaks
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/cn.qwq.pczhexecutor-0.6.0-roothide.deb
+Size: 13800
+MD5sum: 6bc863a1b2d7a63f01ec7787136623a2
+SHA1: 8c4300a0dfefc8f6274333d70b690a8ce245e13c
+SHA256: b2af681a1f79e9a4e40ea73851d5a0d780e35239cf62ba0de01d8db9c7c7c9fe
 
 Package: cn.qwq.wxrelay
 Name: WxRelay
@@ -6731,6 +6805,36 @@ MD5sum: f17450847e284a1008d43d8ea76d034e
 SHA1: 
 SHA256: f97ca38853371e5274d363a8dc6e164d0515bdac34b02afbbf42dac0ca968138
 
+Package: com.hius.halfipad
+Name: HalFiPad (iOS 15 适配版)
+Depends: mobilesubstrate, preferenceloader
+Version: 3.9.25
+Architecture: iphoneos-arm64
+Maintainer: Roxy99999
+Author: Roxy99999
+Description: 让非全面屏 iPhone 获得全面屏手势、状态栏样式、开关应用模糊、Dock/圆角等完整功能。 iOS 15.4.1 / Dopamine rootless (arm64 + arm64e) 适配版。原作者 Hius。
+Section: Tweaks
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hius.halfipad-3.9.25-rootless.deb
+Size: 95552
+MD5sum: 9b7185b3cb7dfda09ee7b0f277e62ee4
+SHA1: 9cc848e6938dbf5bc7713d0ef7ab7e707ddd9ef4
+SHA256: 7c84893ad45cbafe70807790358595e6341632f171712b1b47af7c944902286f
+
+Package: com.hius.halfipad
+Name: HalFiPad (iOS 15 适配版)
+Depends: mobilesubstrate, preferenceloader
+Version: 3.9.25
+Architecture: iphoneos-arm64e
+Maintainer: Roxy99999
+Author: Roxy99999
+Description: 让非全面屏 iPhone 获得全面屏手势、状态栏样式、开关应用模糊、Dock/圆角等完整功能。 iOS 15.4.1 / Dopamine rootless (arm64 + arm64e) 适配版。原作者 Hius。
+Section: Tweaks
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hius.halfipad-3.9.25-roothide.deb
+Size: 95628
+MD5sum: 863a689ab8cf3654df2dac4b55c94541
+SHA1: 6c2efbf2e1626b0883d87b6231533cab850e090a
+SHA256: 2fb8da0eb32cb903bb04184c95bc42b12b8c6ae939a4da6a43bc85414bbd2350
+
 Package: com.hk.dvirtualhome
 Name: DVirtualHome
 Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
@@ -8810,6 +8914,24 @@ SHA1: 443ff3cc5b487882e4754654b3934d36558592d0
 SHA256: 9be1c344c87c3e31e1e4550035368cf98970bb72ef2fa8a07f380823756aba57
 
 Package: com.johndie.triggr
+Name: Triggr汉化修改
+Description: 基于 Triggr 1.5.0 汉化修改：给按键、手势和系统事件指派动作。
+Maintainer: 777qwq
+Author: 777qwq
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/triggr.png
+Tag: role::cydia, more::downloadable
+Architecture: iphoneos-arm64e
+Version: 1.5.0+cn5.3
+Installed-Size: 1912
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.johndie.triggr-1.5.0+cn5.3-roothide.deb
+Size: 277956
+MD5sum: 60b7879eae8b1e9c40107155e3541f57
+SHA1: 1f1d57088820e82d7c42f4c5bcd10f12780f847d
+SHA256: 057c6bef20e5e776f2ceeef5834fc37a4e8f1a699c655b16e9f6413f37765d47
+
+Package: com.johndie.triggr
 Name: Triggr
 Description: 面向 rootless Dopamine 的 Activator 精简版：把操作分配给主屏幕、锁屏和音量按钮、触控 ID、静音开关、状态栏点按、图标滑动、摇动，以及充电器、Wi-Fi、电池电量或定时等事件。支持 A12 及更新机型（arm64e）。Activator-lite for rootless Dopamine: assign actions to the home, lock and volume buttons, Touch ID, the mute switch, status bar taps, icon flicks, shaking, and events like charger, Wi-Fi, battery level or a time of day. Supports A12 and newer (arm64e).
 Maintainer: John d_ie
@@ -8825,6 +8947,23 @@ Size: 233792
 MD5sum: 830e373122616d9cca18ffce762d82cb
 SHA1: 
 SHA256: 3cf03f2209f1387beb3d17b45dcf790d88ad41dd9e35cd9c06ca844f9ff5613d
+
+Package: com.johndie.triggr
+Name: Triggr
+Description: 面向 rootless Dopamine 的 Activator 精简版：把操作分配给主屏幕、锁屏和音量按钮、触控 ID、静音开关、状态栏点按、图标滑动、摇动，以及充电器、Wi-Fi、电池电量或定时等事件。支持 A12 及更新机型（arm64e）。Activator-lite for rootless Dopamine: assign actions to the home, lock and volume buttons, Touch ID, the mute switch, status bar taps, icon flicks, shaking, and events like charger, Wi-Fi, battery level or a time of day. Supports A12 and newer (arm64e).
+Maintainer: John d_ie
+Author: John d_ie
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, firmware (>= 15.0)
+icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/triggr.png
+Architecture: iphoneos-arm64e
+Version: 2.0.0~beta8
+Installed-Size: 1980
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.johndie.triggr-2.0.0~beta8-roothide.deb
+Size: 226764
+MD5sum: 184275b82e38dbb2b31448f4b90527dc
+SHA1: 2fec7bfee50ac39c3e89ac9be892e88b106c5ea8
+SHA256: 72e1ba0cc48f03adb18746368178c66b608a352dabaab76eec65346eb80f2368
 
 Package: com.jontelang.instalauncher2
 Section: Tweaks
