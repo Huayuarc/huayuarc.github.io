@@ -8929,6 +8929,40 @@ MD5sum: b1cb0a594f4d5663cfe0d8390500edef
 SHA1: 
 SHA256: a4202cb81749d0898c7b3ce249b7de5359ba91a5da310a26055876ed8276ddcd
 
+Package: com.lclrc.cccalc
+Name: CCCalc
+Depends: mobilesubstrate
+Description: 把控制中心的计算器变成真正的计算器，而不仅仅是复制上一个计算结果。
+Maintainer: gilesgc & paisseon & lclrc
+Author: gilesgc & paisseon & lclrc
+Icon: https://gilesgc.github.io/repo/depictions/com.gilesgc.cccalc/cccalc-icon.png
+Architecture: iphoneos-arm64
+Version: 2.1.0
+Installed-Size: 348
+Section: Tweaks
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lclrc.cccalc-2.1.0-rootless.deb
+Size: 73012
+MD5sum: 8c48d5f3f52bccb05b5f55dd3f33103d
+SHA1: 73e73a9a0a7f7e6dccdd302a6b8b9d10411d224f
+SHA256: aaca384f0a5f518ee833f86e87b418ad7bb52c6f1a573d50d258b48b21919336
+
+Package: com.lclrc.cccalc
+Name: CCCalc
+Depends: mobilesubstrate
+Description: 把控制中心的计算器变成真正的计算器，而不仅仅是复制上一个计算结果。
+Maintainer: gilesgc & paisseon & lclrc
+Author: gilesgc & paisseon & lclrc
+Icon: https://gilesgc.github.io/repo/depictions/com.gilesgc.cccalc/cccalc-icon.png
+Architecture: iphoneos-arm64e
+Version: 2.1.0
+Installed-Size: 348
+Section: Tweaks
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lclrc.cccalc-2.1.0-roothide.deb
+Size: 72220
+MD5sum: cf274629622ae7110279679c54f834d3
+SHA1: ca79777e5302d484bdf5f51b06161807611de348
+SHA256: 578814cc8245e61c9f8551d20990e37d9a733abf6ae56e7ba7c5b7a5a1640774
+
 Package: com.lclrc.controltab
 Name: ControlTab - 控制Safari标签页
 Description: tweak for Safari
@@ -11701,6 +11735,42 @@ Size: 703744
 MD5sum: 4c51781c36486846fd4638ba3537f10b
 SHA1: 
 SHA256: 7eae7a1d1b74fe0f3de02a4789444569516aec36a55f5fad5eaf5dfa863c22d1
+
+Package: com.netskao.classickeyboardxs
+Name: ClassicKeyboardXS
+Icon: https://sini921.github.io/repo/sileodepiction/icon/classickeyboardxs.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/classickeyboardxs/js.json
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Description: 自定义键盘底部的高度、地球底部的高度等。
+Maintainer: Nets
+Author: Netskao
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.1-9
+Installed-Size: 1044
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.netskao.classickeyboardxs-1.1-9-rootless.deb
+Size: 275572
+MD5sum: bd5c05adf756c6d32119127c9560a449
+SHA1: 5ec9252cbd90f7fb08faf0b1b683c110edb95346
+SHA256: ebeb6d93bc2a90d81df0bd8de44d4b1be4a9fecf24478b693c07c7ad28c21513
+
+Package: com.netskao.classickeyboardxs
+Name: ClassicKeyboardXS
+Icon: https://sini921.github.io/repo/sileodepiction/icon/classickeyboardxs.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/classickeyboardxs/js.json
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Description: 自定义键盘底部的高度、地球底部的高度等。
+Maintainer: Nets
+Author: Netskao
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1-9
+Installed-Size: 1044
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.netskao.classickeyboardxs-1.1-9-roothide.deb
+Size: 275540
+MD5sum: 3b74071081ca42a85aa51611d50688de
+SHA1: ced21a404f49f2808763dea15eccd447db948f92
+SHA256: 2707e124ffcad843538e4e728414262652cd77894761de81a5f10c7c2281305f
 
 Package: com.oakstheawesome.solo
 Name: solo-卡诺中文版
