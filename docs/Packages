@@ -13830,6 +13830,36 @@ MD5sum: ec178f5e3bd02f286056354c150aee8b
 SHA1: 9750f994bd039191a3a95f4ad27788eab089b49f
 SHA256: 66d9b51155edd41e4c780c0e1edebfb80dd738471b2039685a1cbf5b9b4bef0a
 
+Package: com.xx.translomatic2026
+Name: xx翻译服务
+Version: 1.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: xx
+Maintainer: xx
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Description: 本插件主要用于弥补 Translomatic 对新版 APP 支持的不足，仅供个人使用。已适配的 App 包括 Discord、Facebook、Mastodon、Sileo、Swiftgram、Telegram 和 X。其他 App 仅支持通过输入框调用。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.xx.translomatic2026-1.0-rootless.deb
+Size: 132808
+MD5sum: 795158a36445a829ab3eb8c99e04188c
+SHA1: 6cc13fd03400fadc1b97428791f8355c26abfba8
+SHA256: 2d24c6dbd7cf7d9de21846c4fff52580cd7a3d3aa3090bebc18903e6a1de9218
+
+Package: com.xx.translomatic2026
+Name: xx翻译服务
+Version: 1.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Author: xx
+Maintainer: xx
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Description: 本插件主要用于弥补 Translomatic 对新版 APP 支持的不足，仅供个人使用。已适配的 App 包括 Discord、Facebook、Mastodon、Sileo、Swiftgram、Telegram 和 X。其他 App 仅支持通过输入框调用。
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.xx.translomatic2026-1.0-roothide.deb
+Size: 89492
+MD5sum: 4c7a6215ccb09ff0dc21ed051aecce05
+SHA1: a2b72a13d82287818ecbae220102195cc5e3e794
+SHA256: 98af2460c4bed97e78b8c2b3510674b2241dc60eb350f54304c02d913ecba73e
+
 Package: com.xybp888.noapplemobilerepair
 Version: 0.0.1-104
 Section: Tweaks
@@ -14704,6 +14734,146 @@ Size: 190672
 MD5sum: 4421f54071de11fb66581ebff80b8325
 SHA1: 933b56d9d43bfe5f1f080b3641f4b41cf4bd37be
 SHA256: 0637541a83709c8e7ec028d068ed8e101a1d4b1320784843cb9315fce1fcaee1
+
+Package: xyz.cypwn.k2gecamen
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Version: 1.1.3k
+Name: K2gecamen
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.k2gecamen-1.1.3k-rootless.deb
+Size: 3773516
+MD5sum: 472fcbd83bbfa981602ff5399a9f0766
+SHA1: 3b0105bda56475809dcd61c1f37d161486e99dbf
+SHA256: e458c1bb0d90a26aa04e49ac395a510ad4e030aa28e6357f8fc0c008e614a248
+
+Package: xyz.cypwn.k2gecamen
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Version: 1.1.3k
+Name: K2gecamen
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.k2gecamen-1.1.3k-roothide.deb
+Size: 3773276
+MD5sum: 76a27c7eecde7da241dc5a02eeca78f0
+SHA1: b60d686c3da4f69997639773b230d1132fef53fa
+SHA256: 2e16f61789f8e4f6d80c18ccd840ba2dc6939e7539efb792f70647a57f19792b
+
+Package: xyz.cypwn.k2geisland
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/K2geIsland-Rootless/icon.png
+Version: 1.2.0k
+Name: K2geIsland
+Description: 灵动岛美化：彩色、透明、通知显示，刘海屏 iPhone 也能开启灵动岛。Terrible dynamic island tweak. Not worth a cent. Only works with dynamic island native devices.
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.k2geisland
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.k2geisland-1.2.0k-rootless.deb
+Size: 3869776
+MD5sum: 8eb2088c8f1d3bf29292cabd4f95945f
+SHA1: 46f3f74be2a011ed919d24a719435fe021406048
+SHA256: 45117d8e73949be60018b307d64e623bd86c7dbd4b9663a492414012fe61ebe2
+
+Package: xyz.cypwn.k2geisland
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/K2geIsland-Rootless/icon.png
+Version: 1.2.0k
+Name: K2geIsland
+Description: 灵动岛美化：彩色、透明、通知显示，刘海屏 iPhone 也能开启灵动岛。Terrible dynamic island tweak. Not worth a cent. Only works with dynamic island native devices.
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.k2geisland
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.k2geisland-1.2.0k-roothide.deb
+Size: 3781904
+MD5sum: e2e50de3a25aaf39b3cee7d0381b27be
+SHA1: 4141fe1e1376c0960a42bb77662517d74144d164
+SHA256: f84e16173f5366c1798607215bb70a8536eacf4adc3e103c6335ed96310bc9f6
+
+Package: xyz.cypwn.mikkyypro
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/MikkyyPro-Rootless/icon.png
+Version: 1.0.9k
+Name: Mikkyy Pro
+Description: 轻量主题引擎：因标、系统界面、状态栏都能美化，兼容 SnowBoard 主题。Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
+Author: m4fn3
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy, com.m4fn3.mikkyy.pro
+Provides: com.m4fn3.mikkyy
+Replaces: com.m4fn3.mikkyy
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.mikkyypro-1.0.9k-rootless.deb
+Size: 7395292
+MD5sum: 1d886aa61bafbdb472da1b1e9c1196b6
+SHA1: bba834e751b46c321bda069f8eaf08fd5c80e34c
+SHA256: 541ebcbc91246672f35224491f3eaea8e89ad527082e71fc9dbaaf25ca1b2449
+
+Package: xyz.cypwn.mikkyypro
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/MikkyyPro-Rootless/icon.png
+Version: 1.0.9k
+Name: Mikkyy Pro
+Description: 轻量主题引擎：因标、系统界面、状态栏都能美化，兼容 SnowBoard 主题。Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
+Author: m4fn3
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy, com.m4fn3.mikkyy.pro
+Provides: com.m4fn3.mikkyy
+Replaces: com.m4fn3.mikkyy
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.mikkyypro-1.0.9k-roothide.deb
+Size: 7396500
+MD5sum: 9f81251babcfda85feda33ed58347e7b
+SHA1: 4ed05c559f613f35055ab9ed1a341a7add891fbf
+SHA256: 9548311b9008ce43c9b3313c70f838d869f500aa06018eeaa56d01366c2e2603
+
+Package: xyz.cypwn.myrtle
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
+Version: 1.5.2k
+Name: Myrtle
+Description: 简单手势轻松多任务：小窗、分屏、快速切换应用。Ultimate control over your device through multitasking. 
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.myrtle-1.5.2k-rootless.deb
+Size: 6310368
+MD5sum: 9fb75a803c221bbf248bcf7b6eaa59ad
+SHA1: 9a078c419682710d4ee3a148b3731e908b0c8b80
+SHA256: 4a9c2d3c1bde019e0f34714fb98f34fcbfc02215490c13c03c726e472fe7d3e6
+
+Package: xyz.cypwn.myrtle
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
+Version: 1.5.2k
+Name: Myrtle
+Description: 简单手势轻松多任务：小窗、分屏、快速切换应用。Ultimate control over your device through multitasking. 
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.myrtle-1.5.2k-roothide.deb
+Size: 6311016
+MD5sum: 10f93f1ac1cf16828829fac46ebc227a
+SHA1: 3d22627b909234ce4567fd555135ca11567f1aff
+SHA256: 290ce7a523210e0e4ef55be7d3dd2b164194a471f73100f0349159c2c03b6a4c
 
 Package: xyz.cypwn.settingsrevamp
 Maintainer: CyPwn
