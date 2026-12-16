@@ -8227,6 +8227,42 @@ MD5sum: 5b18107119a899bf4471edb1b5358a1e
 SHA1: 6c4afa9f8a706f3a8263b6ce723ac9ff21995466
 SHA256: d29a83c81b645d5e596bbd70a17fa9bdf4507ad0926b1ccc3b17885c6c36ddcd
 
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: 可选 SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64
+Version: 1.2.1
+Installed-Size: 1144
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.iyaway.swapmem-1.2.1-rootless.deb
+Size: 184760
+MD5sum: 60d0f60624ec77874973d1de4f229723
+SHA1: 9d35dd04474bae067d80140af8076ded37b5ecaf
+SHA256: c402f6828460dda6ac27fa36add7de3baa6006148bb3ccdfc92f4003c8b7568f
+
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: 可选 SWAP 回收策路，查看实际用量，并维护 App 后台保护。Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Installed-Size: 1144
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.iyaway.swapmem-1.2.1-roothide.deb
+Size: 184716
+MD5sum: fc8a39fb61582d5f735b94acb6773efb
+SHA1: f73898782f13349c1ddae22de07e67be4ab864c8
+SHA256: bacd0489985e5a162221ee7ce939b587a539048b62228cf7206b5b3b0b73222d
+
 Package: com.jaysuen.artmotion
 Name: ArtMotion
 Version: 1.0~beta1.5
@@ -8591,6 +8627,44 @@ Size: 102828
 MD5sum: 47bbce1ff8533b1545a90f6d90d9be95
 SHA1: bd82466e8e752a663d1ab7c2bbbea5d0a68ebe9d
 SHA256: 5d505e19d9c46a361ec1d4de75ee1ec723cd88fbe57bf9aa9860b83fc0e3e992
+
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 728
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.prefsorganizer-2.0.6-rootless.deb
+Size: 417356
+MD5sum: a88ce46396ed6900bf2ad3b6895decd4
+SHA1: f9d472dee3cdf64eca075e74aa0772c58039dc25
+SHA256: 14de9c8b1d7908eae56e37712400780997ebcbeece62c241ca2bc0d2d5cd2128
+
+Package: com.jiboteng.prefsorganizer
+Name: 季伯归类
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Maintainer: 季伯腾
+Author: 季伯腾
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Architecture: iphoneos-arm64e
+Version: 2.0.6
+Installed-Size: 728
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.prefsorganizer-2.0.6-roothide.deb
+Size: 417264
+MD5sum: 28db31f93c9bf0c4f4b14b59cda0355b
+SHA1: a3f9374d9cc1539aceb6427a61e56bcf7a80eb64
+SHA256: 400d01535e660e9188710d466533417c1d85272ac38a191be83a52199b683fbd
 
 Package: com.jiboteng.screenshot
 Name: 季伯截图
@@ -12435,6 +12509,46 @@ Size: 751076
 MD5sum: a2e3967d5b4ae3c32fb952f8dea1a07c
 SHA1: 61fa47d136496ba888e3f248f3334682e7c92f1e
 SHA256: 3ac23f12f30d0f08b99d1469c1ab4f805d48cf3a717cbffe27eb9e72a44779c0
+
+Package: com.qq391160.cpucore
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Maintainer: qq391160
+Section: Tweaks
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Priority: optional
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+Depends: firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 2.1.8
+Installed-Size: 4588
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.qq391160.cpucore-2.1.8-rootless.deb
+Size: 724028
+MD5sum: b1902effce2e8830812dcc75707f3b43
+SHA1: a780a0b6ad1e522d58823f39197cf7b557007cad
+SHA256: bcd9ed80c6bf914a98f9191526f7ec19268589426a074ba95855ddedcecc43a3
+
+Package: com.qq391160.cpucore
+Name: CPU智能温控(iOS16/17)
+Author: qq391160
+Description: 三种模式一键切换的智能温控管理。 智能：游戏高性能、应用低频率、桌面原生、滑动提速、熄屏省电； 低功耗：全局省电，可放行个别应用； 性能模式：全局高性能，可单独压低指定应用； 每个应用可单独设置档位。
+Maintainer: qq391160
+Section: Tweaks
+Conflicts: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Replaces: com.huayuarc.cputhermal, com.huayuarc.cputhermalpro, com.qq391160.cpusentry, com.xc.cpucore, com.xc.cpucore.roothide
+Priority: optional
+Icon: https://qq391160.github.io/repo/icons/thermal.png
+Depends: firmware (>= 16.0)
+Architecture: iphoneos-arm64e
+Version: 2.1.8
+Installed-Size: 4924
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.qq391160.cpucore-2.1.8-roothide.deb
+Size: 797304
+MD5sum: ceaeb663c446eafeccfe3de4f6e17306
+SHA1: b4a3c495b4595eccccdff72174cf55a02538b0ee
+SHA256: d9c37e456572a2cabf0e17b398f44c860a551b5bc5bbbcbf4ab6a0290241b87f
 
 Package: com.quicklaunch.tweak
 Name: QuickLaunch
