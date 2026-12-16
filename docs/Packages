@@ -8259,6 +8259,44 @@ MD5sum: 7d46b94ebd17bc7866248937f7bb7b6f
 SHA1: 58b83ba3fed37118c9dcd1ce4d72daeb21b90e40
 SHA256: cf91ade006500251969f2c83432e1018d2ff24745c313f7348ea9b4d8e6d3646
 
+Package: com.jiboteng.lockclear
+Name: 季伯一键清通知
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Conflicts: com.doubao.lockclear
+Replaces: com.doubao.lockclear
+Description: 轻点锁屏底部快捷按钮，一次清理系统允许清除的通知。支持替换手电筒、相机或同时替换两侧。
+Homepage: https://github.com/xiaohuoche1/LockClear
+Architecture: iphoneos-arm64
+Version: 1.1.0~beta2
+Installed-Size: 1540
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.lockclear-1.1.0~beta2-rootless.deb
+Size: 1054760
+MD5sum: b2a2f4aae4d661fc6f2c01988a08f894
+SHA1: 2773de56cb6e78934596bf4b4678baba4ac57151
+SHA256: 36be9ce868f2ca852494ba37867001f30382a26022cb7ff322d31a3fc700140b
+
+Package: com.jiboteng.lockclear
+Name: 季伯一键清通知
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Conflicts: com.doubao.lockclear
+Replaces: com.doubao.lockclear
+Description: 轻点锁屏底部快捷按钮，一次清理系统允许清除的通知。支持替换手电筒、相机或同时替换两侧。
+Homepage: https://github.com/xiaohuoche1/LockClear
+Architecture: iphoneos-arm64e
+Version: 1.1.0~beta2
+Installed-Size: 1540
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jiboteng.lockclear-1.1.0~beta2-roothide.deb
+Size: 1054652
+MD5sum: 08feb60310555c01dd443271b8a4c415
+SHA1: a5a0aaa231eb988673267cb4ac75bd179f8a1b21
+SHA256: 7d37457fc78b2b3a9c6d95785be780bdf000cd2bbc79143c56e5d5b26b985536
+
 Package: com.jiboteng.prefsorganizer
 Name: 季伯归类
 Section: Tweaks
@@ -8623,6 +8661,40 @@ Size: 1191792
 MD5sum: 93758456c5b94e4e91f413b66c6408df
 SHA1: 6e34161eeefd77ff6708f1a6af86c199e380df08
 SHA256: 7291838e31ff8ed670460f3ed6a793a12243263df806157bb31cd660ce8aa58e
+
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Tweaks
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.9
+Installed-Size: 2420
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jkclub.app-1.0.9-rootless.deb
+Size: 1193400
+MD5sum: af5fe31dae20fb73880670a953bb1578
+SHA1: ad0036580fb66ffb67d5669a59d3ea78673fd0ee
+SHA256: 708c3c1ca09e82a6a862e39e426c7532dd1313b06a0e55aa88ec0dcbfb5842cb
+
+Package: com.jkclub.app
+Name: JKClub
+Description: Private device-bound package library for iOS 15 and later.
+Maintainer: JKClub
+Author: JKClub
+Section: Tweaks
+Icon: https://repo.susubaby.cn/icons/ojbkclub.png
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.9
+Installed-Size: 2420
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jkclub.app-1.0.9-roothide.deb
+Size: 1190300
+MD5sum: a1f61733ebab0e7b957682f2d0a0a1b8
+SHA1: 87f337e3be1198da652e4da88771313e8319d91b
+SHA256: f61f1e175f288846f34ab0766d0e5b0c00b84f9f4085e91ec3683dd409878f45
 
 Package: com.johndie.anywhere
 Name: Anywhere
@@ -14902,6 +14974,40 @@ Size: 190672
 MD5sum: 4421f54071de11fb66581ebff80b8325
 SHA1: 933b56d9d43bfe5f1f080b3641f4b41cf4bd37be
 SHA256: 0637541a83709c8e7ec028d068ed8e101a1d4b1320784843cb9315fce1fcaee1
+
+Package: xyz.cypwn.carbridge
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
+Version: 2.1.1
+Name: CarBridge
+Description: 让不支持互联的软件显示在车机上！仅供群友尝鮮，正版9.9美元，有能力的清支持正版！Open any app in CarPlay!
+Author: leftyfl1p
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
+Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable, com.leftyfl1p.carbridge13
+Architecture: iphoneos-arm64
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.carbridge-2.1.1-rootless.deb
+Size: 529200
+MD5sum: fef3ddc3e9d20bf984a78ebcb53f3272
+SHA1: bdf974badf54dfd619266b07915d6be44e51a747
+SHA256: 8c36edb74c1eb313a78b3eb4433d59c055227faa13acaafbfee91f47cc47db9d
+
+Package: xyz.cypwn.carbridge
+Maintainer: CyPwn
+Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
+Version: 2.1.1
+Name: CarBridge
+Description: 让不支持互联的软件显示在车机上！仅供群友尝鮮，正版9.9美元，有能力的清支持正版！Open any app in CarPlay!
+Author: leftyfl1p
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
+Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable, com.leftyfl1p.carbridge13
+Architecture: iphoneos-arm64e
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/xyz.cypwn.carbridge-2.1.1-roothide.deb
+Size: 525068
+MD5sum: 9cf7046aa2aaf20cbb6469d596abc54a
+SHA1: a44ae1341f30453a69e0638ff878775ecbac105d
+SHA256: 65209df64f760ae8a191891d0de3ccdffa7b45ccc3aa2453028d0d158705718c
 
 Package: xyz.cypwn.k2gecamen
 Maintainer: CyPwn
