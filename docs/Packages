@@ -8310,6 +8310,32 @@ MD5sum: a46e9bba8ed487cdc40134f9067c2294
 SHA1: 
 SHA256: e95a7c3f716312251052a2da28d6644a4514815af4d9392e1dedbd207029428c
 
+Package: com.jaysuen.evocenter
+Name: Evo Center
+Description: 为旧系统带来类似ios18的现代化控制中心体验。arm64e设备专用，arm64设备请下载legacy版本。
+ 调节模块尺寸、自定义圆角大小和控制中心背景透明度。
+ 支持iOS16.0-17.4（已确认支持iOS16.7），其他系统版本自行测试。
+ 反馈Bug和建议：在酷安 App 搜索 JAYSuen私信我，或搜索 Evo Center 找到最新帖子评论。
+ 向ccborder16、horizontalsliders、bettercc致敬，感謝其设计与实现带来的启发。
+Maintainer: chatgpt5.6sol, chatgpt6.1sol, JaySuen
+Author: chatgpt5.6sol, chatgpt6.1sol, JaySuen
+Section: Tweaks
+Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, cy+cpu.arm64e
+Homepage: https://eleveny123.github.io/evocenter.html
+Icon: https://eleveny123.github.io/site/events/gta6-2026/evocenter-icon-192.png
+Depiction: https://eleveny123.github.io/evocenter.html
+SileoDepiction: https://eleveny123.github.io/EvoCenter/native.json?v=4.2.0-beta.1&r=beta42-20261117
+Conflicts: com.jaysuen.ccflex16, com.jaysuen.evocenter.arm64, com.jaysuen.evocenter.arm64e
+Replaces: com.jaysuen.ccflex16, com.jaysuen.evocenter.arm64, com.jaysuen.evocenter.arm64e
+Architecture: iphoneos-arm64e
+Version: 4.2.0-beta.1
+Installed-Size: 13140
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jaysuen.evocenter-4.2.0-beta.1-roothide.deb
+Size: 929036
+MD5sum: 60b62dcbcf438e01ca97e03349923411
+SHA1: 079266b39badfb4ac1ed83a258588bb85787a6e6
+SHA256: fea36d5231065981026e4ec50b30bf5d57687f15b0959dfb69728b430f1d2e22
+
 Package: com.jaysuen.evocenter.arm64
 Name: Evo Center（Legacy）
 Description: 为旧系统带来类似ios18的现代化控制中心体验。arm64设备专用。
@@ -8336,6 +8362,33 @@ Size: 922364
 MD5sum: 2bc5086bb117564052497b4eb8dce9c8
 SHA1: 
 SHA256: 0a072e52149ab674c6e2822e914fc30a5fe429772277af8dae8c513eb94c240e
+
+Package: com.jaysuen.evocenter.arm64
+Name: Evo Center（Legacy）
+Description: 为旧系统带来类似ios18的现代化控制中心体验。arm64设备专用。
+ 调节模块尺寸、自定义圆角大小和控制中心背景透明度。
+ 支持iOS16.0-17.4（已确认支持iOS16.7），其他系统版本自行测试。
+ 反馈Bug和建议：在酷安 App 搜索 JAYSuen私信我，或搜索 Evo Center 找到最新帖子评论。
+ 向ccborder16、horizontalsliders、bettercc致敬，感謝其设计与实现带来的启发。
+Maintainer: chatgpt5.6sol, chatgpt6.1sol, JaySuen
+Author: chatgpt5.6sol, chatgpt6.1sol, JaySuen
+Section: Tweaks
+Depends: mobilesubstrate, com.opa334.ccsupport, preferenceloader, cy+cpu.arm64
+Homepage: https://eleveny123.github.io/legacy.html
+Icon: https://eleveny123.github.io/site/events/gta6-2026/evocenter-icon-192.png
+Depiction: https://eleveny123.github.io/legacy.html
+SileoDepiction: https://eleveny123.github.io/EvoCenter/native-legacy.json?v=4.2.0-beta.1&r=beta42-20261117
+Conflicts: com.jaysuen.ccflex16, com.jaysuen.evocenter, com.jaysuen.evocenter.arm64e, cy+cpu.arm64e
+Replaces: com.jaysuen.ccflex16, com.jaysuen.evocenter, com.jaysuen.evocenter.arm64e
+Architecture: iphoneos-arm64e
+Version: 4.2.0-beta.1
+Installed-Size: 13100
+Provides: com.jaysuen.evocenter (= 4.2.0-beta.1)
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.jaysuen.evocenter.arm64-4.2.0-beta.1-roothide.deb
+Size: 942124
+MD5sum: 46b95fb3ffae70b4357c67e45f999243
+SHA1: 8d3e2b7e7a12a34efe76055b14135273029b9bc4
+SHA256: 2dac5324feaeaf56db2c7e3af8632e874411fc60a3eda642bdfefaf53b0411d4
 
 Package: com.jibamao.gaodeclean
 Name: GaodeClean 高德精简
