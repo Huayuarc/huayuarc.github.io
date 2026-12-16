@@ -2423,6 +2423,70 @@ MD5sum: b1618cb5e5ea7af23f496daa08e79af1
 SHA1: 
 SHA256: 740e7cd142ccabee528609a544139acaf1083be48fb56f3e4924d9e6f2f43661
 
+Package: com.brend0n.nolowpowermode30secautolock
+Name: NoLowPowerMode30SecAutoLock
+Depends: mobilesubstrate
+Description: Natively allow you to adjust Auto-Lock interval in Low Power Mode. 在低电量模式下也可以调整自动锁屏时间！
+Maintainer: Brend0n <brendonjkding@126.com>
+Author: Brend0n <brendonjkding@126.com>
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.nolowpowermode30secautolock-0.0.1-rootless.deb
+Size: 4096
+MD5sum: fa0b8790adc63503a1f9057ca957240a
+SHA1: 846467b281951df5648409ad0a4d62590d7a1d41
+SHA256: f086eeea4d75bfe3b49fecb36c8f2f9c22e5cd4566e6679c988e45128f89fb19
+
+Package: com.brend0n.nolowpowermode30secautolock
+Name: NoLowPowerMode30SecAutoLock
+Depends: mobilesubstrate
+Description: Natively allow you to adjust Auto-Lock interval in Low Power Mode. 在低电量模式下也可以调整自动锁屏时间！
+Maintainer: Brend0n <brendonjkding@126.com>
+Author: Brend0n <brendonjkding@126.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.nolowpowermode30secautolock-0.0.1-roothide.deb
+Size: 3772
+MD5sum: 59075cfb81d39a726868002676d417a4
+SHA1: 8c75958b144fd6cfb9efd4619e992a31800f63d5
+SHA256: 6da8dce621c6cd7cd5d0afc2c0042b9e9afaf7b20cb250ff30d965c337d077aa
+
+Package: com.brend0n.nopassafterrespringsafe
+Name: NoPassAfterRespring (Safe)
+Depends: mobilesubstrate
+Description: Disables passcode after a respring. This version does NOT modify system file. It's safe to use. 在注销前是解锁状态的情况下，注销后自动跳过人脸或指纹识别到桌面。
+Maintainer: Brend0n <brendonjkding@126.com>
+Author: Brend0n <brendonjkding@126.com>
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.0.2
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.nopassafterrespringsafe-0.0.2-rootless.deb
+Size: 3040
+MD5sum: 57cd8515bf8f29eb66d99a7ae76fbb3a
+SHA1: 9990d28a251f5145cce1f5f0ec8577db115f3761
+SHA256: 2c87b7b376e58455f1856484a8b8c4dfbfd9e3e3c289e2c6fdbf6a5d3d604b85
+
+Package: com.brend0n.nopassafterrespringsafe
+Name: NoPassAfterRespring (Safe)
+Depends: mobilesubstrate
+Description: Disables passcode after a respring. This version does NOT modify system file. It's safe to use. 在注销前是解锁状态的情况下，注销后自动跳过人脸或指纹识别到桌面。
+Maintainer: Brend0n <brendonjkding@126.com>
+Author: Brend0n <brendonjkding@126.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.nopassafterrespringsafe-0.0.2-roothide.deb
+Size: 2768
+MD5sum: a100141fdf596d9749f106821cab5b3e
+SHA1: 7c8e45803d3c94792021deeeae8083469ec37e79
+SHA256: e0f2f5c17e3a56cc19c295ae6e672c73e4b7563fa19efb9394ac666adf7ffd43
+
 Package: com.brend0n.nopassafterrespringsafe
 Name: NoPassAfterRespring (Safe)
 Depends: mobilesubstrate
@@ -2433,12 +2497,27 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 0.0.3
 Installed-Size: 168
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/huayuarc.jpg
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.nopassafterrespringsafe_0.0.3_iphoneos-arm64.deb
-Size: 3472
-MD5sum: cc22d8b83f377ac69c138c98d18123d9
-SHA1: 
-SHA256: 5545bb5442c8f25a20d2605dac81b2a1c9e5cf78b1d77ac6ff3436b186ddd5cc
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.nopassafterrespringsafe-0.0.3-rootless.deb
+Size: 3436
+MD5sum: ba92f31d52c90b43344f2b09f67b5a03
+SHA1: 4a647788bc219e2db1d77b051ce4afc3d86ce1db
+SHA256: 06b6ae075183f66925a887b35780cc855e8248e552af2e57578ced49518b106c
+
+Package: com.brend0n.nopassafterrespringsafe
+Name: NoPassAfterRespring (Safe)
+Depends: mobilesubstrate
+Description: Disables passcode after a respring. This version does NOT modify system file. It's safe to use. 在注销前是解锁状态的情况下，注销后自动跳过人脸或指纹识别到桌面。
+Maintainer: Brend0n <brendonjkding@126.com>
+Author: Brend0n <brendonjkding@126.com>
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.0.3
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.brend0n.nopassafterrespringsafe-0.0.3-roothide.deb
+Size: 3132
+MD5sum: 0248f08ec5c653c524dc8ccf114aa2fd
+SHA1: 1b797632acc20756da5bf25bc864c43ceddc0951
+SHA256: e8f97bb1ac362d7d7e08c1546527c254c08fb18a0702ffadc71d64044019ed79
 
 Package: com.brkr1.tweaks.betterccvpn
 Name: BetterCCVPN
@@ -5785,6 +5864,40 @@ MD5sum: a1adcf472f023a8f4b018b313622d02b
 SHA1: 
 SHA256: aeefdc896496d42c5bed6ccb415020744333da24e4dc8129f733dc64b5103b34
 
+Package: com.fiore.calculatorhistory
+Name: 计算器添加历史按钮
+Description: 让自带计算器可以查看历史计算过程和结果。v1.1.3: 增加支持多步运算，修复重复运算符错误。
+Maintainer: Donato Fiore & lclrc
+Author: Donato Fiore
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.fiore.calculatorhistory/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.1.3
+Installed-Size: 204
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.fiore.calculatorhistory-1.1.3-rootless.deb
+Size: 16652
+MD5sum: ab36f880e1cbd883598e91f6c21ef164
+SHA1: 74d40be7e285daccfe089c0a6c2b36677ddd6a93
+SHA256: 913c03bc4958106b8ee983aef5e7147db93b47a9c44e2162fa46e35c202a25fe
+
+Package: com.fiore.calculatorhistory
+Name: 计算器添加历史按钮
+Description: 让自带计算器可以查看历史计算过程和结果。v1.1.3: 增加支持多步运算，修复重复运算符错误。
+Maintainer: Donato Fiore & lclrc
+Author: Donato Fiore
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.fiore.calculatorhistory/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Installed-Size: 204
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.fiore.calculatorhistory-1.1.3-roothide.deb
+Size: 16088
+MD5sum: 84dd32e320a702ec76a808622b5c026f
+SHA1: f698e5af3ecf8dba074da302cc7e6bf6f83ab738
+SHA256: 351f65d9d514fe05572c81c78bf99196d2394e54b6e40619905195e170d6f3c0
+
 Package: com.fluoxetine.luros
 Name: Luros
 Version: 1.0.5
@@ -6653,12 +6766,43 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
 Architecture: iphoneos-arm64
 Version: 0.0.1
 Installed-Size: 208
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/lowpowersleep.png
 Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hoangdus.lowpowersleep-0.0.1-rootless.deb
-Size: 12984
-MD5sum: 86d4ff91fbef588e1a3980b7ce7681ef
-SHA1: 
-SHA256: 082cb10ff2c77ef425177095f2a6303017599426020f143240a70085f1b91989
+Size: 23100
+MD5sum: cfc72865ce0d983b61861d6dc9a84da5
+SHA1: 2c372212a33bd5081fa5226b154656f58ed2351f
+SHA256: b9aa1781ffee442ffd37545ae2b3772d121e74e047b6330cce4315e98a690769
+
+Package: com.hoangdus.lowpowersleep
+Name: LowPowerSleep 锁屏自动低电量
+Description: 锁屏时自动打开低电量模式. 0.0.1-1: 设置图标改成合适大小..
+Maintainer: Hoangdus
+Author: Hoangdus
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
+Architecture: iphoneos-arm64
+Version: 0.0.1-1
+Installed-Size: 200
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hoangdus.lowpowersleep-0.0.1-1-rootless.deb
+Size: 17632
+MD5sum: bef5ada1d49810bff038dd4ef6ac2004
+SHA1: 82f6a9e354d4cdac929c549ca5e106ee82e12e77
+SHA256: fe753a5cdc0714c6e973f5e9c7d617ca3610f2c9900f3ecfb87f23fe433f8f52
+
+Package: com.hoangdus.lowpowersleep
+Name: LowPowerSleep 锁屏自动低电量
+Description: 锁屏时自动打开低电量模式. 0.0.1-1: 设置图标改成合适大小..
+Maintainer: Hoangdus
+Author: Hoangdus
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
+Architecture: iphoneos-arm64e
+Version: 0.0.1-1
+Installed-Size: 200
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hoangdus.lowpowersleep-0.0.1-1-roothide.deb
+Size: 17332
+MD5sum: e440d56a704125e8bed7758b7fd73b27
+SHA1: c4ec60d55514c64e61f9c0ff6497a76bfcb3559e
+SHA256: d9a59626f188d8b1650eab031af23a0ac6182bd0dd6d11088379c50a1ce929d8
 
 Package: com.huami.chatcapture
 Name: ChatCapture
@@ -8785,6 +8929,23 @@ MD5sum: b1cb0a594f4d5663cfe0d8390500edef
 SHA1: 
 SHA256: a4202cb81749d0898c7b3ce249b7de5359ba91a5da310a26055876ed8276ddcd
 
+Package: com.lclrc.controltab
+Name: ControlTab - 控制Safari标签页
+Description: tweak for Safari
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.lclrc.controltab/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lclrc.controltab-1.0-roothide.deb
+Size: 6268
+MD5sum: 0e5404e915dee4c2f04d884b7e891f52
+SHA1: 8379ae6d9af4eb9b43807fcdcb05c391062f13fe
+SHA256: 3f01916a48d27e21815854a5c689f56f965c7f3fce6476a1d1d07bcbe0a77ae4
+
 Package: com.lclrc.hammerit
 Name: Hammer It
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
@@ -8801,6 +8962,23 @@ Size: 978324
 MD5sum: 6397282156615bacc2d65f923a86c3db
 SHA1: 
 SHA256: 85bb64ba81266567442e8a7209153debb2e6ad073d6bd209afedac2081d2f897
+
+Package: com.lclrc.hammerit
+Name: Hammer It
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Description: Control your text or translate as you wish.
+Maintainer: lclrc(SquidForce)
+Author: lclrc(SquidForce)
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/HammerIt.png
+Architecture: iphoneos-arm64e
+Version: 1.7.1
+Installed-Size: 3808
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.lclrc.hammerit-1.7.1-roothide.deb
+Size: 962960
+MD5sum: 77baea24350b22af56e8ca58737d3231
+SHA1: bd28942bffc2fe8724dc339020173f2108b59aaa
+SHA256: ff4ab4e57b5fe31d0b3092dfce2fdb03657efce556d120259d03c3562a5f9147
 
 Package: com.lclrc.recordanywhere
 Name: RecordAnywhere
@@ -12767,6 +12945,135 @@ MD5sum: cf3b55029008f81116e7d7838799cf6a
 SHA1: ad3d4cf407052002ebde6529d8502b6c38fe825a
 SHA256: 33e21f9cd5ce4ba3af826fb5d7dad7767ab572e703e8a009eb2a6984e1d059d1
 
+Package: com.squidforce.disablebreadcrumb
+Name: 禁用面包屑(左上角快速返回上一个应用) - DisableBreadcrumb
+Description: Same as the name
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.disablebreadcrumb-1.0-rootless.deb
+Size: 2952
+MD5sum: 4aa98f492e8291ba47bc5f613c0a5e49
+SHA1: 7b158aa26fa90912e795a40af621249eabaca00c
+SHA256: 1d46d96036a0e0df214ed98205f7afa284a19a38cca6d2276c773d2a1328ce6e
+
+Package: com.squidforce.disablebreadcrumb
+Name: 禁用面包屑(左上角快速返回上一个应用) - DisableBreadcrumb
+Description: Same as the name
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.disablebreadcrumb-1.0-roothide.deb
+Size: 2644
+MD5sum: 2e27790e546cbb8cbeb31c6545f7b09d
+SHA1: cff93bb3a51a061b1f8262b7db21c83b84c6bb77
+SHA256: c2458564a988064b7186b2bed11564ca10e1c93210685598b054df779eb165c0
+
+Package: com.squidforce.disablepastealert16
+Name: 禁用iOS16+粘贴警告弹窗和粘贴提醒 - DisablePasteAlert16
+Description: 1. 禁用iOS16+粘贴警告弹窗，并自动允许
+ 2. 禁用粘贴提醒
+ * 如只需要禁用警告弹窗，可以降级安装版本0.0.1
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.disablepastealert16-1.0-roothide.deb
+Size: 3992
+MD5sum: 4bcd0134fea10dfb06ab4624be406e1a
+SHA1: 44e0f0c4e08e1b5597f7555f27fbaff238f93345
+SHA256: b253c0203668a40264600809973071ae961fb0f2e3d3fd8aa58ef18e0265c0db
+
+Package: com.squidforce.doubletapflipcamera
+Name: 双击翻转相机镜头 - DoubleTapFlipCamera
+Description: 双击取景框翻转相机前置和后置镜头，无设置项
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Depends: mobilesubstrate (>= 1.0.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.doubletapflipcamera-1.0-roothide.deb
+Size: 4268
+MD5sum: 9cfe7f16d5dbdb1b114ce900a82b69c9
+SHA1: a8ccef519743e4c19dc39ebec11ad227b85ae279
+SHA256: 5d4e144a0b91944f62b99682088c71a645b640e2be4912d7606b41ba86adb133
+
+Package: com.squidforce.doubletapflipcamera
+Name: 双击翻转相机镜头 - DoubleTapFlipCamera
+Description: 双击取景框翻转相机前置和后置镜头，无设置项。目前支持系统相机拍照和录像，微信拍照和视频，QQ拍照。理论上调用系统相机拍照的应用都可以，在DoubleTapFlipCamera.plist中加入应用的BundleId即可。
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Depends: mobilesubstrate (>= 1.1.5000)
+Architecture: iphoneos-arm64e
+Version: 1.1
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.doubletapflipcamera-1.1-roothide.deb
+Size: 4868
+MD5sum: 1ac3f498cdd2d016d8dae1cabebf5f25
+SHA1: 6e4113f04fc61a4ad9272a34cae877e254ca17e1
+SHA256: bc320c0f6a9d14edaa838a4a02d7d42322a76c84abccd9e28cd0793351ce35e1
+
+Package: com.squidforce.simplehomelite
+Name: SimpleHome青春版 - 只禁用资源库
+Description: Remove App Library View.
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Conflicts: info.adolfoi.simplehome
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.simplehomelite-1.0.0-rootless.deb
+Size: 4816
+MD5sum: c690ececfb5376f8bd76775f8b0c94d5
+SHA1: f53f7d9723970a0dfb4565ae79975ff280928010
+SHA256: d622c56be6371cca4129dde51ff388d3b5951b3b2a805015a041f2b3162da3f0
+
+Package: com.squidforce.simplehomelite
+Name: SimpleHome青春版 - 只禁用资源库
+Description: Remove App Library View.
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Conflicts: info.adolfoi.simplehome
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.simplehomelite-1.0.0-roothide.deb
+Size: 4512
+MD5sum: 88d7ae13678e32315f8b58e7435fabe0
+SHA1: aae7d8680b611d0cb66920c07fd56b99f517fcc3
+SHA256: ac5a59f59362c667ef604f52cedb01e7d8f8576ad99ddc49bb0722052fef3c5f
+
+Package: com.squidforce.statusbarspeed
+Name: 状态栏网速/StatusBarSpeed
+Depends: mobilesubstrate, preferenceloader
+Description: 就是个网速
+Maintainer: SquidForce
+Author: SquidForce
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 612
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.squidforce.statusbarspeed-1.0.1-roothide.deb
+Size: 98108
+MD5sum: f093f727ac3bd608dee4d192696c6232
+SHA1: 2e830e8af8ffec122bee49735c5c1b38caaed0dd
+SHA256: a06f8cbb2d03f0d280a1d947863a53f46952d4d8ead0cbd58eecef35b6d8989c
+
 Package: com.subdiox.storeswitcher2
 Name: StoreSwitcher 2
 Depends: firmware (>= 11), mobilesubstrate
@@ -13316,6 +13623,25 @@ MD5sum: 804d6dad2fad05b1fc5282abb0cdd454
 SHA1: abd098c3752a19f5a6a421292067a4763ec73256
 SHA256: d02bcd0cfd7ec877d8de18c03767b61f8ebd8ce9dd0608ab0fa29ef2e58c91d2
 
+Package: com.udevs.dockx
+Name: DockX
+Depends: mobilesubstrate, preferenceloader, firmware(>=14.0)
+Description: Pasteboard shortcuts on your keyboard dock!
+Maintainer: udevs
+Author: udevs
+Section: Tweaks
+Conflicts: com.restiveconch.actionbar
+Icon: https://udevsharold.github.io/repo/depictions/com.udevs.dockx/icon/icon.png
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.udevs.dockx/depiction.json
+Architecture: iphoneos-arm64e
+Version: 2.6.2
+Installed-Size: 2036
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.udevs.dockx-2.6.2-roothide.deb
+Size: 415348
+MD5sum: fc4bf614414de0ec973cfdb4243c1340
+SHA1: f4e48d505a53baeb3f4a83a035f266873d5b921b
+SHA256: 5466e62758805a95c842c907c23918ad9cfefe540f51ff7d8b4c725bba0f9d3f
+
 Package: com.wkk.keyboardcatx
 Name: 键盘小猫
 Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
@@ -13526,6 +13852,38 @@ Size: 925908
 MD5sum: 70f9e71a0be3c41fdba96d17ad6043a5
 SHA1: e97ca0d2c0e069312af35de3bfc4160889f03cc7
 SHA256: d631d7a2f4f1a5c3be2be4babc4b9b7cd11311e23d1341de14e8b141dbeb6384
+
+Package: info.adolfoi.simplehome
+Name: SimpleHome - 禁用桌面Today和资源库
+Description: Remove Today View and App Library View.
+Maintainer: Adolfoi_
+Author: Adolfoi_
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/info.adolfoi.simplehome-1.1.0-rootless.deb
+Size: 4940
+MD5sum: a8f4d77b20411892cc1500808029a016
+SHA1: 29243d529bf1a0d17dd73a2b193e16f6a4b02e19
+SHA256: fadbc74df9b198ff2d7a94cd8e14c851876d292e5742685ecba2826a6e5e1a36
+
+Package: info.adolfoi.simplehome
+Name: SimpleHome - 禁用桌面Today和资源库
+Description: Remove Today View and App Library View.
+Maintainer: Adolfoi_
+Author: Adolfoi_
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/info.adolfoi.simplehome-1.1.0-roothide.deb
+Size: 4604
+MD5sum: 866bc1b352783dc0d061054305333b28
+SHA1: 2803f62b3fb89f67619d58447b499d82a6fbe650
+SHA256: 5f747bafb3b075aacf94e1787474064b7e3d068d7c930372eaaea9fb3dff5ea1
 
 Package: iya.banana.dockicon
 Name: DarkIcon
