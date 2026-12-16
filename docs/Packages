@@ -2775,60 +2775,6 @@ MD5sum: 6447058b15f8e1f6b10afcf3840b54ef
 SHA1: 
 SHA256: 42f54603f40650d871dd733aa8048a0c7bb9040489a2716fbbb86d2886207ae6
 
-Package: com.bvn.carbridge13
-Name: CarBridge 车机互联
-Description: Open any app in CarPlay!
-Maintainer: BVN Repo <bienvannhat97@gmail.com>
-Author: leftyfl1p <carbridge@havoc.app>
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
-icon: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/icon/CarBridge@3x.png
-Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Architecture: iphoneos-arm64
-Version: 2.0.18k
-Installed-Size: 7176
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.bvn.carbridge13-2.0.18k-rootless.deb
-Size: 408428
-MD5sum: cca65587ef00467b34420b80b17d7e68
-SHA1: 
-SHA256: 99a6173ffcb4940c08db5a7f1342a357d3fb7bb0e22071fc3eddd62bfc4166dd
-
-Package: com.bvn.carbridge15
-Version: 2.1.1
-Section: Tweaks
-Maintainer: leftyfl1p
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
-Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Architecture: iphoneos-arm64
-Name: CarBridge 汽车互联(Carplay)
-Author: leftyfl1p
-Sponsor: leftyfl1p
-Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
-Description: Open any app in CarPlay!此版为破解版，让不支持互联的软件显示在车机上！仅供群友尝鮮，正版9.9美元，有能力的请支持正版！
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.bvn.carbridge15-2.1.1-rootless.deb
-Size: 529648
-MD5sum: 932ccd56b9209090c78a40be3a2d25fb
-SHA1: 7a7a4320d2d71e3911b2df0c8387dc47b3f598c8
-SHA256: adb16f378eccfc993047c69fdfec7e7aba0a37331de5059dec0cedbd5e4af813
-
-Package: com.bvn.carbridge15
-Version: 2.1.1
-Section: Tweaks
-Maintainer: leftyfl1p
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
-Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Architecture: iphoneos-arm64e
-Name: CarBridge 汽车互联(Carplay)
-Author: leftyfl1p
-Sponsor: leftyfl1p
-Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
-Description: Open any app in CarPlay!此版为破解版，让不支持互联的软件显示在车机上！仅供群友尝鮮，正版9.9美元，有能力的请支持正版！
-Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.bvn.carbridge15-2.1.1-roothide.deb
-Size: 524312
-MD5sum: e2cbe748c145a3fb82c2656d606938a7
-SHA1: 87d104dc17e5517904c84f61215d274500c67c51
-SHA256: a7e119a694ed1415a5bb7eea5d83b5d7f5bbd30ed05f228e6d58a2960d5f0c20
-
 Package: com.bvn.niceios.rl
 Name: NiceIOS VIP
 Description: 离线授权nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
