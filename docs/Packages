@@ -6211,6 +6211,21 @@ MD5sum: 90b24b6a75cd015f861c6a450b7dde01
 SHA1: 
 SHA256: 987c7fc8426336f9775c3a6a6b53da28bbb84fe3bf2eb19a0b20acf9907be4ac
 
+Package: com.h4x.threadspulse
+Name: ThreadsPulse
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Maintainer: h4x_0x30vm
+Author: h4x_0x30vm
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.33.0+2
+Installed-Size: 2428
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.h4x.threadspulse-1.33.0+2-roothide.deb
+Size: 807100
+MD5sum: 2dcee5a854e6689e36e477c8fad4ac07
+SHA1: e9a8f5e092c5d6b47d469d3f4b65b3c1fc90f2aa
+SHA256: fce872e84d11299e020ea6a45f4e969742a72d5cc930ac82a1aeb8f91074b75a
+
 Package: com.hang.ccbackground
 Name: 控制中心背景自定义
 Depends: mobilesubstrate
@@ -6878,6 +6893,32 @@ MD5sum: 482ed7c78534b40ba35d8e4992440a27
 SHA1: 
 SHA256: f8eebe8b562d8a73ac0ddad86d8a8dac5b0fa9973d06ccd96292913a5e593155
 
+Package: com.hmmzzz.fontmanager
+Name: MarkFont
+Description: iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。
+ 可在 App 内导入 ZIP、TTF、TTC 和 OTF 字体，创建并切换多套字体方案，
+ 将字体安全应用到整个系统，也可以随时恢复系统默认字体。
+ .
+ MarkFont 使用只读字体镜像，不直接修改系统字体文件，并支持重新越狱后
+ 自动恢复已启用的字体。两种环境需要安装各自对应的软件包，请勿混装。
+Maintainer: Hmmzzz
+Author: Hmmzzz
+Section: Utilities
+Homepage: https://hmmzzz.github.io/repo/
+Depends: firmware (>= 16.0), uikittools
+Conflicts: com.nan.bindfs, cn.zqbb.hello.mnt
+Icon: https://hmmzzz.github.io/repo/depictions/markfont/icon.png
+Depiction: https://hmmzzz.github.io/repo/depictions/markfont/
+SileoDepiction: https://hmmzzz.github.io/repo/depictions/markfont/sileo.json
+Architecture: iphoneos-arm64e
+Version: 0.3.8
+Installed-Size: 2512
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hmmzzz.fontmanager-0.3.8-roothide.deb
+Size: 495608
+MD5sum: 56c794d32ee4953a289943059a2bf4d6
+SHA1: 0fb9764e1ea030aad6f8b6e400fcb35d8008ad70
+SHA256: b469356c81553ced235b76f5669cb364b31fe05f740d107aa7e5bb4db282736b
+
 Package: com.hmmzzz.marktheme
 Name: MarkTheme
 Description: 适用于现代 iOS 越狱环境的模块化主题引擎与管理器。
@@ -6904,6 +6945,33 @@ Size: 2444288
 MD5sum: 66f3f60110baa976b03bfe07ae83ab50
 SHA1: 
 SHA256: 4a3eae670030afa90673473c8b11836fe3a3974ed9df55a0ec0f91ab08e050a2
+
+Package: com.hmmzzz.marktheme
+Name: MarkTheme
+Description: 适用于现代 iOS 越狱环境的模块化主题引擎与管理器。
+ MarkTheme 0.3.3 支持导入 SnowBoard / IconBundles 风格主题，可主题化应用图标、
+ 文件夹、角标、状态栏、拨号盘、设置与分享界面。
+ .
+ 支持跨主题混搭和功能独立开关；切换主题或混搭后，按提示 Respring 即可应用新外观。
+ .
+ 提供 conventional rootless 与 RootHide 独立软件包，支持 iOS 17.0 至 18.x。
+ 请安装与你的越狱环境匹配的软件包，两个版本不可混装。
+Maintainer: Hmmzzz
+Author: Hmmzzz
+Section: Utilities
+Homepage: https://github.com/Hmmzzz/MarkTheme
+Depends: firmware (>= 17.0), uikittools, ellekit (>= 1.2)
+Icon: https://hmmzzz.github.io/repo/depictions/marktheme/icon.png
+Depiction: https://hmmzzz.github.io/repo/depictions/marktheme/
+SileoDepiction: https://hmmzzz.github.io/repo/depictions/marktheme/sileo.json
+Architecture: iphoneos-arm64e
+Version: 0.3.3
+Installed-Size: 8660
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.hmmzzz.marktheme-0.3.3-roothide.deb
+Size: 2442528
+MD5sum: 348453cd2732905ac0b02325692c21bc
+SHA1: cdeb7ac44eb84a9951bd41eedf47b5b412bb8dd4
+SHA256: 04a468d95f5a39524bee75a377913481a55408346805b70f2d0c05901de869a2
 
 Package: com.hoangdus.konban
 Name: KonbanXV
@@ -14401,6 +14469,191 @@ MD5sum: 3c5c79a4945331078a81a11ecd950a74
 SHA1: 8c58bdd92a9d03eacb3bdf8cd1824e411d8ec4d6
 SHA256: 47c4b76b51c5bd2a173578b2d812aff5c1bc2c444d0cb6aada38f51773de7f03
 
+Package: hongguofn
+Name: 红果净化
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.2.13
+Installed-Size: 16016
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/hongguofn-2.2.13-roothide.deb
+Size: 8202768
+MD5sum: 376c607686b7769dfb0e5451f71d36d2
+SHA1: eceb71c15de4da7b5a67b3d7553ea694f35edd11
+SHA256: 748b22e85b7f7f572bce577d37b9755143b3f5c69a7533a1fc48cc9da3a08fcc
+
+Package: hypicfix
+Name: 醒图国际版修复工具
+Description: 修复醒图国际版 Hypic 越狱环境下的弹窗问题，不再提示非官方版，修复模板无法拉取的问题。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>=15.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 204
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/hypicfix-1.0.0-roothide.deb
+Size: 16972
+MD5sum: 5b244550fb2c15e0cf7155fe33658aeb
+SHA1: f3cf5839be271e417f664622bb76bf1a19f355f5
+SHA256: 359701825628532914f2213e132bc141020581d8260f2e9ad3c99d7e57f399f7
+
+Package: im.mjh.abcjailbreakbypass
+Name: 农行越狱检测屏蔽
+Description: 中国农业银行 App 屏蔽越狱检测，阻止越狱风险提示与异常终止。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 236
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.abcjailbreakbypass-1.0.0-roothide.deb
+Size: 57516
+MD5sum: f239492b53ca5c70964773e2a63a3243
+SHA1: acba0383b5fc3156123da1527be806c5d96348c7
+SHA256: 55c40fa9b626ab92c641508e2e559ef9b332cf1261d163bb69f62b84eb5a5996
+
+Package: im.mjh.bodianadkiller
+Name: 波点音乐去广告
+Description: 波点音乐开屏广告和首页横幅广告拦截。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 72
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.bodianadkiller-1.0.1-roothide.deb
+Size: 5812
+MD5sum: 4e6945869cbc36c36cadac4452b50db8
+SHA1: 558069d5d7a1faf7202b37d6a7ce68f2505321db
+SHA256: a9002b0ea5116c32930907962590811cac80d347ea368e285d7e4931387f4d1f
+
+Package: im.mjh.ccbjailbreakshield
+Name: 建行越狱检测屏蔽
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 464
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.ccbjailbreakshield-1.0.0-roothide.deb
+Size: 191184
+MD5sum: 4664c16c31c27831f9a09badc8c54a7c
+SHA1: 4d065254671139a7294bc88434c810417de81ae4
+SHA256: 08d07e221a6f92fa5258fece5917ffe3f3dab0919b2542d9af0460a785a55929
+
+Package: im.mjh.duolingofocus
+Name: 多邻国专注
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 212
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.duolingofocus-1.0.0-roothide.deb
+Size: 18492
+MD5sum: a07ff2a29708adc276d977458f868eac
+SHA1: 4f5680bf6e63f5d0c4fb39a254a5b02551aeff9c
+SHA256: 399d3b63b1e722eae931b1fee88feadae2e1c4e0442466e937f8cdfb56c2d50b
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 9.0.4
+Installed-Size: 1812
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.fakeperm-9.0.4-roothide.deb
+Size: 353940
+MD5sum: 93649c5873462991e86e05beb5c803c8
+SHA1: 3320dc6f0990dfd6b9e3776e36816969286abb89
+SHA256: 91e0a2e8a7e38162e9cc1300151adda016224828d4cda73333b7aaf3f87cc3ef
+
+Package: im.mjh.icbcjailbreakbypass
+Name: 工商银行越狱检测屏蔽
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 200
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.icbcjailbreakbypass-1.0.0-roothide.deb
+Size: 28400
+MD5sum: b6fab7f3e842c1c64e7686a8781d4090
+SHA1: 97773afe59919bcb69a168325cd15dcf803f2b6a
+SHA256: 5018413c17c2af1df074a384900551d7e9525bf2401a08ab7c457f8a9696f387
+
+Package: im.mjh.myeyeclean
+Name: 喵眼精灵去广告
+Description: 喵眼精灵 / 乔安智联去广告：关闭开屏/插屏/信息流/Banner/激励视频，拦截广告跳转
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.2.0
+Installed-Size: 168
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.myeyeclean-0.2.0-roothide.deb
+Size: 7532
+MD5sum: 2e1af070945fe51375091d637c08056a
+SHA1: 16229d6c738d3d847042d2ee89c97ad0fa30c1ba
+SHA256: 10164933c29e502bb3cfff9d1e821f864125fe719847674c6ffc1a29abbaeba4
+
+Package: im.mjh.qishuiadkiller
+Name: 汽水音乐去广告
+Maintainer: junhong
+Author: junhong
+Description: 汽水音乐开屏广告移除、去硬控启动图与信息流/Banner广告屏蔽，注入即默认生效。
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 92
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.qishuiadkiller-1.0.0-roothide.deb
+Size: 10656
+MD5sum: 6a7938111f7ed87c6a83e6109c9ab89a
+SHA1: 6429783b27ea0e971ac63fe8f32a0aeb537f9d27
+SHA256: a8dc14da4d6af8bde72dc06fc2016d570ea8c619b76161fe52ea18610b2c7e1a
+
+Package: im.mjh.spdbadblock
+Name: 浦大喜奔去开屏广告
+Description: 浦大喜奔 App 屏蔽越狱检测，移除开屏广告。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.2.0
+Installed-Size: 92
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.spdbadblock-0.2.0-roothide.deb
+Size: 23128
+MD5sum: bbaa2d1780b6bda893c8df7240f9f897
+SHA1: 16320efd6d5e8e7c9409bfeb7d4d7b90b9561249
+SHA256: e14f2458d5983ae2c7bb8ef77f1ce2601309df129e41445d8dce1956914d7a7a
+
+Package: im.mjh.uuscreenswitch
+Name: UU远控切屏
+Description: 把默认控制菜单里的展开全部窗口和显示桌面替换为直接切换显示器，适合双显示器用户。
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Installed-Size: 240
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.uuscreenswitch-1.0.3-roothide.deb
+Size: 26056
+MD5sum: 5624748361ddf2d9b3b10c03befe0ff5
+SHA1: 85d2d6eae4d23f9333e9ca62c0e0500166d746db
+SHA256: 8b7cade3ed6ba8174b2ff08d1634218df19be3744f40583d7b69ec9b87442f7a
+
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
@@ -14416,6 +14669,21 @@ Size: 925908
 MD5sum: 70f9e71a0be3c41fdba96d17ad6043a5
 SHA1: e97ca0d2c0e069312af35de3bfc4160889f03cc7
 SHA256: d631d7a2f4f1a5c3be2be4babc4b9b7cd11311e23d1341de14e8b141dbeb6384
+
+Package: im.mjh.xiaoyingclean
+Name: 小鹰看看去广告
+Description: 小鹰看看去广告：关闭开屏、插屏、激励视频、横幅和原生广告，拦截广告跳转
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.1.1
+Installed-Size: 80
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/im.mjh.xiaoyingclean-0.1.1-roothide.deb
+Size: 9296
+MD5sum: 355dbaeb9ad5d6c6b0d9518f9b5a807c
+SHA1: 5607c90f03fd6f514046ac70cf3dac31594d23f5
+SHA256: 3ab006619fcaf1644a6660876014de858e764422151a15a55b5e43a41c1ea33e
 
 Package: info.adolfoi.simplehome
 Name: SimpleHome - 禁用桌面Today和资源库
@@ -15004,6 +15272,46 @@ Size: 23533256
 MD5sum: 129dbc15fc0165442aaab540487794ea
 SHA1: 127e80cd7c6e95816ebf9c1c1c0fcc048275f2f0
 SHA256: 4d8ed8e06c04597ee4ebec917fa589541c2fbdb8d9163fbca4f275dffbe24bfd
+
+Package: spoofnotify
+Name: 通知权限伪装
+Description: 从虚拟权限插件独立出来的通知权限伪装插件
+ 使关闭了通知权限的 App 认为已开启通知，不再出现建议开启通知权限的弹窗。
+ App 正常开启通知权限时不会被拦截，通知提醒正常放行。
+ .
+ 兼容 iOS 15 及以上版本越狱，支持 rootless、roothide、巨魔注入、证书自签。
+ .
+ 越狱环境安装后在桌面打开「通知权限伪装」进行配置；巨魔/自签环境直接注入目标 App
+ 即可生效，默认伪装已开启通知权限，无需配置。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Conflicts: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Replaces: im.mjh.virtualnotify, im.mjh.virtualnotify.roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 300
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/spoofnotify-1.0.2-roothide.deb
+Size: 36644
+MD5sum: 8f5d9c62a26f834ac8cb790ce8061062
+SHA1: 62a7ed3789596ccfa8c6670017ee63cce9160a66
+SHA256: 76f02f1cd44a8519c8dfa000018ee0b48e196148913ee3f564e4e0e337152921
+
+Package: uuhelper
+Name: uu 远控增强
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与视角记忆，支持 App 内独立开关。
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Installed-Size: 460
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/uuhelper-1.0.5-roothide.deb
+Size: 82092
+MD5sum: 207b82a12e4710aab25082298a5dd225
+SHA1: b0d45c9b5dc4c79fef422963c0c102a3f8418a79
+SHA256: 274ed978846ecb63765218d4c360bc573a2c41d2a64c5aba8e9ea3ddaa25fc49
 
 Package: xyz.cypwn.airaw
 Maintainer: CyPwn
