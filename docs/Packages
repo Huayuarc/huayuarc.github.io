@@ -15,6 +15,40 @@ MD5sum: 47e917f8ca075039ffbc1996364e9bf3
 SHA1: 
 SHA256: d5c13b2e9a74e9e1b97bade3ba9d4653a1426ea7c00081b7b0d9d4934a1521a5
 
+Package: alwaysforwardwatchosnotifications
+Version: 1.2
+Section: Tweaks
+Maintainer: Mohammad Abu-Garbeyyeh, p2kdev
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Installed-Size: 168
+Name: WatchOS Notifications手表消息
+Author: Mohammad Abu-Garbeyyeh, p2kdev
+Sponsor: Mohammad Abu-Garbeyyeh, p2kdev
+Description: Forward WatchOS notifications even when unlocked 来消息了，手表和手机同时显示！•即使iPhone解锁，也可以发送通知观看•当iPhone锁定时，将通知与手表一起发送到iPhone（WinterMode调整）
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/alwaysforwardwatchosnotifications-1.2-rootless.deb
+Size: 5136
+MD5sum: 718b44501280717bc1b86e3a69f49701
+SHA1: 14911d51c72f6b7867ea024e36ab3524bfa592af
+SHA256: b90fbd0815a8a76a61f969bf3e2b02946093328db14c7103f721940451fd031a
+
+Package: alwaysforwardwatchosnotifications
+Version: 1.2
+Section: Tweaks
+Maintainer: Mohammad Abu-Garbeyyeh, p2kdev
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64e
+Installed-Size: 168
+Name: WatchOS Notifications手表消息
+Author: Mohammad Abu-Garbeyyeh, p2kdev
+Sponsor: Mohammad Abu-Garbeyyeh, p2kdev
+Description: Forward WatchOS notifications even when unlocked 来消息了，手表和手机同时显示！•即使iPhone解锁，也可以发送通知观看•当iPhone锁定时，将通知与手表一起发送到iPhone（WinterMode调整）
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/alwaysforwardwatchosnotifications-1.2-roothide.deb
+Size: 4804
+MD5sum: 88f21c7386fcd24f403a9f11480a413c
+SHA1: c86b6a53ac532d12e53d4a4172f197fa55b03eea
+SHA256: 9c1ef512b3e238c118b1bba67796bd795d0474abf9e284a85ca5b3fadf0f3e73
+
 Package: app.lookinside.tweak
 Name: LookInsideTweak
 Version: 0.1.2
@@ -11548,6 +11582,23 @@ MD5sum: 9a7e17272aa10e1a165d61bc0f792758
 SHA1: 
 SHA256: 9a39b5f367dfe1bb79654c8267eaa76f5438c14b3abb02677c34312899597eb3
 
+Package: com.Nets.3dnetworkfixer
+Version: 1.1-8
+Description: 长按桌面图标，快速修复应用程序网络权限
+icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
+Maintainer: Nets
+Installed-Size: 496
+Depends: firmware (>= 15.0), mobilesubstrate
+Author: Netskao
+Name: 3DNetworkFixer
+Architecture: iphoneos-arm64
+Section: Tweaks
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/com.Nets.3dnetworkfixer-1.1-8-rootless.deb
+Size: 116032
+MD5sum: ff52e2c353fca98ebee2d1ce4412e8e7
+SHA1: 17921d76459c3afac96a3239da30ee14bca9424e
+SHA256: d0d78b035aed9396a6ff6b62ae0c1cf8bb960d2f11eb5cab9cdd45631c284c0d
+
 SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.awemefullscreen
 Package: com.netskao.awemefullscreen
 Name: AwemeFullScreen
@@ -14237,6 +14288,40 @@ Size: 118848
 MD5sum: ca81349debb17bb94f49696df6a7bd0c
 SHA1: 746313dd3476463f86ebe7011efeba070ef808a3
 SHA256: e1c4a1b80d2980f6aa68cf0c98409288e57fd48505a4fde889ab59c2d78ed14b
+
+Package: jp.dcsyhi.carcast
+Version: 1.2
+Section: Tweaks
+Maintainer: Dcsyhi
+Depends: mobilesubstrate, preferenceloader, firmware (>=17.0), xyz.cypwn.airaw (>=1.7.0)
+Conflicts: com.leftyfl1p.carbridge13, jp.dcsyhi.carcast
+Architecture: iphoneos-arm64
+Name: CarCast
+Author: Dcsyhi
+Sponsor: Dcsyhi
+Description: 使用 CarCast，您可以将兼容的 iPhone 应用（如 Safari 和 YouTube）添加到 CarPlay 主屏幕。使用教程：安装并启用 （Airaw）。前往“设置”>“CarCast”。选择“已安装应用”并点击“+”按钮。连接到 CarPlay 或重启 CarPlay。从 CarPlay 主屏幕启动已添加的应用程序。Pin non-CarPlay apps to the CarPlay dashboard. Requires Airaw. Tested on iOS 17, iOS 18, and iOS 26.
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/jp.dcsyhi.carcast-1.2-rootless.deb
+Size: 1514468
+MD5sum: b3a840b644fb961d8b95056558f795f9
+SHA1: 6f45e6b923d8c6767887de18d97f799c8b111f8c
+SHA256: 6729f6adfe08f40c0ab474785113b073d9c8058b17dbf23b676325f79d0ad00c
+
+Package: jp.dcsyhi.carcast
+Version: 1.2
+Section: Tweaks
+Maintainer: Dcsyhi
+Depends: mobilesubstrate, preferenceloader, firmware (>=17.0), xyz.cypwn.airaw (>=1.7.0)
+Conflicts: com.leftyfl1p.carbridge13, jp.dcsyhi.carcast
+Architecture: iphoneos-arm64e
+Name: CarCast
+Author: Dcsyhi
+Sponsor: Dcsyhi
+Description: 使用 CarCast，您可以将兼容的 iPhone 应用（如 Safari 和 YouTube）添加到 CarPlay 主屏幕。使用教程：安装并启用 （Airaw）。前往“设置”>“CarCast”。选择“已安装应用”并点击“+”按钮。连接到 CarPlay 或重启 CarPlay。从 CarPlay 主屏幕启动已添加的应用程序。Pin non-CarPlay apps to the CarPlay dashboard. Requires Airaw. Tested on iOS 17, iOS 18, and iOS 26.
+Filename: https://raw.githubusercontent.com/Huayuarc/huayuarc.github.io/main/debs/jp.dcsyhi.carcast-1.2-roothide.deb
+Size: 1514052
+MD5sum: 294b39ffe16c1eabca47c7bf6c0ce836
+SHA1: fcb37455674dca3b076f4f0d04c079ae3460209b
+SHA256: 8349231f325a3561af163d5751ff198922237dfef0315b56616a5c9252bb7360
 
 Package: libflex
 Name: libFLEX
