@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="generator" content="RepoManager retired source page 1">
+<title>Huayuarc 源已迁移</title>
+<style>
+  :root{--bg1:#0a0a0f;--bg2:#15151f;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);--txt:#f2f2f7;--mut:#9a9aa6;--sileo:#0a84ff;--zebra:#ff9f0a;--saily:#1ec8b0;--warn:#ff9f0a;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;min-height:100vh;padding:28px 18px;color:var(--txt);font:15px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',system-ui,sans-serif;background:radial-gradient(1100px 600px at 50% -10%,rgba(80,120,255,.18),transparent 60%),radial-gradient(800px 500px at 100% 110%,rgba(191,90,242,.16),transparent 55%),linear-gradient(160deg,var(--bg1),var(--bg2));display:flex;justify-content:center;align-items:flex-start}
+  .card{width:100%;max-width:460px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px 24px 26px;backdrop-filter:blur(14px);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+  .hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+  .avatar-wrap{padding:3px;border-radius:50%;background:conic-gradient(from 200deg,var(--sileo),var(--saily),var(--zebra),var(--sileo));box-shadow:0 8px 26px rgba(10,132,255,.28)}
+  .avatar{width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px;border:3px solid var(--bg1);background:#222}
+  h1{margin:2px 0 0;font-size:23px;font-weight:750;letter-spacing:.3px}
+  .sub{margin:0;color:var(--mut);font-size:13.5px;max-width:340px}
+  .migrated{margin-top:18px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,159,10,.4);background:rgba(255,159,10,.1);color:var(--warn);font-size:13.5px;text-align:center;line-height:1.6}
+  .row{display:flex;gap:10px;margin:22px 0 0}
+  .btn{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:13px 6px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--txt);font-size:13px;font-weight:650;cursor:pointer;text-decoration:none}
+  .btn:active{transform:scale(.96)}
+  .ico{width:42px;height:42px;display:flex;align-items:center;justify-content:center;margin-bottom:3px;font-size:30px}
+  .btn.sileo{border-color:rgba(10,132,255,.5);background:rgba(10,132,255,.12)}
+  .btn.zebra{border-color:rgba(255,159,10,.5);background:rgba(255,159,10,.12)}
+  .btn.saily{border-color:rgba(30,200,176,.5);background:rgba(30,200,176,.12)}
+  .copy{display:flex;align-items:center;gap:10px;margin-top:16px;padding:10px 12px;border:1px dashed var(--line);border-radius:14px;background:rgba(0,0,0,.25)}
+  .copy .url{flex:1;min-width:0;font:12.5px/1.4 ui-monospace,Menlo,monospace;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .copy button{flex:0 0 auto;border:0;border-radius:11px;padding:9px 14px;font-weight:700;font-size:13px;color:#fff;background:linear-gradient(135deg,var(--sileo),var(--saily));cursor:pointer}
+  .steps{margin:18px 0 0;padding:0;list-style:none;color:var(--mut);font-size:13px}
+  .steps li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+  .steps li:last-child{border-bottom:0}
+  .foot{color:var(--mut);font-size:12.5px;text-align:center;margin:18px 0 0}
+  #toast{position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);opacity:0;background:rgba(20,20,28,.92);color:#fff;font-size:13px;font-weight:600;padding:10px 16px;border-radius:14px;transition:.25s all;pointer-events:none;z-index:9}
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="hero">
+      <div class="avatar-wrap"><div class="avatar">🦊</div></div>
+      <h1>Huayuarc 源已迁移</h1>
+      <p class="sub">旧地址已停用，不再提供软件源索引</p>
+    </div>
+    <div class="migrated">本地址（huayuarc.github.io）已停止提供插件下载与索引更新。<br>请使用新的软件源地址：</div>
+    <div class="copy"><span class="url" id="url">https://huayuarc-repo.pages.dev/</span><button onclick="copyUrl()">复制新源地址</button></div>
+    <div class="row">
+      <a class="btn sileo" onclick="addSource('sileo','Sileo')"><span class="ico">📦</span>Sileo</a>
+      <a class="btn zebra" onclick="addSource('zebra','Zebra')"><span class="ico">🦓</span>Zebra</a>
+      <a class="btn saily" onclick="addSource('saily','Saily')"><span class="ico">🐋</span>Saily</a>
+    </div>
+    <ul class="steps">
+      <li>1. 在 Sileo / Zebra / Saily 的软件源列表中删除旧的 Huayuarc 源</li>
+      <li>2. 点击上方按钮或复制新地址，把新源添加到你的包管理器</li>
+      <li>3. 刷新软件源，即可看到全部插件与其最新版本</li>
+    </ul>
+    <p class="foot">新源地址末尾的斜杠不能少 · 旧地址的索引文件已移除</p>
+  </main>
+  <div id="toast"></div>
+  <script>
+    var REPO = "https://huayuarc-repo.pages.dev/";
+    var SCHEMES = {sileo:'sileo://source/'+REPO, zebra:'zbra://sources/add/'+REPO, saily:'saily://source/'+REPO};
+    function toast(msg){var t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(function(){t.classList.remove('show')},1800);}
+    function copyText(text){if(navigator.clipboard&&window.isSecureContext) return navigator.clipboard.writeText(text);return new Promise(function(res){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');res();}catch(e){}document.body.removeChild(ta);});}
+    function copyUrl(){copyText(REPO).then(function(){toast('已复制新源地址 ✓')});}
+    function addSource(mgr,label){copyText(REPO).then(function(){toast('已复制新源地址，正在打开 '+label+' …');window.location.href=SCHEMES[mgr];});}
+  </script>
+</body>
+</html>
